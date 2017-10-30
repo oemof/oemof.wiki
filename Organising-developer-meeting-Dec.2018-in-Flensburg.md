@@ -13,7 +13,7 @@ _until I learn how to add tables to a GitHub wiki we have to leave it as plain t
 **short description**: I would like to clarify procedures and responsibilities for acquisition and dissemination activities in the different working groups to improve internal communication; Talk about target groups we want to reach to become oemof user or even developer (and how we can join forces to reach them); Furthermore talk about future topics we would like to develop projects for; I would be glad if the Flensburg group leaders could join that working group (Jochen Wendiggensen, Olav Hohmeyer,???) and if the need for futire work could be discussed previous to the meeting in the groups.   
 **lead?/topic suggested by**: Berit   
 **participants**: Berit Müller;   
-**necessary time**: about 1,5h
+**necessary time**: about 1,5-2,5h
 
 **Top 2: heat components in oemof...(?)**   
 **objectives**: overview about existing heat components/possibilities in oemof; coordinating future work on heat components  
