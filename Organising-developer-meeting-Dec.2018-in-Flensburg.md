@@ -7,6 +7,15 @@ I suggest to gather a wishlist for workshop groups here. Please enter the topics
 
 _until I learn how to add tables to a GitHub wiki we have to leave it as plain text...._
 
+###
+**subject**: oemof new projects and cooperations 
+**objectives**: good communication; oemof dissemination; new common projects
+**short description**: I would like to clarify procedures and responsibilities
+**lead?**: Berit 
+**participants*: Berit Müller
+**necessary time**: about 1,5h
+
+
 
 {| subject
 | aims
