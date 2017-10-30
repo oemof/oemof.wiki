@@ -7,13 +7,41 @@ I suggest to gather a wishlist for workshop groups here. Please enter the topics
 
 _until I learn how to add tables to a GitHub wiki we have to leave it as plain text...._
 
-###
-**Top 1**: oemof new projects and cooperations   
+### working groups
+**Top 1: oemof new projects and cooperations**   
 **objectives**: good communication; knowing the acquisition and dissemination procedures of the different working groups; new common projects  
 **short description**: I would like to clarify procedures and responsibilities for acquisition and dissemination activities in the different working groups to improve internal communication; Talk about target groups we want to reach to become oemof user or even developer (and how we can join forces to reach them); Furthermore talk about future topics we would like to develop projects for; I would be glad if the Flensburg group leaders could join that working group (Jochen Wendiggensen, Olav Hohmeyer,???) and if the need for futire work could be discussed previous to the meeting in the groups.   
-**lead?**: Berit   
+**lead?/topic suggested by**: Berit   
 **participants**: Berit Müller;   
 **necessary time**: about 1,5h
+
+**Top 2: heat components in oemof...(?)**   
+**objectives**: overview about existing heat components/possibilities in oemof; coordinating future work on heat components  
+**short description**: get an overview what is already existing, which projects are working on........   
+**lead?/topic suggested by**: xyz  
+**participants**: x; y; z;   
+**necessary time**: about 2-3h
+
+**Top 3**: topicsuggestion3...(?)   
+**objectives**: lksdfjäaijf    
+**short description**: drjkweijr   
+**lead?/topic suggested by**: xyz  
+**participants**: x; y; z;   
+**necessary time**: about ??h
+
+**Top n: topicsuggestion n...(?)**   
+**objectives**: lksdfjäaijf    
+**short description**: drjkweijr   
+**lead?/topic suggested by**: xyz  
+**participants**: x; y; z;   
+**necessary time**: about ??h
+
+**Top n: topicsuggestion n...(?)**   
+**objectives**: lksdfjäaijf    
+**short description**: drjkweijr   
+**lead?/topic suggested by**: xyz  
+**participants**: x; y; z;   
+**necessary time**: about ??h
 
 
 
