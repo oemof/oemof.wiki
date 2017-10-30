@@ -1,7 +1,7 @@
 ## Date
 4.12.2017 about noon and end on 6.12.2017 around noon
 
-##topics 
+## topics 
 _from issue_
 * solph roadmap/release?
 * oemof roadmap (Future of feedinlib, demandlib, windpowerlib,...)
