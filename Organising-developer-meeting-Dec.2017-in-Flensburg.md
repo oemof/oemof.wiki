@@ -35,9 +35,9 @@ _until I learn how to add tables to a GitHub wiki we have to leave it as plain t
 
 **Top 2: heat components in oemof...(?)**   
 **objectives**: overview about existing heat components/possibilities in oemof; coordinating future work on heat components  
-**short description**: get an overview what is already existing, which projects are working on........   
-**lead?/topic suggested by**: xyz  
-**participants**: x; y; z;   
+**short description**: get an overview what is already existing, which projects are involved and how we can work together in the future. Jann and Caro already had a fruitful phone call with Cord who brought them up to date. Would like to follow up with focus on future work and its organization.
+**lead?/topic suggested by**: Caro 
+**participants**: Caro, Simon, Cord, Uwe, Jann  
 **necessary time**: about 2-3h
 
 **Top 3**: topicsuggestion3...(?)   
