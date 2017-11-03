@@ -40,28 +40,33 @@ _until I learn how to add tables to a GitHub wiki we have to leave it as plain t
 **participants**: Caro, Simon, Cord, Uwe, Jann  
 **necessary time**: about 2-3h
 
-**Top 3**: Non-linear equations 
+**Top 3**: Non-linear equations**
 **objectives**: lksdfjäaijf    
 **short description**: drjkweijr   
 **lead?/topic suggested by**: xyz  
 **participants**: x; y; z;   
 **necessary time**: about ??h
 
-**Top n: Intensive work on documentation**   
+**Top 4: Integration of new developers/supporters**   
+**objectives**: lksdfjäaijf    
+**short description**: drjkweijr   
+**lead?/topic suggested by**: Uwe  
+**participants**: x; y; z;   
+**necessary time**: about ??h
+
+**Top 5: Intensive work on documentation**   
 **objectives**: lksdfjäaijf    
 **short description**: drjkweijr   
 **lead?/topic suggested by**: xyz  
 **participants**: x; y; z;   
-**necessary time**: about ??h
+**necessary time**: about 1 day (vielleicht Top 4 sinnvollerweise an Tag 1 und anschließend Top 5) 
 
-**Top n: topicsuggestion n...(?)**   
+**Top 6: oemof project management and PR**   
 **objectives**: lksdfjäaijf    
 **short description**: drjkweijr   
-**lead?/topic suggested by**: xyz  
+**lead?/topic suggested by**: Editha  
 **participants**: x; y; z;   
 **necessary time**: about ??h
-
-
 
 {| subject
 | aims
