@@ -61,9 +61,16 @@ _until I learn how to add tables to a GitHub wiki we have to leave it as plain t
 **participants**: x; y; z;   
 **necessary time**: about 1 day (vielleicht Top 4 sinnvollerweise an Tag 1 und anschließend Top 5) 
 
-**Top 6: oemof project management and PR**   
+**Top 6: oemof project management and PR**
 **objectives**: lksdfjäaijf    
-**short description**: drjkweijr   
+**short description**: These are questions we should discuss:
+* Who is working on oemof in which context (projects/PhDs) and topics? (Current and future projects, PhDs, developers, other participants)
+* Joint acquisition of Projects (collection of ideas for acquisition of Projects)
+* Would it be helpful if we handle oemof with project management tools /philosophy?
+* How often do we meet / who is organizing this?
+* Responsibilities PR (maintenance of web site, wishes for web site)
+* Responsibilities for code parts
+* Organisation of code documentation
 **lead?/topic suggested by**: Editha  
 **participants**: x; y; z;   
 **necessary time**: about ??h
