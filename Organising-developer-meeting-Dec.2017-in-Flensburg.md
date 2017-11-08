@@ -71,6 +71,7 @@ _until I learn how to add tables to a GitHub wiki we have to leave it as plain t
 * Responsibilities PR (maintenance of web site, wishes for web site)
 * Responsibilities for code parts
 * Organisation of code documentation
+
 **lead?/topic suggested by**: Editha  
 **participants**: x; y; z;   
 **necessary time**: about ??h
