@@ -1,23 +1,9 @@
 ## Date
 4.12.2017 about noon and end on 6.12.2017 around noon
 
-## topics 
-_from issue_
-* solph roadmap/release?
-* oemof roadmap (Future of feedinlib, demandlib, windpowerlib,...)
-* integration of new developers/supporters
-* public relations
-* acquisition of projects (joint acquisition of Projects; ideas and processes)
-* oemof organisational topics - for all
-** who is working on oemof? / who is planing to contribute? (Projects, PhDs, developers; Future Projects, PhDs, participants)
-**Responsibilities PR: (Responsibility for maintenance of web site; Are there wishes for the Website)
-** Responsibilities for code parts (Organisation of code documentation)
-* oemof organisational topics - working group(s)
-**Would it be helpful if we handle oemof with project management tools /philosophy? (How often do we meet / who is organizing this?; Are tools required? own-cloud act.)
+leftover from issue:
+* solph roadmap/release??
 
-* non-linear formulations
- 
-   ...
 
 ## Coordination of working groups
 I suggest to gather a wishlist for workshop groups here. Please enter the topics you like to discuss, the objectives, a short discription of what you would like to have as content or maybe even how you would like to work in the group; you can also write whom you would like to join the group;
@@ -55,7 +41,7 @@ _until I learn how to add tables to a GitHub wiki we have to leave it as plain t
 **necessary time**: about ??h
 
 **Top 5: Intensive work on documentation**   
-**objectives**: bringing the docu up to date
+**objectives**: bringing the docu up to date*
 **short description**: founding a working group for hands-on work on documentation
 **lead?/topic suggested by**: Uwe 
 **participants**: Philipp; y; z;   
@@ -64,13 +50,14 @@ _until I learn how to add tables to a GitHub wiki we have to leave it as plain t
 **Top 6: oemof project management and PR**
 **objectives**: lksdfjäaijf    
 **short description**: These are questions we should discuss:
-* Who is working on oemof in which context (projects/PhDs) and topics? (Current and future projects, PhDs, developers, other participants)
+* Who is working on oemof and who is planning to contribute in which context (projects/PhDs) and topics? (Current and future projects, PhDs, developers, other participants)
 * Joint acquisition of Projects (collection of ideas for acquisition of Projects)
-* Would it be helpful if we handle oemof with project management tools /philosophy?
+* Would it be helpful if we handle oemof with project management tools /philosophy? (How often do we meet / who is organizing this?; Are tools required? own-cloud act.)
 * How often do we meet / who is organizing this?
 * Responsibilities PR (maintenance of web site, wishes for web site)
 * Responsibilities for code parts
 * Organisation of code documentation
+* oemof roadmap (Future of feedinlib, demandlib, windpowerlib, ...)
 
 **lead?/topic suggested by**: Editha  
 **participants**: x; y; z;   
