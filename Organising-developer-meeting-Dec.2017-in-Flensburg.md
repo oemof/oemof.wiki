@@ -50,7 +50,7 @@ If we have time, we could also start coding some stuff ;-)
  **necessary time**: ~~about 1 day (vielleicht Top 4 sinnvollerweise an Tag 1 und anschließend Top 5) ~~          
 
 **Top 6: oemof project management and PR**
-**objectives**: lksdfjäaijf    
+**objectives**: better organization of oemof's collorative development    
 **short description**: These are questions we should discuss:
 * Who is working on oemof and who is planning to contribute in which context (projects/PhDs) and topics? (Current and future projects, PhDs, developers, other participants)
 * Joint acquisition of Projects (collection of ideas for acquisition of Projects)
@@ -71,38 +71,3 @@ If we have time, we could also start coding some stuff ;-)
 **lead?/topic suggested by**: Simon                                    
 **participants**: ?; ?; ?;                                                    
  **necessary time**: about 1 h    
-
-{| subject
-| aims
-| short description
-| lead?
-| participants
-| necessary time
-|-
-| oemof new projects and cooperations 
-| new common projects; good communication
-| afj nfäawjf /test table
-| not defined
-| Berit; needed: JW; OH
-| 1,5 h
-|-
-| 
-|
-| 
-|
-| 
-|
-|-
-| 
-|
-| 
-|
-| 
-|
-|-
-| 
-|
-| 
-|
-| 
-|}
