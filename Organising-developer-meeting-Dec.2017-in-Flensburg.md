@@ -28,7 +28,7 @@ _until I learn how to add tables to a GitHub wiki we have to leave it as plain t
 
 **Top 3: Non-linear equations / objective expression**
 **objectives**: Identify a general form to introduce piece-wise linear appr. in constr. and obj. expr
-**short description**: We often need an more detailed description of a system. Either technical constraints or market representation / costs, or both. In this section, lets discuss in which cases this makes sense. How can be abstract from
+**short description**: We often need an more detailed description of a system. Either technical constraints or market representation / costs, or both. In this section, lets discuss in which cases this makes sense. This is closely related to heat components. One question to be answered: How can be abstract from
 concrete example to generic formulations of constraint and objective expression. When do we actually want to model the problem not approximated, but with "real" non-linear or quadratic constraints (no problem in pyomo, and there exist open source solvers). However, for non-linear problems have problems, that we should provide initial solutions etc....
 If we have time, we could also start coding some stuff ;-) 
 **lead/topic suggested by**: Simon and Sarah
