@@ -33,12 +33,12 @@ _until I learn how to add tables to a GitHub wiki we have to leave it as plain t
 **participants**: x; y; z;   
 **necessary time**: about ??h
 
-**Top 4: Integration of new developers/supporters by involving them into the 0.2 release.**   
-**objectives**: Learn how to contribute on real examples to lower entry barriers. Experienced developers are invited to help.
-**short description**: How to contribute? - Technical requirements, basic contribution rules, dealing with issues and PRs... Once you have made your first contribution the next one won't be difficult any more. We will improve the documentation, check and clean examples and write test and fix code depending on your skills.
-**lead/topic suggested by**: Uwe / Uwe  
-**participants**: x; y; z;   
-**necessary time**: from 4h up to one day (and more) depending on the overall timetable.
+**Top 4: Integration of new developers/supporters by involving them into the 0.2 release.**           
+**objectives**: Learn how to contribute on real examples to lower entry barriers. Experienced developers are invited to help.                                  
+**short description**: How to contribute? - Technical requirements, basic contribution rules, dealing with issues and PRs... Once you have made your first contribution the next one won't be difficult any more. We will improve the documentation, check and clean examples and write test and fix code depending on your skills.                                 
+**lead/topic suggested by**: Uwe / Uwe                                        
+**participants**: x; y; z;                                           
+**necessary time**: from 4h up to one day (and more) depending on the overall timetable.                         
 
 **Top 5: ~~Intensive work on documentation~~ Combined with Top4!**                                         
 **objectives**: ~~bringing the docu up to date~~                                
