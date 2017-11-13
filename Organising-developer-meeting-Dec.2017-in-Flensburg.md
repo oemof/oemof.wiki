@@ -65,6 +65,13 @@ If we have time, we could also start coding some stuff ;-)
 **participants**: x; y; z;   
 **necessary time**: about 4h?
 
+**Top 7: Multi Period Expansion / Investment and Scenario Definition**                                         
+**objectives**: Discuss if we want to provide this, gather ideas.                                
+**short description**: Multi-period investment can be a real benefit and I think this could really help leverage oemofs generic foundation by coupling dispatch and (multi-period) investment models. This could also be linked to a clever Scenario definition inside oemof!                 
+**lead?/topic suggested by**: Simon                                    
+**participants**: ?; ?; ?;                                                    
+ **necessary time**: about 1 h    
+
 {| subject
 | aims
 | short description
