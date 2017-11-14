@@ -1,6 +1,10 @@
 ## Date
 4.12.2017 about noon and end on 6.12.2017 around noon
 
+## Venue
+Wind Energy Technology Institute (WETI), Raum V 4.01
+https://goo.gl/maps/ftSSnTdjPxy
+
 leftover from issue:
 * solph roadmap/release??
 
