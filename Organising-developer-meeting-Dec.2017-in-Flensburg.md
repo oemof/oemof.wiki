@@ -6,8 +6,7 @@ leftover from issue:
 4.12.2017 about noon and end on 6.12.2017 around noon
 
 ## Venue
-Wind Energy Technology Institute (WETI), Raum V 4.01
-https://goo.gl/maps/ftSSnTdjPxy
+Wind Energy Technology Institute (WETI), Raum V 4.01, https://goo.gl/maps/ftSSnTdjPxy
 
 ## Coordination of working groups
 I suggest to gather a wishlist for workshop groups here. Please enter the topics you like to discuss, the objectives, a short discription of what you would like to have as content or maybe even how you would like to work in the group; you can also write whom you would like to join the group;
