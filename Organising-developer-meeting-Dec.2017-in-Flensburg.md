@@ -79,13 +79,15 @@ If we have time, we could also start coding some stuff ;-)
 **Top 6: oemof project management and PR**
 **objectives**: better organization of oemof's collorative development    
 **short description**: These are questions we should discuss:
+* evtl. Untergruppen bilden
 * Who is working on oemof and who is planning to contribute in which context (projects/PhDs) and topics? (Current and future projects, PhDs, developers, other participants)
 * Joint acquisition of Projects (collection of ideas for acquisition of Projects)
 * Would it be helpful if we handle oemof with project management tools /philosophy? (How often do we meet / who is organizing this?; Are tools required? own-cloud act.)
 * How often do we meet / who is organizing this?
 * Responsibilities PR (maintenance of web site, wishes for web site)
 * Responsibilities for code parts and features (ist die Person, die code geschrieben hat dafür verantwortlich? Und wenn ja, wie lange?)
-* Struktur code: wo gehört was in (z. B. Plot-Bibliothek, CSV-Reader: in oemof, außerhalb oemofs)? Wer kümmert sich drum? Welche Verlässlichkeit erwarten wir? Zuständigkeiten klären (auch für User-Fragen)
+* Struktur code: wo gehört was hin (z. B. Plot-Bibliothek, CSV-Reader: in oemof, außerhalb oemofs)? Wer kümmert sich drum? Welche Verlässlichkeit erwarten wir? Zuständigkeiten klären (auch für User-Fragen)
+* Wie machen wir oemof fit für neue Developer?
 * Organisation of code documentation
 * oemof roadmap (Future of feedinlib, demandlib, windpowerlib, ...)
 * Beitrag zu oemof und wissenschaftliche Reputation
