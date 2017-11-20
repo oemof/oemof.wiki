@@ -84,9 +84,12 @@ If we have time, we could also start coding some stuff ;-)
 * Would it be helpful if we handle oemof with project management tools /philosophy? (How often do we meet / who is organizing this?; Are tools required? own-cloud act.)
 * How often do we meet / who is organizing this?
 * Responsibilities PR (maintenance of web site, wishes for web site)
-* Responsibilities for code parts
+* Responsibilities for code parts and features (ist die Person, die code geschrieben hat dafür verantwortlich? Und wenn ja, wie lange?)
+* Struktur code: wo gehört was in (z. B. Plot-Bibliothek, CSV-Reader: in oemof, außerhalb oemofs)? Wer kümmert sich drum? Welche Verlässlichkeit erwarten wir? Zuständigkeiten klären (auch für User-Fragen)
 * Organisation of code documentation
 * oemof roadmap (Future of feedinlib, demandlib, windpowerlib, ...)
+* Beitrag zu oemof und wissenschaftliche Reputation
+
 
 **lead?/topic suggested by**: Editha  
 **participants**: x; y; z;   
