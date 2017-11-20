@@ -12,7 +12,7 @@ Wind Energy Technology Institute (WETI), Raum V 4.01, https://goo.gl/maps/ftSSnT
 
 **DRAFT**
 
-**Monday, 4.12.2017**
+#Monday, 4.12.2017**
 #14:00 - 14:30 Welcome
 #14:30 - 16:30 Top 1: oemof new projects and cooperations
 #16:30 - 17:00 Break
