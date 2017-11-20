@@ -12,25 +12,24 @@ Wind Energy Technology Institute (WETI), Raum V 4.01, https://goo.gl/maps/ftSSnT
 
 **DRAFT**
 
-### Monday, 4.12.2017**
+### Monday, 4.12.2017
 #### 14:00 - 14:30 Welcome
 #### 14:30 - 16:30 Top 1: oemof new projects and cooperations
 #### 16:30 - 17:00 Break
 #### 17:00 - 18:30 Top 4: Integration of new developers/supporters by involving them into the 0.2 release // parallel. Top 7: Multi Period Expansion / Investment and Scenario Definition
 
-Tuesday, 5.12.2017
+### Tuesday, 5.12.2017
+#### 09:00 - 12:30 Top 6: oemof project management and PR
+#### 12:30 - 14:00 Lunch
+#### 14:00 - 16:00 Top 2: heat components in oemof
+#### 16:00 - 16.30 Break
+#### 16:30 - 18:30 Top 3: Non-linear equations / objective expression
 
-09:00 - 12:30 Top 6: oemof project management and PR
-12:30 - 14:00 Lunch
-14:00 - 16:00 Top 2: heat components in oemof
-16:00 - 16.30 Break
-16:30 - 18:30 Top 3: Non-linear equations / objective expression
+#### parallel: Top 4: Integration of new developers/supporters by involving them into the 0.2 release
 
-parallel: Top 4: Integration of new developers/supporters by involving them into the 0.2 release
+### Wednesday, 6.12.2017
 
-Wednesday, 6.12.2017
-
-09:00 to noon Space
+#### 09:00 to noon Space
 
 
 ## Coordination of working groups
