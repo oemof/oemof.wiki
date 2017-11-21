@@ -29,7 +29,7 @@ Wind Energy Technology Institute (WETI), Raum V 4.01, https://goo.gl/maps/ftSSnT
 
 ### Wednesday, 6.12.2017
 
-#### 09:00 to noon Space
+#### 09:00 to noon Space for more
 
 
 ## Coordination of working groups
@@ -102,4 +102,7 @@ If we have time, we could also start coding some stuff ;-)
 **short description**: Multi-period investment can be a real benefit and I think this could really help leverage oemofs generic foundation by coupling dispatch and (multi-period) investment models. This could also be linked to a clever Scenario definition inside oemof!                 
 **lead?/topic suggested by**: Simon                                    
 **participants**: ?; ?; ?;                                                    
- **necessary time**: about 1 h    
+ **necessary time**: about 1 h
+
+**Space for more**
+ways for the inclusion of (optional) functionalities on the next developer meeting
