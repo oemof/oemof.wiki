@@ -104,5 +104,5 @@ If we have time, we could also start coding some stuff ;-)
 **participants**: ?; ?; ?;                                                    
  **necessary time**: about 1 h
 
-**Space for more**
-ways for the inclusion of (optional) functionalities on the next developer meeting
+**Space for more:**
+ways for the inclusion of (optional) functionalities on the next developer meeting (for example: outputlib)
