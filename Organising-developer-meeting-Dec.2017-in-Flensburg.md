@@ -59,7 +59,7 @@ _until I learn how to add tables to a GitHub wiki we have to leave it as plain t
 concrete example to generic formulations of constraint and objective expression. When do we actually want to model the problem not approximated, but with "real" non-linear or quadratic constraints (no problem in pyomo, and there exist open source solvers). However, for non-linear problems have problems, that we should provide initial solutions etc....
 If we have time, we could also start coding some stuff ;-)         
 **lead/topic suggested by**: Simon and Sarah             
-**participants**: Simon; Cord; Sarah; Uwe                 
+**participants**: Simon; Cord; Sarah; Uwe; Jann                 
 **necessary time**: 2- 3h          
 
 **Top 4: Integration of new developers/supporters by involving them into the 0.2 release.**           
