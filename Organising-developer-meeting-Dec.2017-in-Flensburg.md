@@ -94,7 +94,7 @@ If we have time, we could also start coding some stuff ;-)
 
 
 **lead?/topic suggested by**: Editha  
-**participants**: x; y; z;   
+**participants**: Berit; y; z;   
 **necessary time**: about 4h?
 
 **Top 7: Multi Period Expansion / Investment and Scenario Definition**                                         
