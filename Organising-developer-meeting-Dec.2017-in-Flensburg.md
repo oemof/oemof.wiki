@@ -54,7 +54,7 @@ proposals: oedb (Database not oemof, but connected);
 **objectives**: overview about existing heat components/possibilities in oemof; coordinating future work on heat components  
 **short description**: get an overview what is already existing, which projects are involved and how we can work together in the future. Jann and Caro already had a fruitful phone call with Cord who brought them up to date. Would like to follow up with focus on future work and its organization.
 **lead?/topic suggested by**: Caro  
-**participants**: Caro, Simon, Cord, Uwe, Jann  
+**participants**: Caro, Simon, Cord, Uwe, Jann, Philipp  
 **necessary time**: about 2-3h
 
 **Top 3: Non-linear equations / objective expression**             
@@ -70,7 +70,7 @@ If we have time, we could also start coding some stuff ;-)
 **objectives**: Learn how to contribute on real examples to lower entry barriers. Experienced developers are invited to help.                                  
 **short description**: How to contribute? - Technical requirements, basic contribution rules, dealing with issues and PRs... Once you have made your first contribution the next one won't be difficult any more. We will improve the documentation, check and clean examples and write test and fix code depending on your skills.                                 
 **lead/topic suggested by**: Uwe / Uwe                                        
-**participants**: x; y; z;                                           
+**participants**: Philipp; y; z;                                           
 **necessary time**: from 4h up to one day (and more) depending on the overall timetable.                         
 
 **Top 5: ~~Intensive work on documentation~~ Combined with Top4!**                                         
