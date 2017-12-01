@@ -6,8 +6,6 @@ Wind Energy Technology Institute (WETI), Raum V 4.01, https://goo.gl/maps/ftSSnT
 
 ## Agenda
 
-**DRAFT**
-
 ### Monday, 4.12.2017
 #### 14:00 - 14:30 Welcome + short self introduction (max. 1 min)
 #### 14:30 - 16:00 Top 1: oemof new projects and cooperations // parallel: Top 8: Last consultation on topics concerning v0.2
@@ -52,7 +50,7 @@ proposals: oedb (Database not oemof, but connected);
 **objectives**: overview about existing heat components/possibilities in oemof; coordinating future work on heat components  
 **short description**: get an overview what is already existing, which projects are involved and how we can work together in the future. Jann and Caro already had a fruitful phone call with Cord who brought them up to date. Would like to follow up with focus on future work and its organization.
 **lead?/topic suggested by**: Caro  
-**participants**: Caro, Simon, Cord, Uwe, Jann, Philipp  
+**participants**: Caro; Simon; Cord; Uwe; Jann; Philipp  
 **necessary time**: about 2-3h
 
 **Top 3: Non-linear equations / objective expression**             
@@ -61,14 +59,14 @@ proposals: oedb (Database not oemof, but connected);
 concrete examples to generic formulations of constraint and objective expression. When do we actually want to model the problem not approximated, but with "real" non-linear or quadratic constraints (no problem in pyomo, and there exist open source solvers). However, for non-linear problems have problems, that we should provide initial solutions etc....
 If we have time, we could also start coding some stuff ;-)         
 **lead/topic suggested by**: Simon and Sarah             
-**participants**: Simon; Cord; Sarah; Uwe; Jann                 
+**participants**: Simon; Cord; Sarah; Uwe; Jann; Caro                 
 **necessary time**: 2- 3h          
 
 **Top 4: Integration of new developers/supporters by involving them into the 0.2 release.**           
 **objectives**: Learn how to contribute on real examples to lower entry barriers. Experienced developers are invited to help.                                  
 **short description**: How to contribute? - Technical requirements, basic contribution rules, dealing with issues and PRs... Once you have made your first contribution the next one won't be difficult any more. We will improve the documentation, check and clean examples and write test and fix code depending on your skills.                                 
 **lead/topic suggested by**: Uwe / Uwe                                        
-**participants**: Philipp; y; z;                                           
+**participants**: Philipp; Caro                                    
 **necessary time**: from 4h up to one day (and more) depending on the overall timetable.                         
 
 **Top 5: ~~Intensive work on documentation~~ Combined with Top4!**                                         
@@ -96,7 +94,7 @@ If we have time, we could also start coding some stuff ;-)
 
 
 **lead?/topic suggested by**: Editha  
-**participants**: Berit; y; z;   
+**participants**: Berit; Caro
 **necessary time**: about 4h?
 
 **Top 7: Multi Period Expansion / Investment and Scenario Definition**                                         
