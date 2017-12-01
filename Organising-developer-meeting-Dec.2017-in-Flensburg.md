@@ -105,8 +105,11 @@ If we have time, we could also start coding some stuff ;-)
  **necessary time**: about 1 h
 
 **Top 8: Last consultation on topics concerning v0.2**
-**participants**:
-
+**objectives**:                          
+**short description**:       
+**lead?/topic suggested by**:                              
+**participants**:                                                 
+ **necessary time**: about 1 h
 
 **Space for more:**
 ways for the inclusion of (optional) functionalities on the next developer meeting (for example: outputlib)
