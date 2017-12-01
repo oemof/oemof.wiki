@@ -13,8 +13,9 @@ Wind Energy Technology Institute (WETI), Raum V 4.01, https://goo.gl/maps/ftSSnT
 **DRAFT**
 
 ### Monday, 4.12.2017
-#### 14:00 - 14:30 Welcome
-#### 14:30 - 16:30 Top 1: oemof new projects and cooperations
+#### 14:00 - 14:30 Welcome + short self introduction (max. 1 min)
+#### 14:30 - 16:00 Top 1: oemof new projects and cooperations // parallel: Top 8: Last consultation on topics concerning v0.2
+#### 16:00 - 16:30 Presentation of results from Top 1 for all
 #### 16:30 - 17:00 Break
 #### 17:00 - 18:30 Top 4: Integration of new developers/supporters by involving them into the 0.2 release // parallel: Top 7: Multi Period Expansion / Investment and Scenario Definition
 
@@ -109,6 +110,10 @@ If we have time, we could also start coding some stuff ;-)
 **lead?/topic suggested by**: Simon                                    
 **participants**: ?; ?; ?;                                                    
  **necessary time**: about 1 h
+
+**Top 8: Last consultation on topics concerning v0.2**
+**participants**:
+
 
 **Space for more:**
 ways for the inclusion of (optional) functionalities on the next developer meeting (for example: outputlib)
