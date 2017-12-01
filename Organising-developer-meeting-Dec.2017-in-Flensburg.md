@@ -38,7 +38,7 @@ _until I learn how to add tables to a GitHub wiki we have to leave it as plain t
 **short description**: I would like to clarify procedures and responsibilities for acquisition and dissemination activities in the different working groups to improve internal communication; Talk about target groups we want to reach to become oemof user or even developer (and how we can join forces to reach them); Furthermore talk about future topics we would like to develop projects for; I would be glad if the Flensburg group leaders could join that working group (Jochen Wendiggensen, Olav Hohmeyer,???) as well as those developing new projects (Ulf?,??) and if the need for future work could be discussed previous to the meeting in the groups.  
 **Input about projects using/developing oemof for the preparation of the Top**:
 past: SMENOS (using, RLI), BBB/(WindNODE) (using, RLI)
-ongoing: phd-Uwe (dev., RLI), oemof_heat (dev., RLI), 
+ongoing: phd-Uwe (dev., RLI), oemof_heat (dev., RLI), oemof_offgrid_app (dev., RLI), WindNODE (using, RLI)
 proposals: oedb (Database not oemof, but connected); 
 **joining efforts; joining models** Please reflect if we want to push that
 
