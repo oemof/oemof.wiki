@@ -95,7 +95,7 @@ If we have time, we could also start coding some stuff ;-)
 
 **lead?/topic suggested by**: Editha  
 **participants**: Berit; Caro
-**necessary time**: about 4h?
+**necessary time**: now it is 3.5h maybe we need less time... 
 
 **Top 7: Multi Period Expansion / Investment and Scenario Definition**                                         
 **objectives**: Discuss if we want to provide this, gather ideas.                                
