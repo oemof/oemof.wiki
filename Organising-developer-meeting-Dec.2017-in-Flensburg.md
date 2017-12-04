@@ -19,7 +19,7 @@ Wind Energy Technology Institute (WETI), Raum V 4.01, https://goo.gl/maps/ftSSnT
 #### 12:30 - 14:00 Lunch
 #### 14:00 - 16:00 Top 2: heat components in oemof
 #### 16:00 - 16.30 Break
-#### 16:30 - 18:30 Top 3: Non-linear equations / objective expression
+#### 16:30 - 18:30 Top 3: Non-linear equations / objective expression // parallel: architecture of new outputlib
 
 ### Wednesday, 6.12.2017
 
