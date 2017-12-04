@@ -123,3 +123,8 @@ ich arbeite nicht direkt mit Oemof, sondern mit der Windpowerlib. Sie ist eine L
 
 - Berechnung von Speicherkapazitäten in Abhängigkeit von Autarkiegrad und Systemgröße (Region, Stadt, Stadt-Umland, Kommune, Quartier) für regionale Stromversorgungsszenarien (Energieregionen), Region Osnabrück-Steinfurt
 - Berechnung von Wirtschaftlichkeit von Quartierspeichern mit Vergleich zu einzelnen Haushaltsspeichern --> Quartierspeicher-App, s. Elisa
+
+#### open_eGo
+
+Für das open_eGo Projekt verwenden wir RenpassG!S für eine einfache Marktsimulation die auf oemof basiert. Das Modell ist unter: https://github.com/znes/renpass_gis zu finden und verwendet folgendes Szenario-Setting: https://github.com/znes/FlEnS/tree/features/ego-timeseries/open_eGo. 
+Im wesentlichen werden hierbei stündliche Kraftwerkseinsätze für die weitere Netzberechnung berechnet und vorgegeben.
