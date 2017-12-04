@@ -120,3 +120,8 @@ Wir setzen oemof in WindNODE ein, in 2 verschiedenen Regionen für unterschiedli
 #### Sabine
 
 ich arbeite nicht direkt mit Oemof, sondern mit der Windpowerlib. Sie ist eine Library von Oemof - mit ihr können Einspeisezeitreihen von Windenergieanlagen erzeugt werden, welche dann ein Input für Oemof sein können.
+
+#### Caro
+
+- Berechnung von Speicherkapazitäten in Abhängigkeit von Autarkiegrad und Systemgröße (Region, Stadt, Stadt-Umland, Kommune, Quartier) für regionale Energiesysteme (Energieregionen)
+- Berechnung von Wirtschaftlichkeit von Quartierspeichern mit Vergleich zu einzelnen Haushaltsspeichern --> Quartierspeicher-App, s. Elisa
