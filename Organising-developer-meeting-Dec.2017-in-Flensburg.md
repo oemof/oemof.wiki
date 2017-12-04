@@ -23,7 +23,9 @@ Wind Energy Technology Institute (WETI), Raum V 4.01, https://goo.gl/maps/ftSSnT
 
 ### Wednesday, 6.12.2017
 
-#### 09:00 to 12:00 Space for more
+#### 09:00 to 10:00 How to develop the code base and deal with contributions?
+
+#### 10:00 to 12:00 Space for more
 
 
 ## Coordination of working groups
