@@ -1,14 +1,12 @@
 #### Elisa
 
 Ostdeutschland-Modell
-- Haben wir im Projekt SmartEnergy Ostdeutschland (SmEnOs) erstellt
-- Eines der ersten oemof-Anwendungsprojekte, wo auch noch viel Zeit in die Entwicklung geflossen ist
+- wurde im Projekt SmartEnergy Ostdeutschland (SmEnOs) erstellt
+- Eines der ersten oemof-Anwendungsprojekte
 - 6 Knoten auf Bundeslandebene (Strom und Wärme)
 - Im status quo werden die Erzeuger aus Kraftwerksdatenbank und energymap abgebildet
 - Dispatch-optimierung, keine Investitionsoptimierung
 - Fragestellung, die wir beantwortet haben: wie groß ist der EE-Überschuss im Status Quo und in zwei Zukunftsszenarien?
-- Fragestellungen, die wir gerne beantwortet hätten: welche Auswirkungen haben bestimmte Technologieentwicklungen auf das Gesamtsystem?
-- (im Projekt wurde inhaltlich nicht allzu hoch gegriffen, methodisch hat es uns aber viel gebracht)
 
 Brandenburg-Modell  
 Basis für die Studie „Untersuchungen zur Energiestrategie Brandenburgs“:  
