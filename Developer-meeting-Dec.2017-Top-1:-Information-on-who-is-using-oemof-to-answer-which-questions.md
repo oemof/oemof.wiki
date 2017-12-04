@@ -121,5 +121,5 @@ ich arbeite nicht direkt mit Oemof, sondern mit der Windpowerlib. Sie ist eine L
 
 #### Caro
 
-- Berechnung von Speicherkapazitäten in Abhängigkeit von Autarkiegrad und Systemgröße (Region, Stadt, Stadt-Umland, Kommune, Quartier) für regionale Energiesysteme (Energieregionen), Region Osnabrück-Steinfurt
+- Berechnung von Speicherkapazitäten in Abhängigkeit von Autarkiegrad und Systemgröße (Region, Stadt, Stadt-Umland, Kommune, Quartier) für regionale Stromversorgungsszenarien (Energieregionen), Region Osnabrück-Steinfurt
 - Berechnung von Wirtschaftlichkeit von Quartierspeichern mit Vergleich zu einzelnen Haushaltsspeichern --> Quartierspeicher-App, s. Elisa
