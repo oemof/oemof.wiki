@@ -21,7 +21,7 @@ Wind Energy Technology Institute (WETI), Raum V 4.01, https://goo.gl/maps/ftSSnT
 #### parallel to all Tuesday topics: Top 4: Integration of new developers/supporters by involving them into the 0.2 release
 #### 09:00 - 12:30 Top 6: oemof project management and PR
 #### 12:30 - 14:00 Lunch
-#### 14:00 - 16:00 report from break-out groups // heat components in oemof (PyTE)
+#### 14:00 - 16:00 Report from break-out groups // heat components in oemof (PyTE)
 #### 16:00 - 16.15 Break
 #### 16:15 - 17:30 Top 3: heat components in oemof (how to integrate new projects/requirements?) // parallel: redesign/review of documentation (how to lower the entry barrier for new users?)
 #### 17:30 - 16:30 What is oemof (towards a common vision)?
@@ -30,7 +30,7 @@ Wind Energy Technology Institute (WETI), Raum V 4.01, https://goo.gl/maps/ftSSnT
 
 #### 09:00 to 11:00 Communication & Workflows (dev-Forum, decision processes, knowledge transfer to new people, working in smaller groups, ...) // parallel: oemof-Book // parallel: responsibilities and roles (integrating new developers)
 
-#### 11:00 to 11:15 break
+#### 11:00 to 11:15 Break
 
 #### 11:15 to 11:45 Report from break-out groups
 
