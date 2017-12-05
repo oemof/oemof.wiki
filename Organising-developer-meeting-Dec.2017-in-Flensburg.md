@@ -1,3 +1,7 @@
+## Whiteboard
+
+Wishlist: https://www.dropbox.com/sh/yd984fm5xxpp10v/AADTxzuJak2VZjkhWF47XNIka?dl=0
+
 ## Date
 4.12.2017 about noon and end on 6.12.2017 around noon
 
