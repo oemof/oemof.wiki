@@ -1,8 +1,8 @@
 # oemof organisation wiki
 
 # Meetings 
-[[April 2016]]
-[[May 2017]]
-[[December 2017]
+[[Meeting April 2016]]
+[[Meeting May 2017]]
+[[Meeting December 2017]]
 
 # Next meeting
