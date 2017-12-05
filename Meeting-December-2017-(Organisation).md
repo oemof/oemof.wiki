@@ -22,15 +22,19 @@ Wind Energy Technology Institute (WETI), Raum V 4.01, https://goo.gl/maps/ftSSnT
 #### 09:00 - 12:30 Top 6: oemof project management and PR
 #### 12:30 - 14:00 Lunch
 #### 14:00 - 16:00 Top 2: heat components in oemof // parallel: redesign/review of documentation (how to lower the entry barrier for new users?)
-#### 16:00 - 16.30 Break
-#### 16:30 - 18:30 Top 3: Non-linear equations / objective expression // parallel: architecture of new outputlib
+#### 16:00 - 16.20 Break
+#### 16:30 - 17:30 Top 3: heat components in oemof (how to integrate new projects/requirements?) // parallel: redesign/review of documentation (how to lower the entry barrier for new users?)
+#### 17:30 - 16:30 What is oemof (towards a common vision)?
 
 ### Wednesday, 6.12.2017
 
-#### 09:00 to 10:00 How to develop the code base and deal with contributions?
+#### 09:00 to 11:00 Communication & Workflows (dev-Forum, decision processes, knowledge transfer to new people, working in smaller groups, ...) // parallel: oemof-Book // parallel: responsibilities and roles (integrating new developers)
 
-#### 10:00 to 12:00 Space for more
+#### 11:00 to 11:15 break
 
+#### 11:15 to 11:45 Report from break-out groups
+
+#### 11:45 to 12:00 Conclusion and farewell
 
 ## Coordination of working groups
 I suggest to gather a wishlist for workshop groups here. Please enter the topics you like to discuss, the objectives, a short discription of what you would like to have as content or maybe even how you would like to work in the group; you can also write whom you would like to join the group;
