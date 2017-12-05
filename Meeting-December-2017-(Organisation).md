@@ -22,8 +22,8 @@ Wind Energy Technology Institute (WETI), Raum V 4.01, https://goo.gl/maps/ftSSnT
 #### 09:00 - 12:30 Top 6: oemof project management and PR
 #### 12:30 - 14:00 Lunch
 #### 14:00 - 16:00 Top 2: heat components in oemof // parallel: redesign/review of documentation (how to lower the entry barrier for new users?)
-#### 16:00 - 16.20 Break
-#### 16:30 - 17:30 Top 3: heat components in oemof (how to integrate new projects/requirements?) // parallel: redesign/review of documentation (how to lower the entry barrier for new users?)
+#### 16:00 - 16.15 Break
+#### 16:15 - 17:30 Top 3: heat components in oemof (how to integrate new projects/requirements?) // parallel: redesign/review of documentation (how to lower the entry barrier for new users?)
 #### 17:30 - 16:30 What is oemof (towards a common vision)?
 
 ### Wednesday, 6.12.2017
