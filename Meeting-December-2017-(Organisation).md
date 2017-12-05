@@ -24,7 +24,7 @@ Wind Energy Technology Institute (WETI), Raum V 4.01, https://goo.gl/maps/ftSSnT
 #### 14:00 - 16:00 Report from break-out groups // heat components in oemof (PyTE)
 #### 16:00 - 16.15 Break
 #### 16:15 - 17:30 Top 3: heat components in oemof (how to integrate new projects/requirements?) // parallel: redesign/review of documentation (how to lower the entry barrier for new users?) and other TODOs
-#### 17:30 - 16:30 What is oemof (towards a common vision)?
+#### 17:30 - 18:30 What is oemof (towards a common vision)?
 
 ### Wednesday, 6.12.2017
 
