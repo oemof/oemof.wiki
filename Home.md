@@ -4,4 +4,4 @@
 * [[Meeting May 2017]]
 
 ### Listings
-* [[Existing models (german)]]
+* [[Existing models]] (german)
