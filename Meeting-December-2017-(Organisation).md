@@ -30,7 +30,7 @@ Wind Energy Technology Institute (WETI), Raum V 4.01, https://goo.gl/maps/ftSSnT
 
 ### Wednesday, 6.12.2017
 
-#### 09:00 to 11:00 Communication & Workflows (dev-Forum, decision processes, knowledge transfer to new people, working in smaller groups, ...) // parallel: oemof-Book // parallel: responsibilities and roles (integrating new developers)
+#### 09:00 to 11:15 Communication & Workflows (dev-Forum, decision processes, knowledge transfer to new people, working in smaller groups, ...) // parallel: oemof-Book // parallel: responsibilities and roles (integrating new developers)
 
 #### 11:15 to 11:30 Break
 
