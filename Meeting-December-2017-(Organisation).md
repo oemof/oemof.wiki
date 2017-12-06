@@ -32,11 +32,15 @@ Wind Energy Technology Institute (WETI), Raum V 4.01, https://goo.gl/maps/ftSSnT
 
 #### 09:00 to 11:00 Communication & Workflows (dev-Forum, decision processes, knowledge transfer to new people, working in smaller groups, ...) // parallel: oemof-Book // parallel: responsibilities and roles (integrating new developers)
 
-#### 11:00 to 11:15 Break
+#### 11:15 to 11:30 Break
 
-#### 11:15 to 11:45 Report from break-out groups
+#### 11:30 to 12:30 Architecture of new outputlib // Open space
 
-#### 11:45 to 12:00 Conclusion and farewell
+#### 12:30 to 14:00 Lunch
+
+#### 14:00 to 15:00 Open space
+
+#### 15:00 to 15:20 Conclusion and farewell
 
 ## Coordination of working groups
 I suggest to gather a wishlist for workshop groups here. Please enter the topics you like to discuss, the objectives, a short discription of what you would like to have as content or maybe even how you would like to work in the group; you can also write whom you would like to join the group;
