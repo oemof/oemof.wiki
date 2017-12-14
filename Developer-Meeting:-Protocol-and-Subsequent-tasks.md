@@ -134,7 +134,7 @@ A list of the wishes from the flipchart wishlist sorted by subject:
 |proposal for decision process| Caro (Berit)|
 |proposal for review process (Pull R.)| |
 |add indice explanation to documentation | Sarah|
-|*[] define extend of oemof functionalities| |
+|define extend of oemof functionalities| |
 
 
 
