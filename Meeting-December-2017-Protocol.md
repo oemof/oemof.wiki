@@ -140,6 +140,19 @@ A list of the wishes from the flipchart wishlist sorted by subject:
 |proposal for review process (Pull R.)| |
 |add indice explanation to documentation | Sarah|
 |define extent of oemof functionalities| |
+|Wartung der Verantwortungen (der Github-Teams → Entscheidungen in Kleingruppen)|	Uwe (alle)|
+|Verantwortungen über Teams im Wiki (rules decision making doku)|	Birgit|
+|Regelmäßige Telko wiederbeleben|	Tillmann|
+|„Developer Welcome“ verbessern|	Jann|
+|Betreuung Website – Publikationen ergänzen| 	Caro|
+|Vorbereitung nächstes D-Treffen|	Jann|
+|Vorbereitung nächstes U-Treffen|	Sarah|
+|Dev-User Meeting prominenter bewerben (häufiger?)|	Caro|
+|Entwicklungsideen sammeln	|
+|Doku: How to fix the documentation|	Caro|
+|Webkos: Abbau von Hemmnissen|	|
+|Protokoll scheiben|	PK|
+
 
 
 
