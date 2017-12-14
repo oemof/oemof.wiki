@@ -1,26 +1,25 @@
 ### List of attending persons
 RLI: 
-Berit Müller
-Editha Kötter
-Caroline Möller
-Jann Launer 
-Sarah Berendes
-Uwe Krien
-Philipp Kassing
-Sabine Haas
-Birgit Schachler
+Berit Müller,
+Editha Kötter,
+Caroline Möller,
+Jann Launer,
+Sarah Berendes,
+Uwe Krien,
+Philipp Kassing,
+Sabine Haas,
+Birgit Schachler,
 
 Beuth Hochschule:
 Tillmann Bors
 
 ZNES: 
-Simon Hilpert 
-Cord Kaldemeyer
-Stephan Günther
-Henning
-Martin
-Christian 
-Clemens 
+Simon Hilpert,
+Cord Kaldemeyer,
+Stephan Günther,
+Henning Thiesen,
+Martin Söthe,
+Kristian Reincke,
 Francesco Witte
 
 ### Adjusted Agenda 
