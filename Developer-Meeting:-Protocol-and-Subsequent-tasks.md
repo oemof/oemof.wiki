@@ -73,7 +73,7 @@ alternatively one could introduce a tag that would correspond to the team as it 
 -goodbye 
 
 ### Wishes
-A list of the wishes from the flipchart wishlist sorted by subject.
+A list of the wishes from the flipchart wishlist sorted by subject:
 
 #### Presentation of oemof / PR-strategy
 
