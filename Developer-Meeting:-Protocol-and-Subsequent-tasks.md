@@ -9,12 +9,14 @@ Uwe Krien
 Philipp Kassing
 Sabine Haas 
 
-Uni Flensburg: 
+ZNES: 
 Simon Hilpert 
 Cord Kaldemeyer
 Stephan Günther
-
-University of Applied Sciences: 
+Henning
+Martin
+Christian 
+Clemens 
 Francesco Witte
 
 ### Adjusted Agenda 
