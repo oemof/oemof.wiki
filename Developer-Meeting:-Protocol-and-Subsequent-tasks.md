@@ -72,6 +72,45 @@ alternatively one could introduce a tag that would correspond to the team as it 
 14:00 
 -goodbye 
 
+### Wishes
+#### Presentation of oemof / PR-strategy
+
+* use news function
+* mails
+* add oemof projects on website
+* establish an overview over papers/publications
+* improve links
+* use openmod forum for PR/News
+* improve and adapt documentation
+* realise the role of the oeomof book
+
+#### Transfer experience
+
+* integrate new developers
+* define review process
+* define what "newbs" should/could do
+* care for continuity and stability
+* Regular telcos (organised by "newbs")
+* developer forum
+* Dialogue btw. users and developers
+  * good system
+  * good presence
+  -> Forum
+
+#### Decisions
+
+* establish a tool for making decisions
+* make decisions in heterogenous subgroups
+
+#### Philosophy/vision
+* develop a common vision/philosophy for oemof
+* define and confine range of oemof's functionality
+
+#### Other points I currently don't understand what they refer to (please help!)
+* "übergeordnetes Kümmerboard"
+* index descriptions
+
+
 ### Work packages and responsibility 
 | Work package/ task | Responsible Person |
 | ------------- | ------------- |
