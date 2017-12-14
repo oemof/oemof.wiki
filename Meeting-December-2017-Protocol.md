@@ -7,7 +7,11 @@ Jann Launer
 Sarah Berendes
 Uwe Krien
 Philipp Kassing
-Sabine Haas 
+Sabine Haas
+Birgit Schachler
+
+Beuth Hochschule:
+Tillmann Bors
 
 ZNES: 
 Simon Hilpert 
