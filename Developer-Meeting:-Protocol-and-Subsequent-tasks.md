@@ -124,7 +124,7 @@ A list of the wishes from the flipchart wishlist sorted by subject:
 |Please text| |
 |Website updates| Jann|
 |Transmit wishlist in wiki |Jann|
-|Doku- improvement| PK| 
+|Documentation- improvement| PK| 
 |Developer Rules| |
 |upload rules visibly|Birgit|
 |complement paper | Cord|
