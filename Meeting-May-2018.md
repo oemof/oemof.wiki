@@ -4,4 +4,5 @@ Preliminary list of topics for the agenda:
 
 * wishlist and tasks of last developer meeting (<https://github.com/oemof/organisation/wiki/Developer-Meeting:-Protocol-and-Subsequent-tasks>)
 * licensing under oemof-developer group (<https://github.com/oemof/oemof/issues/406>)
+* How do we see models, scenarios, energy-systems...? <https://github.com/oemof/oemof/issues/140#issuecomment-370465145>
 
