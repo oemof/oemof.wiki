@@ -1,6 +1,12 @@
-The next developer meeting will take place 7. - 9. May and is planned to take place in Magdeburg.
+### Date
 
-Preliminary list of topics for the agenda:
+The next developer meeting will take place in Magdeburg in May 2018. starting on Monday 07.05.18 at about noon and ending on Wednesday, 09.05.18 also about noon.
+
+### Venue
+
+Uni Magdeburg
+
+### Preliminary list of topics for the agenda:
 
 * wishlist and tasks of last developer meeting (<https://github.com/oemof/organisation/wiki/Developer-Meeting:-Protocol-and-Subsequent-tasks>)
 * licensing under oemof-developer group (<https://github.com/oemof/oemof/issues/406>)
