@@ -17,3 +17,4 @@ Universitätspl. 2
 * Automatic creating of buses when instantiating components <https://github.com/oemof/oemof/issues/304#issuecomment-370464133>
 * Restructuring of `EnergySystem` and `Model` structure
 * Do we want dictionaries as attribute? In the `param_results` the dictionary is dissolved [PR437](https://github.com/oemof/oemof/pull/437)
+* How can we improve the documentation? How can technical and mathematical description of components become more clear?
