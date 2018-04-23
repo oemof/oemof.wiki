@@ -21,10 +21,10 @@ Universitätspl. 2
 * Are extra constraints created by busses with only one in and outflow a performance issue?
 
 Attendants
-uvchik
-gnn
-fgitte
-c-moeller
-jnnr
-Franziska
-Mascha
+* uvchik
+* gnn
+* fgitte
+* c-moeller
+* jnnr
+* Franziska
+* Mascha
