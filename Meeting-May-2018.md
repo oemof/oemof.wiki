@@ -20,7 +20,7 @@ Universitätspl. 2
 * How can we improve the documentation? How can technical and mathematical description of components become more clear?
 * Are extra constraints created by busses with only one in and outflow a performance issue?
 
-Attendants
+### Attendants
 * uvchik
 * gnn
 * fgitte
