@@ -23,7 +23,7 @@ Universitätspl. 2
 ### Attendants
 * uvchik
 * gnn
-* fgitte
+* fwitte
 * c-moeller
 * jnnr
 * Franziska
