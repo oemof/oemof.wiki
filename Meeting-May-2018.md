@@ -19,6 +19,7 @@ Universitätspl. 2
 * Do we want dictionaries as attribute? In the `param_results` the dictionary is dissolved [PR437](https://github.com/oemof/oemof/pull/437)
 * How can we improve the documentation? How can technical and mathematical description of components become more clear?
 * Are extra constraints created by busses with only one in and outflow a performance issue?
+* How do people use the pv-lib? Are there any experiences on modeling solar thermal plants / Concentrating solar power?
 
 ### Attendants
 * uvchik
