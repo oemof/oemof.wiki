@@ -28,4 +28,4 @@ Universitätspl. 2
 * fwitte
 * c-moeller
 * jnnr
-* Franziska
+* FranziPl
