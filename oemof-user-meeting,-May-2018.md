@@ -25,7 +25,7 @@ http://www.openstreetmap.org/search?query=geb%C3%A4ude%2029%20Magdeburg#map=19/5
 
 13:00 - 15:00
 * Presentation of using oemof to validate real data of PV battery systems and simulate electric vehicles in combniation with a PV battery system [Bastian Hackenberg]
-* Handling of input data (excel-reader, csv-reader, data base) [interactive session]
+* Handling of input data (excel-reader, csv-reader, data base) [interactive working group]
 
 **15:00 - 15:15 Coffee break**
 
@@ -34,7 +34,7 @@ http://www.openstreetmap.org/search?query=geb%C3%A4ude%2029%20Magdeburg#map=19/5
 * Handling complex energy system models (multi-demands, multi-commodities, multi-region, ...) [interactive session]
 
 17:15 - 18:00 (MAYBE)
-* Linear optimal power flow (LOPF) vs. transshipment model [interactive session]
+* Linear optimal power flow (LOPF) vs. transshipment model [interactive working group]
 
 18:00 - 18:30
 * Feedback round and collecting open questions and wishes for the future
