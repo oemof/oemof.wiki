@@ -29,4 +29,3 @@ Universitätspl. 2
 * c-moeller
 * jnnr
 * Franziska
-* Mascha
