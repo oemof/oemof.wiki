@@ -33,7 +33,7 @@ http://www.openstreetmap.org/search?query=geb%C3%A4ude%2029%20Magdeburg#map=19/5
 
 15:15 - 17:15
 * Presentation of the applications "GridCon" and "economics_BAUM" which deal with the electrification of agricultural machines [Michael Stöhr]
-* Handling complex energy system models (multi-demands, multi-commodities, multi-region, ...) [interactive session]
+* Handling complex energy system models (multi-demands, multi-commodities, multi-region, ...) [interactive working group]
 
 17:15 - 18:00 (MAYBE)
 * Linear optimal power flow (LOPF) vs. transshipment model [interactive working group]
