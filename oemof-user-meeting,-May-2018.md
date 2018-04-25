@@ -3,9 +3,37 @@
 The oemof user meeting takes place in Magdeburg on May 8th 2018, starting from 10 am. Optionally we have the chance to discuss further at a dinner on the evening of May 8th and in the morning of May 9th.
 
 # Venue
+
 OVgU Gebäude 29
 Universitätspl. 2
 39106 Magdeburg
 http://www.openstreetmap.org/search?query=geb%C3%A4ude%2029%20Magdeburg#map=19/52.13891/11.64581
 
 # Agenda
+
+10:00 - 10:30
+Short introduction round and collecting possible topics which haven't found the way on the agenda yet. We have the possibility to create parallel sessions.
+
+10:30 - 11:30
+* What's new in oemof v0.2.1 and what is planned in the future [Uwe Krien]
+* How to switch easily from v0.1 to v0.2
+
+11:30 - 12:00
+* Presentation of the new feedinlib and the open_FRED data set [Jonathan Amme]
+
+**12:00 - 13:00 Lunch break**
+
+13:00 - 15:00
+* Presentation of using oemof to validate real data of PV battery systems and simulate electric vehicles in combniation with a PV battery system [Bastian Hackenberg]
+* Handling of input data (excel-reader, csv-reader, data base) [interactive session]
+
+**15:00 - 15:15 Coffee break**
+
+15:15 - 17:15
+* Presentation of the applications "GridCon" and "economics_BAUM" which deal with the electrification of agricultural machines [Michael Stöhr]
+* Handling complex energy system models (multi-demands, multi-commodities, multi-region, ...) [interactive session]
+
+17:15 - 18:00
+* Linear optimal power flow (LOPF) vs. transshipment model [interactive session]
+
+18:00 - 18:30 Feedback round and collecting open questions and wishes for the future
