@@ -12,7 +12,7 @@ http://www.openstreetmap.org/search?query=geb%C3%A4ude%2029%20Magdeburg#map=19/5
 # Agenda
 
 10:00 - 10:30
-* Short introduction round and collecting possible topics which haven't found the way on the agenda yet. We have the possibility to create parallel sessions.
+* Short introduction round and collecting possible topics which haven't found the way on the agenda yet. We still have the possibility to set up parallel working groups.
 
 10:30 - 11:30
 * What's new in oemof v0.2.1 and what is planned in the future [Uwe Krien]
