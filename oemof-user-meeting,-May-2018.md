@@ -14,7 +14,7 @@ http://www.openstreetmap.org/search?query=geb%C3%A4ude%2029%20Magdeburg#map=19/5
 **Workshop language is English.**
 
 10:00 - 10:30
-* Short introduction round and collecting possible topics which haven't found the way on the agenda yet. We still have the possibility to set up parallel working groups.
+* Short introduction round and collecting possible topics* which haven't found the way on the agenda yet. We still have the possibility to set up parallel working groups.
 
 10:30 - 11:30
 * What's new in oemof v0.2.1 and what is planned in the future [Uwe Krien]
@@ -40,3 +40,6 @@ http://www.openstreetmap.org/search?query=geb%C3%A4ude%2029%20Magdeburg#map=19/5
 
 18:00 - 18:30
 * Feedback round and collecting open questions and wishes for the future
+
+
+*there is already one: we have the possibility to give an introduction into oemof at the Summerschool supported by the WorldBank; who can create a WS/Tutorial... to spread oemof? maybe you can discuss who would join a group to prepare that (topic from Berit who will not be there)
