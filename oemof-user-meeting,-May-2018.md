@@ -1,21 +1,15 @@
-# Date
+## Date
 
 The oemof user meeting takes place in Magdeburg on **May 8th 2018**, starting from **10 am**. Optionally we have the chance to discuss further at a **dinner** on the **evening of May 8th** and continue the working groups in the **morning of May 9th**.
 
-# Venue
+## Venue
 
 OVGU Gebäude 29
 Universitätspl. 2
 39106 Magdeburg
 http://www.openstreetmap.org/search?query=geb%C3%A4ude%2029%20Magdeburg#map=19/52.13891/11.64581
 
-# Agenda
-
-Monday, 07.05.
-
-Tuesday, 08.05
-
-Wednesday, 09.05
+## Agenda
 
 **Workshop language is English.**
 
