@@ -21,7 +21,7 @@ Protocols will be collected here [[https://piratenpad.de/p/oemof_dev_may_2018]]
 
 #### Topic: Improving usability
 
-* Improving the outputlib
+* Improving the outputlib (jnnr, FranziPl)
   * https://github.com/oemof/oemof/issues/475
   * https://github.com/oemof/oemof/issues/473
 * How can we improve the documentation? How can technical and mathematical description of components become more clear? 
