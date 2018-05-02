@@ -42,4 +42,4 @@ http://www.openstreetmap.org/search?query=geb%C3%A4ude%2029%20Magdeburg#map=19/5
 * Feedback round and collecting open questions and wishes for the future
 
 
-* there is already one: we have the possibility to give an introduction into oemof at the Summerschool supported by the WorldBank; who can create a WS/Tutorial... to spread oemof? maybe you can discuss who would join a group to prepare that (topic from Berit who will not be there)
+* There is already one: we have the possibility to give an introduction into oemof at the Summerschool supported by the WorldBank; who can create a WS/Tutorial... to spread oemof? maybe you can discuss who would join a group to prepare that (topic from Berit who will not be there)
