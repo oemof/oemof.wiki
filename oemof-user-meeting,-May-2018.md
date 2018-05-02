@@ -11,6 +11,12 @@ http://www.openstreetmap.org/search?query=geb%C3%A4ude%2029%20Magdeburg#map=19/5
 
 # Agenda
 
+Monday, 07.05.
+
+Tuesday, 08.05
+
+Wednesday, 09.05
+
 **Workshop language is English.**
 
 10:00 - 10:30
