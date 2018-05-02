@@ -9,7 +9,15 @@ Universitätspl. 2
 39106 Magdeburg  
 <http://www.openstreetmap.org/search?query=geb%C3%A4ude%2029%20Magdeburg#map=19/52.13891/11.64581>
 
-### Preliminary list of topics for the agenda:
+## Agenda
+
+### Monday, 07.05.
+
+### Tuesday, 08.05
+
+### Wednesday, 09.05
+
+### List of topics for the agenda:
 
 * wishlist and tasks of last developer meeting (<https://github.com/oemof/organisation/wiki/Developer-Meeting:-Protocol-and-Subsequent-tasks>)
 * licensing under oemof-developer group (<https://github.com/oemof/oemof/issues/406>)
