@@ -53,7 +53,7 @@ On Tuesday, the [oemof user meeting](https://github.com/oemof/organisation/wiki/
 
 * How do people use the pv-lib? Are there any experiences on modeling solar thermal plants / Concentrating solar power? (c-moeller, FranziPl)
 * Representing nonlinear relations
-* Can tespy be used in oemof_heat?
+* Can tespy be used in oemof_heat? (jnnr, fwitte)
 
 #### Topic: Perspectives and wishes for the oemof cosmos and community
 
