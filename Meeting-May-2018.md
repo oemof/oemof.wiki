@@ -19,7 +19,7 @@ Protocols will be collected here [[https://piratenpad.de/p/oemof_dev_may_2018]]
 18:30
 15:00 Coffee break
 
-#### Improving usability
+#### Topic: Improving usability
 
 * Improving the outputlib
   * https://github.com/oemof/oemof/issues/475
@@ -33,7 +33,7 @@ Protocols will be collected here [[https://piratenpad.de/p/oemof_dev_may_2018]]
 9:00 - 
 18:30
 
-#### oemof core
+#### Topic: oemof core
 
 * How do we see models, scenarios, energy-systems...? <https://github.com/oemof/oemof/issues/140#issuecomment-370465145>
 * Restructuring of `EnergySystem` and `Model` structure
@@ -49,12 +49,12 @@ Protocols will be collected here [[https://piratenpad.de/p/oemof_dev_may_2018]]
 9:00 - 
 13:00
 
-#### Modeling practice
+#### Topic: Modeling practice
 
 * How do people use the pv-lib? Are there any experiences on modeling solar thermal plants / Concentrating solar power? (c-moeller, FranziPl)
 * Representing nonlinear relations
 
-#### Perspectives and wishes for the oemof cosmos and community
+#### Topic: Perspectives and wishes for the oemof cosmos and community
 
 * wishlist and tasks of last developer meeting (<https://github.com/oemof/organisation/wiki/Developer-Meeting:-Protocol-and-Subsequent-tasks>)
 * licensing under oemof-developer group (<https://github.com/oemof/oemof/issues/406>)
