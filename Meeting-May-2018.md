@@ -18,50 +18,54 @@ Protocols will be collected here [[https://piratenpad.de/p/oemof_dev_may_2018]]
 12:00 -
 18:30
 
-* licensing under oemof-developer group (<https://github.com/oemof/oemof/issues/406>)
 
-* Improving the outputlib
-  * https://github.com/oemof/oemof/issues/475
-  * https://github.com/oemof/oemof/issues/473
 
-* How can we improve the documentation? How can technical and mathematical description of components become more clear? 
-  * https://github.com/oemof/oemof/issues/428
-  * https://github.com/oemof/oemof/issues/479
-
-* wishlist and tasks of last developer meeting (<https://github.com/oemof/organisation/wiki/Developer-Meeting:-Protocol-and-Subsequent-tasks>)
 
 ### Tuesday, 08.05
 
 9:00 - 
 18:30
 
+
+
+
 ### Wednesday, 09.05
 
 9:00 - 
 13:00
 
-* How do people use the pv-lib? Are there any experiences on modeling solar thermal plants / Concentrating solar power? (c-moeller, FranziPl)
-
-## List of topics for the agenda:
 
 
+## List of topics
 
+#### Perspectives and wishes for the oemof cosmos and community 
+
+* wishlist and tasks of last developer meeting (<https://github.com/oemof/organisation/wiki/Developer-Meeting:-Protocol-and-Subsequent-tasks>)
+* licensing under oemof-developer group (<https://github.com/oemof/oemof/issues/406>)
+* We have the possibility to give an introduction into oemof at the Summerschool supported by the WorldBank; who can create a WS/Tutorial... to spread oemof? maybe you can discuss who would join a group to prepare that (topic from Berit who will not be there)
+
+#### Data input and output handling
+
+* Improving the outputlib
+  * https://github.com/oemof/oemof/issues/475
+  * https://github.com/oemof/oemof/issues/473
+* How can we improve the documentation? How can technical and mathematical description of components become more clear? 
+  * https://github.com/oemof/oemof/issues/428
+  * https://github.com/oemof/oemof/issues/479
+
+#### oemof core
 
 * How do we see models, scenarios, energy-systems...? <https://github.com/oemof/oemof/issues/140#issuecomment-370465145>
-
 * Restructuring of `EnergySystem` and `Model` structure
 
 * Automatic creating of buses when instantiating components <https://github.com/oemof/oemof/issues/304#issuecomment-370464133>
-
 * Do we want dictionaries as attribute? In the `param_results` the dictionary is dissolved [PR437](https://github.com/oemof/oemof/pull/437)
-
 * Are extra constraints created by busses with only one in and outflow a performance issue?
-
 * Representing nonlinear relations
 
-* We have the possibility to give an introduction into oemof at the Summerschool supported by the WorldBank; who can create a WS/Tutorial... to spread oemof? maybe you can discuss who would join a group to prepare that (topic from Berit who will not be there)
+#### Modeling practice
 
-
+* How do people use the pv-lib? Are there any experiences on modeling solar thermal plants / Concentrating solar power? (c-moeller, FranziPl)
 
 ## Attendants
 * uvchik
