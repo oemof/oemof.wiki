@@ -62,12 +62,7 @@ On Tuesday, the [oemof user meeting](https://github.com/oemof/organisation/wiki/
 * licensing under oemof-developer group (<https://github.com/oemof/oemof/issues/406>)
 * We have the possibility to give an introduction into oemof at the Summerschool supported by the WorldBank; who can create a WS/Tutorial... to spread oemof? maybe you can discuss who would join a group to prepare that (topic from Berit who will not be there)
 
-## List of topics
-
-
-
-
-
+## List of wishes for additional topics
 
 
 
