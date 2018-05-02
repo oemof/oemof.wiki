@@ -13,9 +13,18 @@ Universitätspl. 2
 
 ### Monday, 07.05.
 
+12:00 -
+18:30
+
 ### Tuesday, 08.05
 
+9:00 - 
+18:30
+
 ### Wednesday, 09.05
+
+9:00 - 
+13:00
 
 ### List of topics for the agenda:
 
