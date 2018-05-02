@@ -19,31 +19,6 @@ Protocols will be collected here [[https://piratenpad.de/p/oemof_dev_may_2018]]
 18:30
 15:00 Coffee break
 
-
-
-### Tuesday, 08.05
-
-9:00 - 
-18:30
-
-
-
-
-### Wednesday, 09.05
-
-9:00 - 
-13:00
-
-
-
-## List of topics
-
-#### Perspectives and wishes for the oemof cosmos and community 
-
-* wishlist and tasks of last developer meeting (<https://github.com/oemof/organisation/wiki/Developer-Meeting:-Protocol-and-Subsequent-tasks>)
-* licensing under oemof-developer group (<https://github.com/oemof/oemof/issues/406>)
-* We have the possibility to give an introduction into oemof at the Summerschool supported by the WorldBank; who can create a WS/Tutorial... to spread oemof? maybe you can discuss who would join a group to prepare that (topic from Berit who will not be there)
-
 #### Improving usability
 
 * Improving the outputlib
@@ -52,6 +27,11 @@ Protocols will be collected here [[https://piratenpad.de/p/oemof_dev_may_2018]]
 * How can we improve the documentation? How can technical and mathematical description of components become more clear? 
   * https://github.com/oemof/oemof/issues/428
   * https://github.com/oemof/oemof/issues/479
+
+### Tuesday, 08.05
+
+9:00 - 
+18:30
 
 #### oemof core
 
@@ -62,10 +42,33 @@ Protocols will be collected here [[https://piratenpad.de/p/oemof_dev_may_2018]]
 * Do we want dictionaries as attribute? In the `param_results` the dictionary is dissolved [PR437](https://github.com/oemof/oemof/pull/437)
 * Are extra constraints created by busses with only one in and outflow a performance issue?
 
+
+
+### Wednesday, 09.05
+
+9:00 - 
+13:00
+
 #### Modeling practice
 
 * How do people use the pv-lib? Are there any experiences on modeling solar thermal plants / Concentrating solar power? (c-moeller, FranziPl)
 * Representing nonlinear relations
+
+#### Perspectives and wishes for the oemof cosmos and community
+
+* wishlist and tasks of last developer meeting (<https://github.com/oemof/organisation/wiki/Developer-Meeting:-Protocol-and-Subsequent-tasks>)
+* licensing under oemof-developer group (<https://github.com/oemof/oemof/issues/406>)
+* We have the possibility to give an introduction into oemof at the Summerschool supported by the WorldBank; who can create a WS/Tutorial... to spread oemof? maybe you can discuss who would join a group to prepare that (topic from Berit who will not be there)
+
+## List of topics
+
+
+
+
+
+
+
+
 
 ## Attendants
 * uvchik
