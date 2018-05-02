@@ -11,6 +11,8 @@ Universitätspl. 2
 
 ## Agenda
 
+Protocols will be collected here [[https://piratenpad.de/p/oemof_dev_may_2018]]
+
 ### Monday, 07.05.
 
 12:00 -
@@ -25,6 +27,8 @@ Universitätspl. 2
 
 9:00 - 
 13:00
+
+
 
 ## List of topics for the agenda:
 
