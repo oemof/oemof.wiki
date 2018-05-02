@@ -38,6 +38,7 @@ Universitätspl. 2
 * Are extra constraints created by busses with only one in and outflow a performance issue?
 * How do people use the pv-lib? Are there any experiences on modeling solar thermal plants / Concentrating solar power?
 * Representing nonlinear relations
+* We have the possibility to give an introduction into oemof at the Summerschool supported by the WorldBank; who can create a WS/Tutorial... to spread oemof? maybe you can discuss who would join a group to prepare that (topic from Berit who will not be there)
 
 ## Attendants
 * uvchik
