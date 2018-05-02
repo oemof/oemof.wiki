@@ -46,6 +46,7 @@ Protocols will be collected here [[https://piratenpad.de/p/oemof_dev_may_2018]]
 
 * How can we improve the documentation? How can technical and mathematical description of components become more clear? 
   * https://github.com/oemof/oemof/issues/428
+  * https://github.com/oemof/oemof/issues/479
 
 * Are extra constraints created by busses with only one in and outflow a performance issue?
 
@@ -54,6 +55,10 @@ Protocols will be collected here [[https://piratenpad.de/p/oemof_dev_may_2018]]
 * Representing nonlinear relations
 
 * We have the possibility to give an introduction into oemof at the Summerschool supported by the WorldBank; who can create a WS/Tutorial... to spread oemof? maybe you can discuss who would join a group to prepare that (topic from Berit who will not be there)
+
+* Improving the outputlib
+  * https://github.com/oemof/oemof/issues/475
+  * https://github.com/oemof/oemof/issues/473
 
 ## Attendants
 * uvchik
