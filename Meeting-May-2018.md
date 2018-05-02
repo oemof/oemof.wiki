@@ -17,7 +17,7 @@ Protocols will be collected here [[https://piratenpad.de/p/oemof_dev_may_2018]]
 
 12:00 -
 18:30
-
+15:00 Coffee break
 
 
 
