@@ -32,7 +32,7 @@ http://www.openstreetmap.org/search?query=geb%C3%A4ude%2029%20Magdeburg#map=19/5
 **15:00 - 15:15 Coffee break**
 
 15:15 - 17:15
-* Presentation of the applications "GridCon" and "economics_BAUM" which deal with the electrification of agricultural machines [Michael Stöhr]
+* Presentation of the applications "GridCon" and "economics_BAUM" which deal with the electrification of agricultural machines [Michael Stöhr] --> Please find the oemof application and further information here: https://github.com/baumconsult/gridcon
 * Handling complex energy system models (multi-demands, multi-commodities, multi-region, ...) [interactive working group]
 
 17:15 - 18:00 (MAYBE)
