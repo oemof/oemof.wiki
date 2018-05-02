@@ -36,12 +36,14 @@ On Tuesday, the [oemof user meeting](https://github.com/oemof/organisation/wiki/
 
 #### Topic: oemof core
 
-* How do we see models, scenarios, energy-systems...? <https://github.com/oemof/oemof/issues/140#issuecomment-370465145>
-* Restructuring of `EnergySystem` and `Model` structure
-* Automatic creating of buses when instantiating components <https://github.com/oemof/oemof/issues/304#issuecomment-370464133>
-* Do we want dictionaries as attribute? In the `param_results` the dictionary is dissolved [PR437](https://github.com/oemof/oemof/pull/437)
 * Are extra constraints created by busses with only one in and outflow a performance issue?
 * How could another library parallel to oemof-solph be integrated in oemof?
+* How do we see models, scenarios, energy-systems...? <https://github.com/oemof/oemof/issues/140#issuecomment-370465145>
+* Do we want dictionaries as attribute? In the `param_results` the dictionary is dissolved [PR437](https://github.com/oemof/oemof/pull/437)
+* Restructuring of `EnergySystem` and `Model` structure
+* Automatic creating of buses when instantiating components <https://github.com/oemof/oemof/issues/304#issuecomment-370464133>
+
+
 
 
 ### Wednesday, 09.05
