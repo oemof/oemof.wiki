@@ -42,6 +42,7 @@ On Tuesday, the [oemof user meeting](https://github.com/oemof/organisation/wiki/
 * Automatic creating of buses when instantiating components <https://github.com/oemof/oemof/issues/304#issuecomment-370464133>
 * How do we see models, scenarios, energy-systems...? <https://github.com/oemof/oemof/issues/140#issuecomment-370465145> What is the status of this discussion?
 * Restructuring of `EnergySystem` and `Model` structure
+* Why can't we model only one timestep? (c-moeller)
 
 ### Wednesday, 09.05
 
@@ -54,11 +55,12 @@ On Tuesday, the [oemof user meeting](https://github.com/oemof/organisation/wiki/
 * Representing nonlinear relations
 * Can tespy be used in oemof_heat? (jnnr, fwitte)
 
-#### Topic: Perspectives and wishes for the oemof cosmos and community
+#### Topic: oemof cosmos and community
 
 * wishlist and tasks of last developer meeting (<https://github.com/oemof/organisation/wiki/Developer-Meeting:-Protocol-and-Subsequent-tasks>)
 * licensing under oemof-developer group (<https://github.com/oemof/oemof/issues/406>)
 * We have the possibility to give an introduction into oemof at the Summerschool supported by the WorldBank; who can create a WS/Tutorial... to spread oemof? maybe you can discuss who would join a group to prepare that (topic from Berit who will not be there)
+* Adapt the oemof.org front page to emphasize more the "uniqueness" of oemof (more community, less technical properties of the energy system modelling ("every model can do that")). The description of oemof here could be a start: https://forum.openmod-initiative.org/t/your-opinion-on-current-open-models/692 (c-moeller)
 
 ## List of wishes for additional topics
 
