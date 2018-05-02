@@ -61,11 +61,11 @@ Protocols will be collected here [[https://piratenpad.de/p/oemof_dev_may_2018]]
 * Automatic creating of buses when instantiating components <https://github.com/oemof/oemof/issues/304#issuecomment-370464133>
 * Do we want dictionaries as attribute? In the `param_results` the dictionary is dissolved [PR437](https://github.com/oemof/oemof/pull/437)
 * Are extra constraints created by busses with only one in and outflow a performance issue?
-* Representing nonlinear relations
 
 #### Modeling practice
 
 * How do people use the pv-lib? Are there any experiences on modeling solar thermal plants / Concentrating solar power? (c-moeller, FranziPl)
+* Representing nonlinear relations
 
 ## Attendants
 * uvchik
