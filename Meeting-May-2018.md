@@ -29,6 +29,7 @@ Protocols will be collected here [[https://piratenpad.de/p/oemof_dev_may_2018]]
   * https://github.com/oemof/oemof/issues/479
 
 ### Tuesday, 08.05
+On Tuesday, the [oemof user meeting](https://github.com/oemof/organisation/wiki/oemof-user-meeting,-May-2018) takes place in parallel.
 
 9:00 - 
 18:30
