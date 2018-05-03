@@ -27,6 +27,7 @@ Protocols will be collected here [[https://piratenpad.de/p/oemof_dev_may_2018]].
 * Improving the outputlib (jnnr, FranziPl)
   * https://github.com/oemof/oemof/issues/475
   * https://github.com/oemof/oemof/issues/473
+  * Analyzer object (proposal by Hendrik)
 * How can we improve the documentation? How can technical and mathematical description of components become more clear? 
   * https://github.com/oemof/oemof/issues/428
   * https://github.com/oemof/oemof/issues/479
