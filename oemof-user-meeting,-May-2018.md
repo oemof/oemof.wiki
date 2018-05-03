@@ -44,5 +44,6 @@ A collective notebook for the day is provided here: [[https://piratenpad.de/p/oe
 18:00 - 18:30
 * Feedback round and collecting open questions and wishes for the future
 
+**from around 18:30 leaving to the optional dinner**
 
 
