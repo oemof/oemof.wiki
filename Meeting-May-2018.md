@@ -25,11 +25,12 @@ Protocols will be collected here [[https://piratenpad.de/p/oemof_dev_may_2018]].
 
 #### Topic: Improving usability
 
-* Improving the outputlib (jnnr, FranziPl)
+* Improving the outputlib (uvchik, jnnr)
   * https://github.com/oemof/oemof/issues/475
   * https://github.com/oemof/oemof/issues/473
-  * Analyzer object (proposal by Hendrik)
-* How can we improve the documentation? How can technical and mathematical description of components become more clear? 
+  * Make postprocessing easier with Analyzer object (proposal by Hendrik)
+  * What about a unit system, similar to tespy?
+* How can we improve the documentation? How can technical and mathematical description of components become more clear? (jnnr, FranziPl)
   * https://github.com/oemof/oemof/issues/428
   * https://github.com/oemof/oemof/issues/479
 
