@@ -4,7 +4,8 @@ The next developer meeting will take place in Magdeburg in May 2018. starting on
 
 ## Venue
 
-OVgU Gebäude 29  
+OVgU Gebäude 29 
+Mo and Wed: Room 301, Tue: room 018!
 Universitätspl. 2  
 39106 Magdeburg  
 <http://www.openstreetmap.org/search?query=geb%C3%A4ude%2029%20Magdeburg#map=19/52.13891/11.64581>
@@ -41,7 +42,7 @@ Protocols will be collected here [[https://piratenpad.de/p/oemof_dev_may_2018]].
 * How is the demandlib used currently, what are expectations?
 * How can TESPy be adopted by a larger community? Could there be interfaces with oemof/oemof? Can tespy be used in oemof_heat? (jnnr, fwitte)
 
-### Tuesday, 08.05: Room  G29 - 018
+### Tuesday, 08.05: House 29 - Room 018
 On Tuesday, the [oemof user meeting](https://github.com/oemof/organisation/wiki/oemof-user-meeting,-May-2018) takes place in parallel. Therefore we move to a smaller room on Tuesday. These are the time blocks of the user meeting:
 
 10:00 - 10:30  
