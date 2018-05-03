@@ -41,8 +41,8 @@ Protocols will be collected here [[https://piratenpad.de/p/oemof_dev_may_2018]].
 * How is the demandlib used currently, what are expectations?
 * How can TESPy be adopted by a larger community? Could there be interfaces with oemof/oemof? Can tespy be used in oemof_heat? (jnnr, fwitte)
 
-### Tuesday, 08.05
-On Tuesday, the [oemof user meeting](https://github.com/oemof/organisation/wiki/oemof-user-meeting,-May-2018) takes place in parallel. These are the time blocks of the user meeting:
+### Tuesday, 08.05: Room  G29 - 018
+On Tuesday, the [oemof user meeting](https://github.com/oemof/organisation/wiki/oemof-user-meeting,-May-2018) takes place in parallel. Therefore we move to a smaller room on Tuesday. These are the time blocks of the user meeting:
 
 10:00 - 10:30  
 10:30 - 11:30  
