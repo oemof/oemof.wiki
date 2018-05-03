@@ -11,11 +11,11 @@ Universitätspl. 2
 
 ## Agenda
 
-Protocols will be collected here [[https://piratenpad.de/p/oemof_dev_may_2018]]. For each session, a person should be assigned that writes a protocol.
+Protocols will be collected here [[https://piratenpad.de/p/oemof_dev_may_2018]]. For each session, one person should be assigned that writes a protocol.
 
 ### Monday, 07.05.
 
-12:00 - 13:00 Welcome, presentation of subjects and grouping of sessions.
+12:00 - 13:00 Welcome, presentation of subjects and grouping of sessions.  
 13:00 - 14:30 1st session  
 14:30 - 14:45 Coffee break  
 14:45 - 16:45 2nd session  
