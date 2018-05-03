@@ -15,12 +15,13 @@ Protocols will be collected here [[https://piratenpad.de/p/oemof_dev_may_2018]].
 
 ### Monday, 07.05.
 
-12:00 - 13:30 Welcome and 1st session
-13:40 - 15:00 2nd session
-15:00 - 15:15 Coffee break
-15:15 - 17:00 3rd session
-17:00 - 17:15 Coffee break
-17:15 - 18:30 4th session
+12:00 - 13:30 Welcome and 1st session  
+13:40 - 15:00 2nd session  
+15:00 - 15:15 Coffee break  
+15:15 - 17:00 3rd session  
+17:00 - 17:15 Coffee break  
+17:15 - 18:00 4th session  
+18:00 - 18:30 Feedback from the parallel sessions and conclusion
 
 #### Topic: Improving usability
 
@@ -56,10 +57,12 @@ On Tuesday, the [oemof user meeting](https://github.com/oemof/organisation/wiki/
 
 ### Wednesday, 09.05
 
-9:00 - 
-13:00
-
-
+9:00 - 10:30
+10:30 - 10:45 Coffee break
+10:45 - 12:00
+12:00 - 13:00 Lunch
+13:00 - 14:30 Session
+14:45 - 16:00 Extra session / Goodbye
 
 #### Topic: oemof cosmos and community
 
