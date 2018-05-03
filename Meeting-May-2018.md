@@ -67,9 +67,9 @@ On Tuesday, the [oemof user meeting](https://github.com/oemof/organisation/wiki/
 
 ### Wednesday, 09.05
 
-9:00 - 10:30  
+9:00 - 10:30 Session  
 10:30 - 10:45 Coffee break  
-10:45 - 12:00  
+10:45 - 12:00 Session
 12:00 - 13:00 Lunch  
 13:00 - 14:30 Session  
 14:45 - 16:00 Extended afternoon session / Goodbye  
