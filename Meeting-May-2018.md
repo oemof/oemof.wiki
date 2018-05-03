@@ -4,7 +4,7 @@ The next developer meeting will take place in Magdeburg in May 2018. starting on
 
 ## Venue
 
-OVgU Gebäude 29 
+OVgU Gebäude 29  
 Mo and Wed: Room 301, Tue: room 018!  
 Universitätspl. 2   
 39106 Magdeburg   
