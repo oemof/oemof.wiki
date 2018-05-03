@@ -15,12 +15,12 @@ Protocols will be collected here [[https://piratenpad.de/p/oemof_dev_may_2018]].
 
 ### Monday, 07.05.
 
-12:00 - 13:30 Welcome and 1st session  
-13:40 - 15:00 2nd session  
+12:00 - 13:00 Welcome, presentation of subjects and grouping of sessions.
+13:00 - 15:00 1st session  
 15:00 - 15:15 Coffee break  
-15:15 - 17:00 3rd session  
+15:15 - 17:00 2nd session  
 17:00 - 17:15 Coffee break  
-17:15 - 18:00 4th session  
+17:15 - 18:00 3rd session  
 18:00 - 18:30 Feedback from the parallel sessions and conclusion
 
 #### Topic: Improving usability
