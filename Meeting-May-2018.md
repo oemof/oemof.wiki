@@ -39,7 +39,7 @@ Protocols will be collected here [[https://piratenpad.de/p/oemof_dev_may_2018]].
 * How do people use the pv-lib? Are there any experiences on modeling solar thermal plants / Concentrating solar power? (c-moeller, FranziPl)
 * Representing nonlinear relations
 * How is the demandlib used currently, what are expectations?
-* Can tespy be used in oemof_heat? (jnnr, fwitte)
+* How can TESPy be adopted by a larger community? Could there be interfaces with oemof/oemof? Can tespy be used in oemof_heat? (jnnr, fwitte)
 
 ### Tuesday, 08.05
 On Tuesday, the [oemof user meeting](https://github.com/oemof/organisation/wiki/oemof-user-meeting,-May-2018) takes place in parallel.
