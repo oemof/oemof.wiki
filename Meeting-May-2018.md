@@ -38,6 +38,7 @@ Protocols will be collected here [[https://piratenpad.de/p/oemof_dev_may_2018]].
 
 * How do people use the pv-lib? Are there any experiences on modeling solar thermal plants / Concentrating solar power? (c-moeller, FranziPl)
 * Representing nonlinear relations
+* How is the demandlib used currently, what are expectations?
 * Can tespy be used in oemof_heat? (jnnr, fwitte)
 
 ### Tuesday, 08.05
