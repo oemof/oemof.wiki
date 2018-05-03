@@ -28,7 +28,7 @@ Protocols will be collected here [[https://piratenpad.de/p/oemof_dev_may_2018]].
 * Improving the outputlib (uvchik, jnnr)
   * https://github.com/oemof/oemof/issues/475
   * https://github.com/oemof/oemof/issues/473
-  * Make postprocessing easier with Analyzer object (proposal by Hendrik)
+  * Make postprocessing easier with Analyzer object (proposal by Hendrik).
   * What about a unit system, similar to tespy?
 * How can we improve the documentation? How can technical and mathematical description of components become more clear? (jnnr, FranziPl)
   * https://github.com/oemof/oemof/issues/428
