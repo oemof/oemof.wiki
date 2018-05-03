@@ -42,8 +42,16 @@ Protocols will be collected here [[https://piratenpad.de/p/oemof_dev_may_2018]].
 ### Tuesday, 08.05
 On Tuesday, the [oemof user meeting](https://github.com/oemof/organisation/wiki/oemof-user-meeting,-May-2018) takes place in parallel.
 
-9:00 - 
-18:30
+10:00 - 10:30 
+10:30 - 11:30
+11:30 - 12:00
+12:00 - 13:00 Lunch break
+13:00 - 15:00
+15:00 - 15:15 Coffee break
+15:15 - 17:15 
+17:15 - 18:00
+18:00 - 18:30
+
 
 #### Topic: oemof core
 
