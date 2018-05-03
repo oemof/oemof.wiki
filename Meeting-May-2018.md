@@ -15,9 +15,12 @@ Protocols will be collected here [[https://piratenpad.de/p/oemof_dev_may_2018]].
 
 ### Monday, 07.05.
 
-12:00 -
-18:30
-15:00 Coffee break
+12:00 - 13:30 Welcome and 1st session
+13:40 - 15:00 2nd session
+15:00 - 15:15 Coffee break
+15:15 - 17:00 3rd session
+17:00 - 17:15 Coffee break
+17:15 - 18:30 4th session
 
 #### Topic: Improving usability
 
@@ -27,6 +30,12 @@ Protocols will be collected here [[https://piratenpad.de/p/oemof_dev_may_2018]].
 * How can we improve the documentation? How can technical and mathematical description of components become more clear? 
   * https://github.com/oemof/oemof/issues/428
   * https://github.com/oemof/oemof/issues/479
+
+#### Topic: Modeling practice
+
+* How do people use the pv-lib? Are there any experiences on modeling solar thermal plants / Concentrating solar power? (c-moeller, FranziPl)
+* Representing nonlinear relations
+* Can tespy be used in oemof_heat? (jnnr, fwitte)
 
 ### Tuesday, 08.05
 On Tuesday, the [oemof user meeting](https://github.com/oemof/organisation/wiki/oemof-user-meeting,-May-2018) takes place in parallel.
@@ -49,11 +58,7 @@ On Tuesday, the [oemof user meeting](https://github.com/oemof/organisation/wiki/
 9:00 - 
 13:00
 
-#### Topic: Modeling practice
 
-* How do people use the pv-lib? Are there any experiences on modeling solar thermal plants / Concentrating solar power? (c-moeller, FranziPl)
-* Representing nonlinear relations
-* Can tespy be used in oemof_heat? (jnnr, fwitte)
 
 #### Topic: oemof cosmos and community
 
