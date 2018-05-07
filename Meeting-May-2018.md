@@ -12,7 +12,7 @@ Universitätspl. 2
 
 ## Agenda
 
-Protocols will be collected here [[https://piratenpad.de/p/oemof_dev_may_2018]]. For each session, one person should be assigned that writes a protocol.
+Protocols will be collected here [[https://etherpad.net/p/oemof_dev_may_2018]]. For each session, one person should be assigned that writes a protocol.
 
 ### Monday, 07.05.
 
