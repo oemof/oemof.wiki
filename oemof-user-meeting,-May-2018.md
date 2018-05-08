@@ -38,8 +38,8 @@ A collective notebook for the day is provided here: [[https://piratenpad.de/p/oe
 * Presentation of the applications "GridCon" and "economics_BAUM" which deal with the electrification of agricultural machines [Michael Stöhr] --> Please find the oemof application and further information here: https://github.com/baumconsult/gridcon
 * Handling complex energy system models (multi-demands, multi-commodities, multi-region, ...) [interactive working group]
 
-17:15 - 18:00 (MAYBE)
-* Linear optimal power flow (LOPF) vs. transshipment model [interactive working group]
+17:15 - 18:00
+* ~Linear optimal power flow (LOPF) vs. transshipment model [interactive working group]~
 
 18:00 - 18:30
 * Feedback round and collecting open questions and wishes for the future
