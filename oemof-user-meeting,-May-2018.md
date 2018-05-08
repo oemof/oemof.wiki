@@ -14,7 +14,7 @@ http://www.openstreetmap.org/search?query=geb%C3%A4ude%2029%20Magdeburg#map=19/5
 
 **Workshop language is English.**
 
-A collective notebook for the day is provided here: [[https://piratenpad.de/p/oemof_user_may_2018]]
+A collective notebook for the day is provided here: [[https://etherpad.net/p/oemof_user_may_2018]]
 
 10:00 - 10:30
 * Short introduction round and collecting possible topics which haven't found the way on the agenda yet. We still have the possibility to set up parallel working groups.
