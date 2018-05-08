@@ -20,8 +20,7 @@ A collective notebook for the day is provided here: [[https://etherpad.net/p/oem
 * Short introduction round and collecting possible topics which haven't found the way on the agenda yet. We still have the possibility to set up parallel working groups.
 
 10:30 - 11:30
-* What's new in oemof v0.2.1 and what is planned in the future [Uwe Krien]
-* How to switch easily from v0.1 to v0.2
+* Switching from v0.1 to v0.2, what's new in oemof v0.2.1 and what is planned in the future [Uwe Krien]
 
 11:30 - 12:00
 * Presentation of the new feedinlib and the open_FRED data set [Jonathan Amme]
