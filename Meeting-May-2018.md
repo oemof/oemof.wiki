@@ -1,6 +1,6 @@
 ## Date
 
-The next developer meeting will take place in Magdeburg in May 2018. starting on Monday 07.05.18 at about noon and ending on Wednesday, 09.05.18 also about noon.
+The developer meeting will take place in Magdeburg in May 2018. starting on Monday 07.05.18 at about noon and ending on Wednesday, 09.05.18 also about noon.
 
 ## Venue
 
@@ -24,9 +24,9 @@ Protocols will be collected here [[https://etherpad.net/p/oemof_dev_may_2018]]. 
 17:00 - 18:00 3rd session  
 18:00 - 18:30 Feedback from the parallel sessions and conclusion
 
-Topic: Improving usability
+#### Topic: Improving usability
 
- Improving the outputlib (uvchik, jnnr, FranziPl, gnn)
+##### Improving the outputlib (uvchik, jnnr, FranziPl, gnn)
  
 * Is there a reason why the api of results and param_results differs? https://github.com/oemof/oemof/issues/473
 * Node view does not work for parameters   https://github.com/oemof/oemof/issues/475
@@ -34,7 +34,7 @@ Topic: Improving usability
 * Make postprocessing easier with Analyzer object (proposal by Hendrik). https://github.com/oemof/oemof/pull/482
 Is there overlap btw. analyser object and outputlib.views.node?
 What other postprocessing results could be useful?
-   Summed operating hours
+--> Summed operating hours, 
    Summed Production
    Mean Production during operation hours
    Maximal Production
@@ -46,14 +46,14 @@ What other postprocessing results could be useful?
    Summed import, max import
 
 * Why aren't the results written back to the nodes and flows?
-  If you want to solve an energy system several times, you want to know which parameters have been set before, which were optimisation variables set by the solver.
+--> If you want to solve an energy system several times, you want to know which parameters have been set before, which were optimisation variables set by the solver.
 
 * Is it sensible to ask for a function that gives all sequences as one dataframe?
-   If you need it, implement it.
+--> If you need it, implement it.
 
 * What about a unit system, similar to tespy?
   
-How can we improve the documentation? (FranziPl, c-moeller, fwitte*, gnn)
+##### How can we improve the documentation? (FranziPl, c-moeller, fwitte*, gnn)
 How can technical and mathematical description of components become more clear? 
 Discussion of a proposal from the experiences in oemof_heat:  
 
@@ -68,9 +68,9 @@ Related issues:
 
   
 
-Topic: Modeling practice
+#### Topic: Modeling practice
 
-pvlib  (c-moeller, FranziPl, fwitte)
+##### pvlib  (c-moeller, FranziPl, fwitte)
 How do people use the pvlib? Are there any experiences in modeling solar thermal plants / Concentrating solar power?
 * I think we can calculate the angle of incidence, shadowing and solar losses with the pvlib. For the concentration of solar thermal collectors we should develop an extra module. 
 * Where would be the best place: pvlib, solarlib, feedinlib, source in oemof?
@@ -87,10 +87,10 @@ Are there existing databases for technical parameters, or do we have to start co
 Berechnung des optischen Wirkungsgrades vor TESPy ausgelagert vorschalten.
 Pull request auf TESPy
 
-Demandlib (jnnr, c-moeller, gnn) Essensthema
+##### Demandlib (jnnr, c-moeller, gnn) Essensthema
 * How is the demandlib used currently, what are expectations? What sources for data do people use? Is there open data?
 
-TESPy  (jnnr, fwitte, c-moeller, gnn)
+##### TESPy  (jnnr, fwitte, c-moeller, gnn)
 * What class of problems can TESPy solve?
 * How can TESPy be adopted by a larger community? 
 * Could there be interfaces with oemof/oemof?
@@ -160,8 +160,6 @@ On Tuesday, the [oemof user meeting](https://github.com/oemof/organisation/wiki/
 14:45 - 16:00 Extended afternoon session / Goodbye  
 
 #### Topic: oemof cosmos and community
-
-Topic: oemof cosmos and community
 
 * wishlist and tasks of last developer meeting (<https://github.com/oemof/organisation/wiki/Developer-Meeting:-Protocol-and-Subsequent-tasks>)
 * licensing under oemof-developer group (<https://github.com/oemof/oemof/issues/406>)
