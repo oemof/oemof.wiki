@@ -171,21 +171,19 @@ Wishes from the users for today.
 
 9:30 - 10:30 Splitting up into two groups. 
 
+Group 1) insights into TESPy
 
-    Group 1) insights into TESPy
+Group 2) how to add constraints (minimum downtime), how to add custom components plus an example
 
+- example flexible modeling/add_constraints.py:
 
-    Group 2) how to add constraints (minimum downtime), how to add custom components plus an example
+shows, how to add own constraints
 
-    - example flexible modeling/add_constraints.py:
+example is out-of-date. Now you can set the own attributes to the Flow directly, when you define it
 
-    shows, how to add own constraints
+- in oemof.solph.custom, there are some predefined constrains as functions --> possible to adapt this for own requirements
 
-    example is out-of-date. Now you can set the own attributes to the Flow directly, when you define it
-
-    - in oemof.solph.custom, there are some predefined constrains as functions --> possible to adapt this for own requirements
-
-    - minimum downtime: see example min_max_runtime
+- minimum downtime: see example min_max_runtime
 
 
 10:45 - 12:00 git and github
