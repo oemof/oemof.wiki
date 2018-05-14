@@ -77,13 +77,27 @@ On Tuesday, the [oemof user meeting](https://github.com/oemof/organisation/wiki/
 
 #### Topic: oemof cosmos and community
 
+Topic: oemof cosmos and community
+
 * wishlist and tasks of last developer meeting (<https://github.com/oemof/organisation/wiki/Developer-Meeting:-Protocol-and-Subsequent-tasks>)
 * licensing under oemof-developer group (<https://github.com/oemof/oemof/issues/406>)
 * We have the possibility to give an introduction into oemof at the Summerschool supported by the WorldBank; who can create a WS/Tutorial... to spread oemof? maybe you can discuss who would join a group to prepare that (topic from Berit who will not be there)
 * Adapt the oemof.org front page to emphasize more the "uniqueness" of oemof (more community, less technical properties of the energy system modelling ("every model can do that")). The description of oemof here could be a start: https://forum.openmod-initiative.org/t/your-opinion-on-current-open-models/692 (c-moeller)
+   Caro can make a proposal and distibute it for discussion. Discussion via issue (screenshots are also possible).
 * Bus/Truck factor: How to practice sustainable software development as a community?
 
-## List of wishes for additional topics
+### Feedback
+It was fun. Hopefully TESPy can be further integrated in the oemof cosmos.
+It was a good opportunity to enter the community.
+The meeting made clear that the boundary btw. users and devs are not strict. Maybe the different subjects are more important.
+We have to think about how to handle how much user service we can supply. Maybe more of this can come from the users.
+We could ask beforehand what people are interested in.
+The last session were we split up was maybe most productive.
+Günni could do more of the agenda setup next time.
+Franziska could give an intro to oemof.
+We need time limits on talks.
+The developer got kind of in the background. 
+We could ask the users beforehand, if they already have experience with subjects (e.g. own constraints, MILP, etc.)
 
 
 
