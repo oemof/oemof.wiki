@@ -55,16 +55,24 @@ On Tuesday, the [oemof user meeting](https://github.com/oemof/organisation/wiki/
 17:15 - 18:00  
 18:00 - 18:30  
 
-
-#### Topic: oemof core
+### Topic: oemof-core
 
 * Are extra constraints created by busses with only one in and outflow a performance issue?
-* How could another library parallel to oemof-solph be integrated in oemof?
-* Do we want dictionaries as attribute? In the `param_results` the dictionary is dissolved [PR437](https://github.com/oemof/oemof/pull/437)
+* How could another library parallel to oemof-solph be integrated in oemof? 
 * Automatic creating of buses when instantiating components <https://github.com/oemof/oemof/issues/304#issuecomment-370464133>
 * How do we see models, scenarios, energy-systems...? <https://github.com/oemof/oemof/issues/140#issuecomment-370465145> What is the status of this discussion?
 * Restructuring of `EnergySystem` and `Model` structure
-* Why can't we model only one timestep? (c-moeller)
+   A sketch of different design ideas and current usage would be useful for the discussion on further development. We should collect them at one place (or collect links). issue 315
+
+* Why can't we model only one timestep? (c-moeller) - could be interesting for timestep models; according to mloenneberga (Sarah) the problem in oemof is the storage state of charge restriction
+  At the moment, this issue does not bother any of the attendants.
+
+* Which modes of collaboration can we propose to a project like the MINLP project at TUB? http://www.energietechnik.tu-berlin.de/menue/forschung/laufende_projekte/minlp_optimierung/
+* Do we want dictionaries as attribute? In the `param_results` the dictionary is dissolved [PR437](https://github.com/oemof/oemof/pull/437)
+   Francesco uses Data containers, a class he defines in tespy, to handle attributes with several dimensions
+   How can dictionary attributes be written in the param_results?
+   results stores all the results, param_results are kind of superflous, as we have all the information in the energy system.
+   Uwe will speak with Simon on what developments are planned
 
 ### Wednesday, 09.05
 
