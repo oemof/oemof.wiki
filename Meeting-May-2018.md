@@ -92,8 +92,8 @@ It was a good opportunity to enter the community.
 The meeting made clear that the boundary btw. users and devs are not strict. Maybe the different subjects are more important.
 We have to think about how to handle how much user service we can supply. Maybe more of this can come from the users.
 We could ask beforehand what people are interested in.
-The last session were we split up was maybe most productive.
-Günni could do more of the agenda setup next time.
+The last session when we split up was maybe most productive.
+Günni could help more with the agenda setup next time.
 Franziska could give an intro to oemof.
 We need time limits on talks.
 The developer got kind of in the background. 
