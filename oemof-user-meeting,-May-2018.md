@@ -65,18 +65,15 @@ Here are the most relevant features and changes of v0.2:
 
 Stuff currentlly under development:
 
-    heat systems  --> project oemof_heat (new components to be developed: heat distribution systems, stratified heat storage, concentrating solar thermal power plants)
+* heat systems  --> project oemof_heat (new components to be developed: heat distribution systems, stratified heat storage, concentrating solar thermal power plants)
 
-    TESPy (Thermal Engineering Systems in Python) is part of the oemof framework: https://github.com/oemof/tespy, you can use TESPy to generate characteristics of you optimization model which you create with the library oemof.solph
+* TESPy (Thermal Engineering Systems in Python) is part of the oemof framework: https://github.com/oemof/tespy, you can use TESPy to generate characteristics of you optimization model which you create with the library oemof.solph
 
-    The outputlib is under further development. Analysis of your results will be easier.
+* The outputlib is under further development. Analysis of your results will be easier.
 
-    oemof.core developments:
-
-    New concept: facades --> Used to collect complex structure of components and make it simpler for users
-
-    Data package reader according to Data package Standard --> http://frictionlessdata.io/docs/data-package/
-
+* oemof.core developments:
+  * New concept: facades --> Used to collect complex structure of components and make it simpler for users
+  * Data package reader according to Data package Standard --> http://frictionlessdata.io/docs/data-package/
 
 
 Presentation of the new feedinlib and the open_FRED data set [Jonathan Amme]
@@ -111,36 +108,33 @@ Instead of defining the SQLAlchemy models manually, you can let sqlacodegen do i
 
 Presentation of the applications "GridCon" and "economics_BAUM" which deal with the electrification of agricultural machines [Michael Stöhr]
 
-    Michael presents a design study for autonomous electrified agricultural machines.
-
-    Please find the oemof application and further information here: https://github.com/baumconsult/gridcon
-
-    oemof's economics.py can only handle single investments (which have the same financial lifetime), therefore an own module was developed: https://github.com/baumconsult/gridcon/blob/master/economics_BAUM_171221.py --> How can this be integrated into oemof?
-
+Michael presents a design study for autonomous electrified agricultural machines.
+Please find the oemof application and further information here: https://github.com/baumconsult/gridcon
+oemof's economics.py can only handle single investments (which have the same financial lifetime), therefore an own module was developed: https://github.com/baumconsult/gridcon/blob/master/economics_BAUM_171221.py --> How can this be integrated into oemof?
 
 
 Further topics which are not on the agenda:
 
 Splitting up into three groups:
     
-    Group 1) Talking about linear, mixed integer linear and nonlinear problems
-    wishes:
-    - BHKW with 3 operation modes 30%, 60%, 90% 
-    - Nonlinearities that occur in heat components
-    - Nonlinear cost functions
-    - Nonlinear load dependend efficiency
+Group 1) Talking about linear, mixed integer linear and nonlinear problems
+wishes:
+- BHKW with 3 operation modes 30%, 60%, 90% 
+- Nonlinearities that occur in heat components
+- Nonlinear cost functions
+- Nonlinear load dependend efficiency
 
-     If computational resources do not suffice, cloud computing can be an option. 
-     A component with nonlinear investment costs could be implemented and put into the custom.py module
+If computational resources do not suffice, cloud computing can be an option. 
+A component with nonlinear investment costs could be implemented and put into the custom.py module
 
-    Group 2) Talking about the different approaches if your problem is too big (If the analysed energy system contains too many nodes, the necessary working memory of the computer might exceed the available one.), relax constraints
-    Leticia present something of her actual work (market model)
+Group 2) Talking about the different approaches if your problem is too big (If the analysed energy system contains too many nodes, the necessary working memory of the computer might exceed the available one.), relax constraints
+Leticia present something of her actual work (market model)
         
-    Group 3) Talking about heat demands
-      degree day method: Demand profiles using temperature timeseries
-      Tools:
-      open equarter
-      simstadt
+Group 3) Talking about heat demands
+degree day method: Demand profiles using temperature timeseries
+Tools:
+open equarter
+simstadt
 
 alltogether) What are the requirements to the analysis tool which is under development (outputlib)? - Please add your requirements if you miss some.
    Summed operating hours
