@@ -108,7 +108,7 @@ Pull request auf TESPy
    Excelreader problemspezifisch designen.
 
 
-Other
+##### Other
 * Component for a stratified thermal storage. (jnnr, twitte, gnn)
 * Representing nonlinear relations in LP/MILP (twitte, jnnr, gnn)
   piecewise linearisation with SOS2, treating bilinear terms with McCormick envelopes, ...
@@ -131,7 +131,7 @@ On Tuesday, the [oemof user meeting](https://github.com/oemof/organisation/wiki/
 17:15 - 18:00  
 18:00 - 18:30  
 
-### Topic: oemof-core
+#### Topic: oemof-core
 
 * Are extra constraints created by busses with only one in and outflow a performance issue?
 * How could another library parallel to oemof-solph be integrated in oemof? 
