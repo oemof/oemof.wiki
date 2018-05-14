@@ -56,10 +56,10 @@ What other postprocessing results could be useful?
 How can we improve the documentation? (FranziPl, c-moeller, fwitte*, gnn)
 How can technical and mathematical description of components become more clear? 
 Discussion of a proposal from the experiences in oemof_heat:
-    Beschluss:
-    Solph-Doku: Energietechnische Sicht: Erklärung der Komponente mit Fließtext, alle Gleichungen mit Formelzeichen (auch die, die in der API-Doku stehen), Übersetzung Formelzeichen - Bedeutung, Beispiel, evtl. Grafik
-    API-Doku Block: nur die Formeln, die im Code-Block vorkommen (wie auch jetzt schon umgesetzt), aber in Formelschreibweise, Übersetzung Formelzeichen - Bedeutung - oemof Variablen im Code, Link zur Solph-Doku für die energietechnische Sicht
-    --> FranziPl macht daraus einen PR
+**Decision**:
+* Solph-doku: Energy technical perspective: Description of a component in continous text, all equations with math. symbols (auch die, die in der API-Doku stehen), translation btw symbol and meaning, example, possibly with pictures.
+* API-doku block: only those formulas that appear in the code block (like already done), but with math. symbols, a translation between formulas and meaning and variable name in oemof. Also, a link to the solph-doku should be there.
+    --> FranziPl will create a PR.
     
 Related issues:
   * Add mathematical description to docstrings https://github.com/oemof/oemof/issues/428
