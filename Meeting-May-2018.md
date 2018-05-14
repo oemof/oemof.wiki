@@ -55,11 +55,12 @@ What other postprocessing results could be useful?
   
 How can we improve the documentation? (FranziPl, c-moeller, fwitte*, gnn)
 How can technical and mathematical description of components become more clear? 
-Discussion of a proposal from the experiences in oemof_heat:
+Discussion of a proposal from the experiences in oemof_heat:  
+
 **Decision**:
 * Solph-doku: Energy technical perspective: Description of a component in continous text, all equations with math. symbols (auch die, die in der API-Doku stehen), translation btw symbol and meaning, example, possibly with pictures.
 * API-doku block: only those formulas that appear in the code block (like already done), but with math. symbols, a translation between formulas and meaning and variable name in oemof. Also, a link to the solph-doku should be there.
-    --> FranziPl will create a PR.
+--> FranziPl will create a PR.
     
 Related issues:
   * Add mathematical description to docstrings https://github.com/oemof/oemof/issues/428
@@ -70,9 +71,9 @@ Related issues:
 Topic: Modeling practice
 
 pvlib  (c-moeller, FranziPl, fwitte)
-* How do people use the pvlib? 
-* Are there any experiences in modeling solar thermal plants / Concentrating solar power?
-* I think we can calculate the angle of incidence, shadowing and solar losses with the pvlib. For the concentration of solar thermal collectors we should develop an extra module. Where would be the best place: pvlib, solarlib, feedinlib, source in oemof?
+How do people use the pvlib? Are there any experiences in modeling solar thermal plants / Concentrating solar power?
+* I think we can calculate the angle of incidence, shadowing and solar losses with the pvlib. For the concentration of solar thermal collectors we should develop an extra module. 
+* Where would be the best place: pvlib, solarlib, feedinlib, source in oemof?
 Lage am Hang: Verschattung (evtl. besser grob abschätzen)
 Uwe has implemented a solar thermal simulation in octave.
 TESPy could provide characteristics that could be used in oemof (z. B. conversion factor)
@@ -81,7 +82,7 @@ Viele Vorberechnungen nötig bei Wärmekomponenten: Herausforderung: Gute Anbind
 Konzept: Berechnung der eingestrahlten Leistung mit pv-lib (unter Angabe von Nachführung, etc.). Im nächsten Schritt womöglich TESPy, um Charakteristiken zu berechnen. Daraufhin Eingang als Zeitreihe in oemof.
 Reflection coefficient is dependent on incident angle. (tau depending on theta) 
 Efficiency at constant ambient temperature depends on temperature of fluid. The efficiency curves is provided by the producer of the panel.
-How to proceed:
+**How to proceed**:
 Are there existing databases for technical parameters, or do we have to start compiling a collection?
 Berechnung des optischen Wirkungsgrades vor TESPy ausgelagert vorschalten.
 Pull request auf TESPy
@@ -140,14 +141,14 @@ On Tuesday, the [oemof user meeting](https://github.com/oemof/organisation/wiki/
    A sketch of different design ideas and current usage would be useful for the discussion on further development. We should collect them at one place (or collect links). issue 315
 
 * Why can't we model only one timestep? (c-moeller) - could be interesting for timestep models; according to mloenneberga (Sarah) the problem in oemof is the storage state of charge restriction
-  At the moment, this issue does not bother any of the attendants.
+--> At the moment, this issue does not bother any of the attendants.
 
 * Which modes of collaboration can we propose to a project like the MINLP project at TUB? http://www.energietechnik.tu-berlin.de/menue/forschung/laufende_projekte/minlp_optimierung/
 * Do we want dictionaries as attribute? In the `param_results` the dictionary is dissolved [PR437](https://github.com/oemof/oemof/pull/437)
-   Francesco uses Data containers, a class he defines in tespy, to handle attributes with several dimensions
+--> Francesco uses Data containers, a class he defines in tespy, to handle attributes with several dimensions
    How can dictionary attributes be written in the param_results?
    results stores all the results, param_results are kind of superflous, as we have all the information in the energy system.
-   Uwe will speak with Simon on what developments are planned
+--> Uwe will speak with Simon on what developments are planned
 
 ### Wednesday, 09.05
 
@@ -166,7 +167,7 @@ Topic: oemof cosmos and community
 * licensing under oemof-developer group (<https://github.com/oemof/oemof/issues/406>)
 * We have the possibility to give an introduction into oemof at the Summerschool supported by the WorldBank; who can create a WS/Tutorial... to spread oemof? maybe you can discuss who would join a group to prepare that (topic from Berit who will not be there)
 * Adapt the oemof.org front page to emphasize more the "uniqueness" of oemof (more community, less technical properties of the energy system modelling ("every model can do that")). The description of oemof here could be a start: https://forum.openmod-initiative.org/t/your-opinion-on-current-open-models/692 (c-moeller)
-   Caro can make a proposal and distibute it for discussion. Discussion via issue (screenshots are also possible).
+--> Caro can make a proposal and distibute it for discussion. Discussion via issue (screenshots are also possible).
 * Bus/Truck factor: How to practice sustainable software development as a community?
 
 ### Feedback
@@ -181,8 +182,6 @@ Franziska could give an intro to oemof.
 We need time limits on talks.
 The developer got kind of in the background. 
 We could ask the users beforehand, if they already have experience with subjects (e.g. own constraints, MILP, etc.)
-
-
 
 
 ## Attendants
