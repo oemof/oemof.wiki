@@ -24,23 +24,98 @@ Protocols will be collected here [[https://etherpad.net/p/oemof_dev_may_2018]]. 
 17:00 - 18:00 3rd session  
 18:00 - 18:30 Feedback from the parallel sessions and conclusion
 
-#### Topic: Improving usability
+Topic: Improving usability
 
-* Improving the outputlib (uvchik, jnnr)
-  * https://github.com/oemof/oemof/issues/475
-  * https://github.com/oemof/oemof/issues/473
-  * Make postprocessing easier with Analyzer object (proposal by Hendrik).
-  * What about a unit system, similar to tespy?
-* How can we improve the documentation? How can technical and mathematical description of components become more clear? (jnnr, FranziPl)
-  * https://github.com/oemof/oemof/issues/428
-  * https://github.com/oemof/oemof/issues/479
+ Improving the outputlib (uvchik, jnnr, FranziPl, gnn)
+ 
+* Is there a reason why the api of results and param_results differs? https://github.com/oemof/oemof/issues/473
+* Node view does not work for parameters   https://github.com/oemof/oemof/issues/475
 
-#### Topic: Modeling practice
+* Make postprocessing easier with Analyzer object (proposal by Hendrik). https://github.com/oemof/oemof/pull/482
+Is there overlap btw. analyser object and outputlib.views.node?
+What other postprocessing results could be useful?
+   Summed operating hours
+   Summed Production
+   Mean Production during operation hours
+   Maximal Production
+   Minimal Production
+   Full load hours
+   Start count
+   Deckungsgrad Erneuerbare
+   Summed Excess, max Excess
+   Summed import, max import
 
-* How do people use the pv-lib? Are there any experiences on modeling solar thermal plants / Concentrating solar power? (c-moeller, FranziPl)
-* Representing nonlinear relations
-* How is the demandlib used currently, what are expectations?
-* How can TESPy be adopted by a larger community? Could there be interfaces with oemof/oemof? Can tespy be used in oemof_heat? (jnnr, fwitte)
+* Why aren't the results written back to the nodes and flows?
+  If you want to solve an energy system several times, you want to know which parameters have been set before, which were optimisation variables set by the solver.
+
+* Is it sensible to ask for a function that gives all sequences as one dataframe?
+   If you need it, implement it.
+
+* What about a unit system, similar to tespy?
+  
+How can we improve the documentation? (FranziPl, c-moeller, fwitte*, gnn)
+How can technical and mathematical description of components become more clear? 
+Discussion of a proposal from the experiences in oemof_heat:
+    Beschluss:
+    Solph-Doku: Energietechnische Sicht: Erklärung der Komponente mit Fließtext, alle Gleichungen mit Formelzeichen (auch die, die in der API-Doku stehen), Übersetzung Formelzeichen - Bedeutung, Beispiel, evtl. Grafik
+    API-Doku Block: nur die Formeln, die im Code-Block vorkommen (wie auch jetzt schon umgesetzt), aber in Formelschreibweise, Übersetzung Formelzeichen - Bedeutung - oemof Variablen im Code, Link zur Solph-Doku für die energietechnische Sicht
+    --> FranziPl macht daraus einen PR
+    
+Related issues:
+  * Add mathematical description to docstrings https://github.com/oemof/oemof/issues/428
+  * Docstring of GenericInvestmentStorageBlock  https://github.com/oemof/oemof/issues/479
+
+  
+
+Topic: Modeling practice
+
+pvlib  (c-moeller, FranziPl, fwitte)
+* How do people use the pvlib? 
+* Are there any experiences in modeling solar thermal plants / Concentrating solar power?
+* I think we can calculate the angle of incidence, shadowing and solar losses with the pvlib. For the concentration of solar thermal collectors we should develop an extra module. Where would be the best place: pvlib, solarlib, feedinlib, source in oemof?
+Lage am Hang: Verschattung (evtl. besser grob abschätzen)
+Uwe has implemented a solar thermal simulation in octave.
+TESPy could provide characteristics that could be used in oemof (z. B. conversion factor)
+pvlib allows to write a custom model chain, one does not have to use the provided model chain.
+Viele Vorberechnungen nötig bei Wärmekomponenten: Herausforderung: Gute Anbindungvon Vorberechnungstools für Zeitreihen abhängig von Temperaturniveaus.
+Konzept: Berechnung der eingestrahlten Leistung mit pv-lib (unter Angabe von Nachführung, etc.). Im nächsten Schritt womöglich TESPy, um Charakteristiken zu berechnen. Daraufhin Eingang als Zeitreihe in oemof.
+Reflection coefficient is dependent on incident angle. (tau depending on theta) 
+Efficiency at constant ambient temperature depends on temperature of fluid. The efficiency curves is provided by the producer of the panel.
+How to proceed:
+Are there existing databases for technical parameters, or do we have to start compiling a collection?
+Berechnung des optischen Wirkungsgrades vor TESPy ausgelagert vorschalten.
+Pull request auf TESPy
+
+Demandlib (jnnr, c-moeller, gnn) Essensthema
+* How is the demandlib used currently, what are expectations? What sources for data do people use? Is there open data?
+
+TESPy  (jnnr, fwitte, c-moeller, gnn)
+* What class of problems can TESPy solve?
+* How can TESPy be adopted by a larger community? 
+* Could there be interfaces with oemof/oemof?
+* Can tespy be used in oemof_heat?
+* DHN: 
+    Vor- und Rücklauf, Drosseln, Verbraucher
+    Gruppieren von Komponenten.
+    Stückweiser Aufbau des Netzes
+    Festlegen der Wärmeverluste: z.B 0.5 K für einen Rohrabschnitt.
+    Auslegung für einen Betriebszustand: Dämmungsstärke
+    Berechnung des Verhaltens im Offdesign
+    
+   Anmerkung Uwe: Bei Definition von Parametern in Excel sheets zum Einlesen python verwenden, das verringert Fehlerwahrscheinlichkeit. 
+   Auf github als csv-collection.
+   Excelreader problemspezifisch designen.
+
+
+Other
+* Component for a stratified thermal storage. (jnnr, twitte, gnn)
+* Representing nonlinear relations in LP/MILP (twitte, jnnr, gnn)
+  piecewise linearisation with SOS2, treating bilinear terms with McCormick envelopes, ...
+  Steck 2013: Entwicklung und Bewertung zur Einsatzplanung von virtuellen Kraftwerken
+  
+Bar discussion
+* demandlib
+* are there better names for TESPy?
 
 ### Tuesday, 08.05: House 29 - Room 018
 On Tuesday, the [oemof user meeting](https://github.com/oemof/organisation/wiki/oemof-user-meeting,-May-2018) takes place in parallel. Therefore we move to a smaller room on Tuesday. These are the time blocks of the user meeting:
