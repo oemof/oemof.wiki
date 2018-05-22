@@ -35,16 +35,7 @@ Protocols will be collected here [[https://etherpad.net/p/oemof_dev_may_2018]]. 
 Is there overlap btw. analyser object and outputlib.views.node?
 What other postprocessing results could be useful?
 **Result:**
-* Summed operating hours
-* Summed Production
-* Mean Production during operation hours
-* Maximal Production
-* Minimal Production
-* Full load hours
-* Start count
-* Deckungsgrad Erneuerbare
-* Summed Excess, max Excess
-* Summed import, max import
+Summed operating hours, Summed Production, Mean Production during operation hours, Maximal Production, Minimal Production, Full load hours, Start count, Deckungsgrad Erneuerbare, Summed Excess, max Excess,Summed import, max import
 
 * Why aren't the results written back to the nodes and flows?
 **Result:** If you want to solve an energy system several times, you want to know which parameters have been set before, which were optimisation variables set by the solver.
