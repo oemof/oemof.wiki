@@ -176,7 +176,7 @@ results stores all the results, param_results are kind of superflous, as we have
 * Franziska could give an intro to oemof.
 * We need time limits on talks.
 * The developer meeting got kind of in the background. For next time maybe set better boundaries (maybe: working groups for user and developer specific topics?)
-* We could ask the users beforehand, if they already have experience with subjects (e.g. own constraints, MILP, etc.). Then ask for contributions and support to organize the meeting (e.g. introduction talk, how tos: contribute, git, PR) - being part of the community is on the one hand code, and on the other had to prepare something at the user meeting
+* We could ask the users beforehand, if they already have experience with subjects (e.g. own constraints, MILP, etc.). Then ask for contributions and support to organize the meeting (e.g. introduction talk, how tos: contribute, git, PR) - being part of the community is on the one hand code, and on the other hand to prepare something at the user meeting
 * Working groups on modelling techniques (predefined examples --> use the working group to model it)
 * More example input would be helpful.
 * Hard for complete beginners (concrete modelling example? tutorial?) --> maybe split the meeting: 1) beginner tutorial/newcomer round (prepared by users), 2) modelling practice, 3) advanced modelling (insight into developer group)
