@@ -170,10 +170,12 @@ results stores all the results, param_results are kind of superflous, as we have
 * We could ask beforehand what people are interested in.
 * The last session when we split up was maybe most productive.
 * Günni could help more with the agenda setup next time.
+* Short presentation of oemof and its background would be helpful.
 * Franziska could give an intro to oemof.
 * We need time limits on talks.
-* The developer meeting got kind of in the background. 
-* We could ask the users beforehand, if they already have experience with subjects (e.g. own constraints, MILP, etc.). Then ask for contributions.
+* The developer meeting got kind of in the background. For next time maybe set better boundaries (maybe: working groups for user and developer specific topics?)
+* We could ask the users beforehand, if they already have experience with subjects (e.g. own constraints, MILP, etc.). Then ask for contributions and support to organize the meeting (e.g. introduction talk, how tos: contribute, git, PR)
+* User meeting could be held in Milano (at least six more users would contribute) :-)
 
 
 ## Attendants
