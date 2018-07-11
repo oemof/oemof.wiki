@@ -14,6 +14,8 @@ Universitätspl. 2
 
 Protocols will be collected here [[https://etherpad.net/p/oemof_dev_may_2018]]. For each session, one person should be assigned that writes a protocol.
 
+Protocol is now also included in this wiki page.
+
 ### Monday, 07.05.
 
 12:00 - 13:00 Welcome, presentation of subjects and grouping of sessions.  
