@@ -172,11 +172,14 @@ results stores all the results, param_results are kind of superflous, as we have
 * We could ask beforehand what people are interested in.
 * The last session when we split up was maybe most productive.
 * Günni could help more with the agenda setup next time.
-* Short presentation of oemof and its background would be helpful.
+* Broader introduction, e.g. short presentation of oemof and its background would be helpful.
 * Franziska could give an intro to oemof.
 * We need time limits on talks.
 * The developer meeting got kind of in the background. For next time maybe set better boundaries (maybe: working groups for user and developer specific topics?)
-* We could ask the users beforehand, if they already have experience with subjects (e.g. own constraints, MILP, etc.). Then ask for contributions and support to organize the meeting (e.g. introduction talk, how tos: contribute, git, PR)
+* We could ask the users beforehand, if they already have experience with subjects (e.g. own constraints, MILP, etc.). Then ask for contributions and support to organize the meeting (e.g. introduction talk, how tos: contribute, git, PR) - being part of the community is on the one hand code, and on the other had to prepare something at the user meeting
+* Working groups on modelling techniques (predefined examples --> use the working group to model it)
+* More example input would be helpful.
+* Hard for complete beginners (concrete modelling example? tutorial?) --> maybe split the meeting: beginner tutorial/newcomer round (prepared by users), modelling practice, advanced modelling (insight into developer group)
 * User meeting could be held in Milano (at least six more users would contribute) :-)
 
 
