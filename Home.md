@@ -5,6 +5,7 @@
 * [[Meeting December 2017]]
 * [[Meeting December 2017 Protocol]]
 * [[Meeting May 2018]]
+* [[Meeting November 2018]]
 
 ### Listings
 * [[Existing models]] (german)
