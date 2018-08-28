@@ -4,7 +4,7 @@ The developer meeting will take place in Flensburg in November 2018, starting on
 
 ## Venue
 
-Flensbug
+Flensburg
 
 ## Agenda
 
