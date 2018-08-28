@@ -1,6 +1,3 @@
-oemof developer meeting, November 2018
-05. - 07.11.2018
-
 ## Date
 
 The developer meeting will take place in Flensburg in November 2018, starting on Monday 05.11.18 at about noon and ending on Wednesday, 07.11.18 also about noon.
@@ -11,6 +8,11 @@ Flensbug
 
 ## Agenda
 
+Protocols will be collected here: ...
+For each session, one person should be assigned that writes a protocol.
+
 to be filled...
 
 ## Attendants
+
+* c-moeller
