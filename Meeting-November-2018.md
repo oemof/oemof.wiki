@@ -12,6 +12,7 @@ Protocols will be collected here: ...
 For each session, one person should be assigned that writes a protocol.
 
 * Decision making process
+* Economics tool
 
 ## Attendants
 
