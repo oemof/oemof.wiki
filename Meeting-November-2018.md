@@ -11,7 +11,7 @@ Flensburg
 Protocols will be collected here: ...
 For each session, one person should be assigned that writes a protocol.
 
-to be filled...
+* Decision making process
 
 ## Attendants
 
