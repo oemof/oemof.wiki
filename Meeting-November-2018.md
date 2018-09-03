@@ -19,4 +19,4 @@ For each session, one person should be assigned that writes a protocol.
 
 ## Attendants
 
-* c-moeller
+* c-moeller, uwe,
