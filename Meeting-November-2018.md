@@ -16,7 +16,7 @@ End: 18:00
 Start: 10:00 
 End: 19:00 
 
-### Wednesday 06.11.
+### Wednesday 07.11.
 
 Start: 9:00
 End: 14:00
