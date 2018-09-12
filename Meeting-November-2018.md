@@ -4,7 +4,7 @@ The developer meeting will take place in Flensburg in November 2018, starting on
 
 ## Venue
 
-Flensburg
+Europa Universität Flensburg, Auf dem Campus 1, 24941 Flensburg, Building VIL1
 
 ### Monday 05.11.
 
