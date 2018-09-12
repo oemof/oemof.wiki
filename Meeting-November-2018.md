@@ -8,12 +8,12 @@ Europa Universität Flensburg, Auf dem Campus 1, 24941 Flensburg, Building VIL1
 
 ### Monday 05.11.
 
-Start: 9:00
+Start: 14:00
 End: 18:00
 
 ### Tuesday 06.11.
 
-Start: 10:00 
+Start: 9:00 
 End: 19:00 
 
 ### Wednesday 07.11.
