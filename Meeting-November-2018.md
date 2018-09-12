@@ -6,6 +6,23 @@ The developer meeting will take place in Flensburg in November 2018, starting on
 
 Flensburg
 
+### Monday 05.11.
+
+Start: 9:00
+End: 18:00
+
+### Tuesday 06.11.
+
+Start: 10:00 
+End: 19:00 
+
+### Wednesday 06.11.
+
+Start: 9:00
+End: 14:00
+
+
+
 ## Agenda
 
 Protocols will be collected here: ...
