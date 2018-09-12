@@ -12,6 +12,7 @@ Protocols will be collected here: ...
 For each session, one person should be assigned that writes a protocol.
 
 * Decision making process
+* Session for modellers / users?
 * oemof data: modelling without data is not possible and takes a major share of the work and effort. It would be great if we can provide a structured way of organizing data. we do not to host the data ourself. However it might be nice to look at different options and provide a workflow (zenodo, openmod-initiative, osf, oep ...etc)? 
 * Commmon plattform for discussion / questions etc....
 * Economics tool
