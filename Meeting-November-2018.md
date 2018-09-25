@@ -40,6 +40,7 @@ For each session, one person should be assigned that writes a protocol.
 * Major release? When? Do we have API-changes?
 * Do we want to move offset-Transformer to components? What are the rules to move a class from custom to components?
 * Increase test coverage to >90% for every module (except experimental modules).
+* oemof support. Who will help to give support in the future? At the moment 99% of the support is done by CK, SH and UK.
 
 ## Attendants
 
