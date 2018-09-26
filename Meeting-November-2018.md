@@ -44,4 +44,4 @@ For each session, one person should be assigned that writes a protocol.
 
 ## Attendants
 
-* c-moeller, uwe, cord, simon, gnn, FranziPl, Jakob
+* c-moeller, uwe, cord, simon, gnn, FranziPl, Jakob-wo
