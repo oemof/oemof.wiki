@@ -37,16 +37,16 @@ For each session, one person should be assigned that writes a protocol.
 * oemof support. Who will help to give support in the future? At the moment 99% of the support is done by CK, SH and UK.
 * Commmon plattform for discussion / questions etc....
 
-*Modelling sessions*
-* Economics tool
-* Increase test coverage to >90% for every module (except experimental modules).
-
 *Discussions about modelling topics*
 * Major release? When? Do we have API-changes?
 * Error handling: How can we collect error messages to improve usability and model development?
 * Do we want to move offset-Transformer to components? What are the rules to move a class from custom to components?
-* oemof data: modelling without data is not possible and takes a major share of the work and effort. It would be great if we can provide a structured way of organizing data. we do not to host the data ourself. However it might be nice to look at different options and provide a workflow (zenodo, openmod-initiative, osf, oep ...etc)? 
+* oemof data: modelling without data is not possible and takes a major share of the work and effort. It would be great if we can provide a structured way of organizing data. we do not to host the data ourself. However it might be nice to look at different options and provide a workflow (zenodo, openmod-initiative, osf, oep ...etc)?
+
+*Modelling sessions*
+* Economics tool
+* Increase test coverage to >90% for every module (except experimental modules).
 
 ## Attendants
 
-* c-moeller, uwe, cord, simon, gnn, FranziPl, Jakob-wo, fwitte, jnnr
+* c-moeller, uwe, cord, simon, gnn, FranziPl, Jakob-wo, fwitte, jnnr, Lluís
