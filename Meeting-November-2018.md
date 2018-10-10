@@ -8,27 +8,62 @@ Europa Universität Flensburg, Auf dem Campus 1, 24941 Flensburg, Building VIL1
 
 Recommended accomodation: https://www.flensbed.de/en/homepage/
 
-### Monday 05.11.
-
-Start: 14:00
-End: 18:00
-
-### Tuesday 06.11.
-
-Start: 9:00 
-End: 19:00 
-
-### Wednesday 07.11.
-
-Start: 9:00
-End: 14:00
-
-
-
-## Agenda
+## First draft of agenda
 
 Protocols will be collected here: ...
 For each session, one person should be assigned that writes a protocol.
+
+# Monday 05.11.
+
+14:00 - 14:30 Welcome and introduction
+
+14:30 - 16:00 Parallel Sessions: Meta discussions
+
+16:00 - 16:15 Coffee break
+
+16:15 - 17:45 Parallel Sessions: Meta discussions
+
+18:00 Dinner
+
+# Tuesday 06.11.
+
+09:00 - 09:30 Welcome, collection of additional topics and agenda update
+
+09:30 - 11:00 Parallel Sessions: Meta discussions / Discussions about modelling topics
+
+11:00 - 12:00 First presentation of the results of each group (also from the day before)
+
+12:00 - 13:00 Lunch break
+
+13:00 - 14:30 Parallel Sessions: Discussions about modelling topics
+
+14:30 - 14:45 Coffee break
+
+14:45 - 16:15 Parallel Sessions: Discussions about modelling topics
+
+16:15 - 16:30 Coffee break
+
+16:30 - 18:00 Parallel Sessions: Modelling
+
+18:00 - 18:45 Joint session on meta topics (e.g. oemof support, project naming, common platform for discussions)
+
+19:00 Dinner
+
+# Wednesday 07.11.
+
+09:00 - 9:30 Welcome, collection of additional topics and agenda update
+
+09:30 - 11:30 Parallel Sessions: Modelling
+
+11:30 - 12:30 Presentation of the results of each group (also from the day before)
+
+12:30 - 13:00 Time for more
+
+13:00 - 14:00 Lunch and Goodbye
+
+## Topics
+
+
 
 *Meta discussions*
 * Decision making process
