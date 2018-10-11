@@ -8,7 +8,7 @@ Europa Universität Flensburg, Auf dem Campus 1, 24941 Flensburg, Building VIL1
 
 Recommended accomodation: https://www.flensbed.de/en/homepage/
 
-## First draft of agenda
+## First draft of agenda - See topics (in three categories) below!
 
 Protocols will be collected here: ...
 For each session, one person should be assigned that writes a protocol.
