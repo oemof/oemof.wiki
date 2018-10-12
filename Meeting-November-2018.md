@@ -81,6 +81,7 @@ For each session, one person should be assigned that writes a protocol.
 * Do we want to move offset-Transformer to components? What are the rules to move a class from custom to components?
 * oemof data: modelling without data is not possible and takes a major share of the work and effort. It would be great if we can provide a structured way of organizing data. we do not to host the data ourself. However it might be nice to look at different options and provide a workflow (zenodo, openmod-initiative, osf, oep ...etc)?
 * heat grids (Jann and Francesco)
+* Analyzer (Feature to easily gather aggregated results from oemof results and parameters)
 
 *Modelling sessions*
 * Economics tool
@@ -88,4 +89,4 @@ For each session, one person should be assigned that writes a protocol.
 
 ## Attendants
 
-* c-moeller, uwe, cord, simon, gnn, FranziPl, Jakob-wo, fwitte, jnnr, Lluís, SabineH, Bastian
+* c-moeller, uwe, cord, simon, gnn, FranziPl, Jakob-wo, fwitte, jnnr, Lluís, SabineH, Bastian, Hendrik (henhuy)
