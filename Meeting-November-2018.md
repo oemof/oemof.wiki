@@ -69,7 +69,7 @@ For each session, one person should be assigned that writes a protocol.
 * Decision making process
 * Project naming. In public oemof is equivalent to solph and also the name of the overall framework. On the web page exists an entry for oemof.network even though this package does not exist as a usable package. What about oemof.db?
 * EnergySystem, Model and scenarios. How do we look on the actual structure. How do we would like to have it in the future? Are there concrete tasks to be done for a major release -> [#315](https://github.com/oemof/oemof/issues/315).
-* oemof-models: Connected to the point above (scenarios etc) is the idea of bringing apps closer to oemof cosmos: How can we do this ? Do we want this?
+* oemof-models: Connected to the point above (scenarios etc) is the idea of bringing apps closer to oemof cosmos: How can we do this ? Do we want this? 
 * oemof website
 * oemof support. Who will help to give support in the future? At the moment 99% of the support is done by CK, SH and UK.
 * Commmon plattform for discussion / questions etc....
@@ -80,6 +80,7 @@ For each session, one person should be assigned that writes a protocol.
 * Error handling: How can we collect error messages to improve usability and model development?
 * Do we want to move offset-Transformer to components? What are the rules to move a class from custom to components?
 * oemof data: modelling without data is not possible and takes a major share of the work and effort. It would be great if we can provide a structured way of organizing data. we do not to host the data ourself. However it might be nice to look at different options and provide a workflow (zenodo, openmod-initiative, osf, oep ...etc)?
+* EU-28 oemof model?!
 * heat grids (Jann and Francesco)
 * Analyzer (Feature to easily gather aggregated results from oemof results and parameters)
 
