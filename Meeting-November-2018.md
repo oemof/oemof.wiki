@@ -67,7 +67,7 @@ For each session, one person should be assigned that writes a protocol.
 
 
 *Oemof cosmos and community*
-* Timeline: Current and future projects
+* Timeline: Current and future projects (all)
 * Decision making process
 * Project naming. In public oemof is equivalent to solph and also the name of the overall framework. On the web page exists an entry for oemof.network even though this package does not exist as a usable package. What about oemof.db?
 * EnergySystem, Model and scenarios. How do we look on the actual structure. How do we would like to have it in the future? Are there concrete tasks to be done for a major release -> [#315](https://github.com/oemof/oemof/issues/315).
@@ -86,12 +86,12 @@ For each session, one person should be assigned that writes a protocol.
 * heat grids (jnnr and Francesco)
 * Analyzer (Henhuy, jnnr,...?) (Feature to easily gather aggregated results from oemof results and parameters) 
 * Discuss solph speedup/current status of the Julia initiative [#505](https://github.com/oemof/oemof/issues/505)
-* Economics tool (Caro, ...) - goal: look at the economics tool of B.A.U.M and decide on how to integrate it; if time --> hands-on-seesion
+* Economics tool (Caro, ...) - goal: look at the economics tool of B.A.U.M and decide on how to integrate it; if time --> hands-on-session
 
 *Hands-on sessions*
 
 * Tests - Increase test coverage to >90% for every module (except experimental modules).
-* Video tutorials (Jakob-wo, Sarah, ...) - Make video tutorials (install and use oemof, use github to for example correct docu mistakes) 
+* Video tutorials (Jakob-wo, Sarah, ...) - Make at least one video tutorial (e.g. install and use oemof, use github to correct docu mistakes) and document all necessary steps to make a video tutorial
 * jupyter tutorials (jnnr, Sarah) - Bring existing oemof jupyter tutorials to GitHub 
 * GenericCHP docu (jnnr, CK...?) - Merge pull request [#525](https://github.com/oemof/oemof/pull/525)
 * Outputlib docu [#500](https://github.com/oemof/oemof/issues/500)
