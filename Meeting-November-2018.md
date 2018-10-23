@@ -64,7 +64,6 @@ For each session, one person should be assigned that writes a protocol.
 ## Topics
 
 
-
 *Oemof cosmos and community*
 * Timeline: Current and future projects
 * Decision making process
@@ -83,15 +82,16 @@ For each session, one person should be assigned that writes a protocol.
 * oemof data: modelling without data is not possible and takes a major share of the work and effort. It would be great if we can provide a structured way of organizing data. we do not to host the data ourself. However it might be nice to look at different options and provide a workflow (zenodo, openmod-initiative, osf, oep ...etc)?
 * EU-28 oemof model?!
 * heat grids (jnnr and Francesco)
-* Analyzer (Feature to easily gather aggregated results from oemof results and parameters)
+* Analyzer (Feature to easily gather aggregated results from oemof results and parameters) (Henhuy, jnnr,...?)
+* Solph speedup/current status of the Julia initiative [#505](https://github.com/oemof/oemof/issues/505)
 
 *Hands-on sessions*
 * Economics tool
 * Increase test coverage to >90% for every module (except experimental modules).
 * Make video tutorials (install and use oemof, use github to for example correct docu mistakes)
 * Bring existing oemof jupyter tutorials to GitHub
-* Outputlib docu #500
-* Analyzer (Henhuy, jnnr)
+* GenericCHP docu 
+* Outputlib docu [#500](https://github.com/oemof/oemof/issues/500)
 
 ## Attendants
 
