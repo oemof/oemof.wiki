@@ -86,7 +86,7 @@ Protocols will be collected here: https://etherpad.net/p/3u8zT3RMbd
 * heat grids (jnnr and Francesco)
 * Analyzer (Henhuy, jnnr,...?) (Feature to easily gather aggregated results from oemof results and parameters) 
 * Discuss solph speedup/current status of the Julia initiative [#505](https://github.com/oemof/oemof/issues/505)
-* Economics tool (Caro, ...) - goal: look at the economics tool of B.A.U.M and decide on how to integrate it; if time --> hands-on-session
+* economics_BAUM (Caro, ...) - goal: look at the economics tool of B.A.U.M and decide on how to integrate it, see https://github.com/baumconsult/gridcon/blob/master/economics_BAUM_171221.py; if time --> hands-on-session
 
 *Hands-on sessions*
 
