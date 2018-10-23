@@ -84,15 +84,16 @@ For each session, one person should be assigned that writes a protocol.
 * heat grids (jnnr and Francesco)
 * Analyzer (Feature to easily gather aggregated results from oemof results and parameters) (Henhuy, jnnr,...?)
 * Solph speedup/current status of the Julia initiative [#505](https://github.com/oemof/oemof/issues/505)
+* Economics tool (Caro, ...) - goal: look at the economics tool of B.A.U.M and decide on how to integrate it; if time --> hands-on-seesion
 
 *Hands-on sessions*
-* Economics tool
+
 * Increase test coverage to >90% for every module (except experimental modules).
-* Make video tutorials (install and use oemof, use github to for example correct docu mistakes)
+* Make video tutorials (install and use oemof, use github to for example correct docu mistakes) (Jakob-wo, Sarah, ...)
 * Bring existing oemof jupyter tutorials to GitHub
 * GenericCHP docu 
 * Outputlib docu [#500](https://github.com/oemof/oemof/issues/500)
 
 ## Attendants
 
-* c-moeller, uwe, cord, simon, gnn, FranziPl, Jakob-wo, fwitte, jnnr, Lluís, SabineH, Bastian, Hendrik (henhuy), Sarah
+* c-moeller, uwe, cord, simon, gnn, FranziPl, Jakob-wo, fwitte, jnnr, Lluís, SabineH, Bastian, Hendrik (henhuy), Sarah, Inia
