@@ -93,7 +93,7 @@ For each session, one person should be assigned that writes a protocol.
 * jupyter tutorials (jnnr, Sarah) - Bring existing oemof jupyter tutorials to GitHub 
 * GenericCHP docu (jnnr, CK...?) - Merge pull request [#525](https://github.com/oemof/oemof/pull/525)
 * Outputlib docu [#500](https://github.com/oemof/oemof/issues/500)
-
+* Change node parameters after creation of nodes (jnnr,...?) [#528](https://github.com/oemof/oemof/issues/528)
 ## Attendants
 
 * c-moeller, uwe, cord, simon, gnn, FranziPl, Jakob-wo, fwitte, jnnr, Lluís, SabineH, Bastian, Hendrik (henhuy), Sarah, Inia
