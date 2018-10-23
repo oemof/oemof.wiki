@@ -87,6 +87,7 @@ Protocols will be collected here: https://etherpad.net/p/3u8zT3RMbd
 * Analyzer (Henhuy, jnnr,...?) (Feature to easily gather aggregated results from oemof results and parameters) 
 * Discuss solph speedup/current status of the Julia initiative [#505](https://github.com/oemof/oemof/issues/505)
 * economics_BAUM (Caro, ...) - goal: understand the economics tool of B.A.U.M and decide on how to integrate it, see https://github.com/baumconsult/gridcon/blob/master/economics_BAUM_171221.py; if time --> hands-on-session
+* TESPy development -> feedback/ideas/new stuff/... (fwitte)
 
 *Hands-on sessions*
 
