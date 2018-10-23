@@ -90,7 +90,7 @@ For each session, one person should be assigned that writes a protocol.
 * Increase test coverage to >90% for every module (except experimental modules).
 * Make video tutorials (install and use oemof, use github to for example correct docu mistakes)
 * Bring existing oemof jupyter tutorials to GitHub
-* Outputlib docu
+* Outputlib docu #500
 * Analyzer (Henhuy, jnnr)
 
 ## Attendants
