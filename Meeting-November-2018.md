@@ -89,8 +89,8 @@ For each session, one person should be assigned that writes a protocol.
 *Hands-on sessions*
 
 * Tests - Increase test coverage to >90% for every module (except experimental modules).
-* Video tutorials - Make video tutorials (install and use oemof, use github to for example correct docu mistakes) (Jakob-wo, Sarah, ...)
-* jupyter tutorials (jnnr) - Bring existing oemof jupyter tutorials to GitHub 
+* Video tutorials (Jakob-wo, Sarah, ...) - Make video tutorials (install and use oemof, use github to for example correct docu mistakes) 
+* jupyter tutorials (jnnr, Sarah) - Bring existing oemof jupyter tutorials to GitHub 
 * GenericCHP docu (jnnr, CK...?) - Merge pull request 
 * Outputlib docu [#500](https://github.com/oemof/oemof/issues/500)
 
