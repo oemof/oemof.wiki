@@ -17,11 +17,13 @@ For each session, one person should be assigned that writes a protocol.
 
 14:00 - 14:30 Welcome and introduction
 
-14:30 - 16:00 Parallel Sessions: Meta discussions
+14:30 - 15:00 Joint session (Timeline: Current and future projects)
+
+15:00 - 16:00 Parallel Sessions: oemof cosmos and community
 
 16:00 - 16:15 Coffee break
 
-16:15 - 17:45 Parallel Sessions: Meta discussions
+16:15 - 17:45 Parallel Sessions: oemof cosmos and community
 
 18:00 Dinner
 
@@ -29,7 +31,7 @@ For each session, one person should be assigned that writes a protocol.
 
 09:00 - 09:30 Welcome, collection of additional topics and agenda update
 
-09:30 - 11:00 Parallel Sessions: Meta discussions / Discussions about modelling topics
+09:30 - 11:00 Parallel Sessions: oemof cosmos and community / Discussions about modelling topics
 
 11:00 - 12:00 First presentation of the results of each group (also from the day before)
 
@@ -43,9 +45,9 @@ For each session, one person should be assigned that writes a protocol.
 
 16:15 - 16:30 Coffee break
 
-16:30 - 18:00 Parallel Sessions: Modelling
+16:30 - 18:00 Parallel Sessions: Hands-on-sessions
 
-18:00 - 18:45 Joint session on meta topics (e.g. oemof support, project naming, common platform for discussions)
+18:00 - 18:45 Joint session on cosmos topics (e.g. oemof support, project naming, common platform for discussions)
 
 19:00 Dinner
 
@@ -53,7 +55,7 @@ For each session, one person should be assigned that writes a protocol.
 
 09:00 - 9:30 Welcome, collection of additional topics and agenda update
 
-09:30 - 11:30 Parallel Sessions: Modelling
+09:30 - 11:30 Parallel Sessions: Hands-on-sessions
 
 11:30 - 12:30 Presentation of the results of each group (also from the day before)
 
