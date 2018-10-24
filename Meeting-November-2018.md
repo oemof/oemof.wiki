@@ -78,17 +78,17 @@ Protocols will be collected here: https://etherpad.net/p/3u8zT3RMbd
 | oemof website | - | - | - |
 | oemof support | - | Who will help to give support in the future? At the moment 99% of the support is done by CK, SH and UK | - |
 | Disussion plattform | - | Common plattform for discussion / questions etc.... | - |
-| Reproducible workflow | - | - | - |
+| Reproducible workflow | - | - | simon |
 
 *Discussions about modelling topics*
 
 | Topic | Author | Description | Participants |
 | --- | --- | --- | --- |
 | Major release? | - | When? Do we have API-changes? | - |
-| Error handling | - | How can we collect error messages to improve usability and model development? | - |
+| Error handling | simon | How can we collect error messages to improve usability and model development? | - |
 | Offset-Transformer | - | Do we want to move offset-Transformer to components? What are the rules to move a class from custom to components? | - |
-| oemof data | - | modelling without data is not possible and takes a major share of the work and effort. It would be great if we can provide a structured way of organizing data. we do not to host the data ourself. However it might be nice to look at different options and provide a workflow (zenodo, openmod-initiative, osf, oep ...etc)? | - |
-| EU-28 oemof model?! | - | - | - |
+| oemof data | simon | modelling without data is not possible and takes a major share of the work and effort. It would be great if we can provide a structured way of organizing data. we do not to host the data ourself. However it might be nice to look at different options and provide a workflow (zenodo, openmod-initiative, osf, oep ...etc)? | - |
+| EU-28 oemof model?! | simon | - | - |
 | heat grids | jnnr and Francesco | - | - |
 | Analyzer | Henhuy, jnnr | Feature to easily gather aggregated results from oemof results and parameters) [PR #482](https://github.com/oemof/oemof/pull/482) | - |
 | solph speed-up | - | Discuss solph speedup/current status of the Julia initiative [#505](https://github.com/oemof/oemof/issues/505) | - |
@@ -97,14 +97,13 @@ Protocols will be collected here: https://etherpad.net/p/3u8zT3RMbd
 
 *Hands-on sessions*
 
-| Topic | Author | Description | Participants |
-| --- | --- | --- | --- |
-| Tests | - | Increase test coverage to >90% for every module (except experimental modules) | - |
-| Video tutorials | Jakob-wo, Sarah | goal: make at least one video tutorial (e.g. install and use oemof, use github to correct docu mistakes) and document all necessary steps to make a video tutorial | - |
-| jupyter tutorials | jnnr, Sarah | Bring existing oemof jupyter tutorials to GitHub | - |
-| GenericCHP docu | jnnr, CK | Merge pull request [#525](https://github.com/oemof/oemof/pull/525) | - |
-| Outputlib docu | - | [#500](https://github.com/oemof/oemof/issues/500) | - |
-| Edit energysystem | jnnr | Change node parameters after creation of nodes [#528](https://github.com/oemof/oemof/issues/528) | - |
+* Tests - Increase test coverage to >90% for every module (except experimental modules).
+* Video tutorials (Jakob-wo, Sarah, ...) - goal: make at least one video tutorial (e.g. install and use oemof, use github to correct docu mistakes) and document all necessary steps to make a video tutorial
+* Introduction to the basic concept of oemof? (I frequently explain this to people, but I do not want to anymore ;-)) 
+* jupyter tutorials (jnnr, Sarah) - Bring existing oemof jupyter tutorials to GitHub 
+* GenericCHP docu (jnnr, CK...?) - Merge pull request [#525](https://github.com/oemof/oemof/pull/525)
+* Outputlib docu [#500](https://github.com/oemof/oemof/issues/500)
+* Change node parameters after creation of nodes (jnnr,...?) [#528](https://github.com/oemof/oemof/issues/528)
 ## Attendants
 
 * c-moeller, uwe, cord, simon, gnn, FranziPl, Jakob-wo, fwitte, jnnr, Lluís, SabineH, Bastian, Hendrik (henhuy), Sarah, Inia
