@@ -97,12 +97,14 @@ Protocols will be collected here: https://etherpad.net/p/3u8zT3RMbd
 
 *Hands-on sessions*
 
-* Tests - Increase test coverage to >90% for every module (except experimental modules).
-* Video tutorials (Jakob-wo, Sarah, ...) - goal: make at least one video tutorial (e.g. install and use oemof, use github to correct docu mistakes) and document all necessary steps to make a video tutorial
-* jupyter tutorials (jnnr, Sarah) - Bring existing oemof jupyter tutorials to GitHub 
-* GenericCHP docu (jnnr, CK...?) - Merge pull request [#525](https://github.com/oemof/oemof/pull/525)
-* Outputlib docu [#500](https://github.com/oemof/oemof/issues/500)
-* Change node parameters after creation of nodes (jnnr,...?) [#528](https://github.com/oemof/oemof/issues/528)
+| Topic | Author | Description | Participants |
+| --- | --- | --- | --- |
+| Tests | - | Increase test coverage to >90% for every module (except experimental modules) | - |
+| Video tutorials | Jakob-wo, Sarah | goal: make at least one video tutorial (e.g. install and use oemof, use github to correct docu mistakes) and document all necessary steps to make a video tutorial | - |
+| jupyter tutorials | jnnr, Sarah | Bring existing oemof jupyter tutorials to GitHub | - |
+| GenericCHP docu | jnnr, CK | Merge pull request [#525](https://github.com/oemof/oemof/pull/525) | - |
+| Outputlib docu | - | [#500](https://github.com/oemof/oemof/issues/500) | - |
+| Edit energysystem | jnnr | Change node parameters after creation of nodes [#528](https://github.com/oemof/oemof/issues/528) | - |
 ## Attendants
 
 * c-moeller, uwe, cord, simon, gnn, FranziPl, Jakob-wo, fwitte, jnnr, Lluís, SabineH, Bastian, Hendrik (henhuy), Sarah, Inia
