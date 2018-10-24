@@ -68,7 +68,7 @@ Protocols will be collected here: https://etherpad.net/p/3u8zT3RMbd
 
 *Oemof cosmos and community*
 
-| Topic | Author | Description | Participants |
+| Topic | Author | Description and goal | Participants |
 | --- | --- | --- | --- |
 | Timeline | - | Current and future projects | all |
 | Decision making process | - | - | simon |
@@ -82,7 +82,7 @@ Protocols will be collected here: https://etherpad.net/p/3u8zT3RMbd
 
 *Discussions about modelling topics*
 
-| Topic | Author | Description | Participants |
+| Topic | Author | Description and goal | Participants |
 | --- | --- | --- | --- |
 | Major release? | - | When? Do we have API-changes? | - |
 | Error handling | simon | How can we collect error messages to improve usability and model development? | - |
@@ -92,7 +92,7 @@ Protocols will be collected here: https://etherpad.net/p/3u8zT3RMbd
 | heat grids | jnnr and Francesco | - | - |
 | Analyzer | Henhuy, jnnr | Feature to easily gather aggregated results from oemof results and parameters) [PR #482](https://github.com/oemof/oemof/pull/482) | - |
 | solph speed-up | - | Discuss solph speedup/current status of the Julia initiative [#505](https://github.com/oemof/oemof/issues/505) | - |
-| economics_BAUM | Caro | goal: understand the economics tool of B.A.U.M and decide on how to integrate it, see https://github.com/baumconsult/gridcon/blob/master/economics_BAUM_171221.py; if time --> hands-on-session | - |
+| economics_BAUM | Caro | goal: understand the economics tool of B.A.U.M and decide on how to integrate it, see https://github.com/baumconsult/gridcon/blob/master/economics_BAUM_171221.py; if time --> hands-on-session | Caro, ... |
 | TESPy development | fwitte | feedback/ideas/new stuff/... | - |
 
 *Hands-on sessions*
