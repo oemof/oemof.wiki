@@ -67,15 +67,18 @@ Protocols will be collected here: https://etherpad.net/p/3u8zT3RMbd
 
 
 *Oemof cosmos and community*
-* Timeline: Current and future projects (all)
-* Decision making process
-* Project naming. In public oemof is equivalent to solph and also the name of the overall framework. On the web page exists an entry for oemof.network even though this package does not exist as a usable package. What about oemof.db?
-* EnergySystem, Model and scenarios. How do we look on the actual structure. How do we would like to have it in the future? Are there concrete tasks to be done for a major release -> [#315](https://github.com/oemof/oemof/issues/315).
-* oemof-models: Connected to the point above (scenarios etc) is the idea of bringing apps closer to oemof cosmos: How can we do this ? Do we want this? 
-* oemof website
-* oemof support. Who will help to give support in the future? At the moment 99% of the support is done by CK, SH and UK.
-* Common plattform for discussion / questions etc....
-* Reproducible workflow
+
+| Topic | Author | Description | Participants |
+| --- | --- | --- | --- |
+| Timeline | - | Current and future projects | all |
+| Decision making process | - | - | - |
+| Project naming | - | In public oemof is equivalent to solph and also the name of the overall framework. On the web page exists an entry for oemof.network even though this package does not exist as a usable package. What about oemof.db? | - |
+| EnergySystem, Model and scenarios | - | How do we look on the actual structure. How do we would like to have it in the future? Are there concrete tasks to be done for a major release -> [#315](https://github.com/oemof/oemof/issues/315) | - |
+| oemof-models | - | Connected to the point above (scenarios etc) is the idea of bringing apps closer to oemof cosmos: How can we do this ? Do we want this? | - |
+| oemof website | - | - | - |
+| oemof support | - | Who will help to give support in the future? At the moment 99% of the support is done by CK, SH and UK | - |
+| Disussion plattform | - | Common plattform for discussion / questions etc.... | - |
+| Reproducible workflow | - | - | - |
 
 *Discussions about modelling topics*
 
