@@ -111,4 +111,4 @@ Protocols will be collected here: https://etherpad.net/p/3u8zT3RMbd
 
 ## Attendants
 
-* c-moeller, uwe, cord, simon, gnn, FranziPl, Jakob-wo, fwitte, jnnr, Lluís, SabineH, Bastian, Hendrik (henhuy), Sarah, Inia
+* c-moeller, uwe, cord, simon, gnn, FranziPl, Jakob-wo, fwitte, jnnr, Lluís, SabineH, Bastian, Hendrik (henhuy), Sarah, Inia, Patrik, Lucas, Steffen
