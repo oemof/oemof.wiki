@@ -84,7 +84,7 @@ Protocols will be collected here: https://etherpad.net/p/3u8zT3RMbd
 * oemof data: modelling without data is not possible and takes a major share of the work and effort. It would be great if we can provide a structured way of organizing data. we do not to host the data ourself. However it might be nice to look at different options and provide a workflow (zenodo, openmod-initiative, osf, oep ...etc)?
 * EU-28 oemof model?!
 * heat grids (jnnr and Francesco)
-* Analyzer (Henhuy, jnnr,...?) (Feature to easily gather aggregated results from oemof results and parameters) 
+* Analyzer (Henhuy, jnnr,...?) (Feature to easily gather aggregated results from oemof results and parameters) [PR #482](https://github.com/oemof/oemof/pull/482)
 * Discuss solph speedup/current status of the Julia initiative [#505](https://github.com/oemof/oemof/issues/505)
 * economics_BAUM (Caro, ...) - goal: understand the economics tool of B.A.U.M and decide on how to integrate it, see https://github.com/baumconsult/gridcon/blob/master/economics_BAUM_171221.py; if time --> hands-on-session
 * TESPy development -> feedback/ideas/new stuff/... (fwitte)
