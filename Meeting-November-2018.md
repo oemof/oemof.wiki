@@ -72,21 +72,21 @@ Protocols will be collected here: https://etherpad.net/p/3u8zT3RMbd
 | --- | --- | --- | --- |
 | Timeline | - | Current and future projects | all |
 | Decision making process | - | - | simon |
-| Project naming | - | In public oemof is equivalent to solph and also the name of the overall framework. On the web page exists an entry for oemof.network even though this package does not exist as a usable package. What about oemof.db? | - |
-| EnergySystem, Model and scenarios | simon | How do we look on the actual structure. How do we would like to have it in the future? Are there concrete tasks to be done for a major release -> [#315](https://github.com/oemof/oemof/issues/315) | simon |
+| Project naming | uwe | In public oemof is equivalent to solph and also the name of the overall framework. On the web page exists an entry for oemof.network even though this package does not exist as a usable package. What about oemof.db? | - |
+| EnergySystem, Model and scenarios | simon | How do we look on the actual structure. How do we would like to have it in the future? Are there concrete tasks to be done for a major release -> [#315](https://github.com/oemof/oemof/issues/315) | simon, uwe |
 | oemof-models | simon | Connected to the point above (scenarios etc) is the idea of bringing apps closer to oemof cosmos: How can we do this ? Do we want this? | simon |
 | oemof website | - | - | - |
-| oemof support | - | Who will help to give support in the future? At the moment 99% of the support is done by CK, SH and UK | - |
+| oemof support | uwe | Who will help to give support in the future? At the moment 99% of the support is done by CK, SH and UK | - |
 | Disussion plattform | - | Common plattform for discussion / questions etc.... | simon |
-| Reproducible workflow | - | - | simon |
+| Reproducible workflow | - | - | simon, uwe |
 
 *Discussions about modelling topics*
 
 | Topic | Author | Description and goal | Participants |
 | --- | --- | --- | --- |
-| Major release? | - | When? Do we have API-changes? | - |
+| Major release? | uwe | When? Do we have API-changes? | uwe |
 | Error handling | simon | How can we collect error messages to improve usability and model development? | - |
-| Offset-Transformer | - | Do we want to move offset-Transformer to components? What are the rules to move a class from custom to components? | - |
+| Offset-Transformer | uwe | Do we want to move offset-Transformer to components? What are the rules to move a class from custom to components? | - |
 | oemof data | simon | modelling without data is not possible and takes a major share of the work and effort. It would be great if we can provide a structured way of organizing data. we do not to host the data ourself. However it might be nice to look at different options and provide a workflow (zenodo, openmod-initiative, osf, oep ...etc)? | - |
 | EU-28 oemof model?! | simon | - | - |
 | heat grids | jnnr and Francesco | - | - |
@@ -111,4 +111,4 @@ Protocols will be collected here: https://etherpad.net/p/3u8zT3RMbd
 
 ## Attendants
 
-* c-moeller, uwe, cord, simon, gnn, FranziPl, Jakob-wo, fwitte, jnnr, Lluís, SabineH, Bastian, Hendrik (henhuy), Sarah, Inia, Patrik, Lucas, Steffen
+* c-moeller, uwe, cord, simon, gnn, FranziPl, Jakob-wo, fwitte, jnnr, Lluís, SabineH, Bastian, Hendrik (henhuy), Sarah, Inia, Patrik, Lucas, Steffen, Johannes
