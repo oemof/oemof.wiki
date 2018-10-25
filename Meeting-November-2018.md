@@ -76,7 +76,7 @@ Protocols will be collected here: https://etherpad.net/p/3u8zT3RMbd
 | EnergySystem, Model and scenarios | simon | How do we look on the actual structure. How do we would like to have it in the future? Are there concrete tasks to be done for a major release -> [#315](https://github.com/oemof/oemof/issues/315) | simon, uwe |
 | oemof-models | simon | Connected to the point above (scenarios etc) is the idea of bringing apps closer to oemof cosmos: How can we do this ? Do we want this? | simon |
 | oemof website | - | - | - |
-| oemof support | uwe | Who will help to give support in the future? At the moment 99% of the support is done by CK, SH and UK | - |
+| oemof support | uwe | Who will help to give support in the future? At the moment 99% of the support is done by CK, SH and UK | uwe |
 | Disussion plattform | - | Common plattform for discussion / questions etc.... | simon |
 | Reproducible workflow | - | - | simon, uwe |
 
@@ -86,7 +86,7 @@ Protocols will be collected here: https://etherpad.net/p/3u8zT3RMbd
 | --- | --- | --- | --- |
 | Major release? | uwe | When? Do we have API-changes? | uwe |
 | Error handling | simon | How can we collect error messages to improve usability and model development? | - |
-| Offset-Transformer | uwe | Do we want to move offset-Transformer to components? What are the rules to move a class from custom to components? | - |
+| Offset-Transformer | uwe | Do we want to move offset-Transformer to components? What are the rules to move a class from custom to components? (Docstring, Tests, Example, Support) -> see Hands-on | uwe |
 | oemof data | simon | modelling without data is not possible and takes a major share of the work and effort. It would be great if we can provide a structured way of organizing data. we do not to host the data ourself. However it might be nice to look at different options and provide a workflow (zenodo, openmod-initiative, osf, oep ...etc)? | - |
 | EU-28 oemof model?! | simon | - | - |
 | heat grids | jnnr and Francesco | - | - |
@@ -100,7 +100,8 @@ Protocols will be collected here: https://etherpad.net/p/3u8zT3RMbd
 
 | Topic | Author | Description and goal | Participants |
 | --- | --- | --- | --- |
-| Tests | - | Increase test coverage to >90% for every module (except experimental modules) | |
+| Tests - Increase test coverage to >90% | uwe | Start with an introduction and go on with concrete PRs. (views.py, groupings.py, network.py, models.py, plumbing.py) | uwe |
+| Offset-Transformer | uwe | Moving the offset-Transformer to components (s. above)| uwe |
 | Video tutorials | Jakob-wo, Sarah |goal: make at least one video tutorial (e.g. install and use oemof, use github to correct docu mistakes) and document all necessary steps to make a video tutorial | |
 | jupyter tutorials | jnnr, Sarah | Bring existing oemof jupyter tutorials to GitHub | |
 | GenericCHP docu | jnnr | Merge pull request [#525](https://github.com/oemof/oemof/pull/525) | jnnr, CK...? |
