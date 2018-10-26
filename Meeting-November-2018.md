@@ -86,6 +86,7 @@ Protocols will be collected here: https://etherpad.net/p/3u8zT3RMbd
 | --- | --- | --- | --- |
 | Major release? | uwe | When? Do we have API-changes? | uwe |
 | Error handling | simon | How can we collect error messages to improve usability and model development? | - |
+| Sequences | uwe, henhuy | Decision on how to go on with the Sequence class (needs gnn!) [s. PR #477](https://github.com/oemof/oemof/pull/477) | uwe, henhuy |
 | Offset-Transformer | uwe | Do we want to move offset-Transformer to components? What are the rules to move a class from custom to components? (Docstring, Tests, Example, Support) -> see Hands-on | uwe |
 | oemof data | simon | modelling without data is not possible and takes a major share of the work and effort. It would be great if we can provide a structured way of organizing data. we do not to host the data ourself. However it might be nice to look at different options and provide a workflow (zenodo, openmod-initiative, osf, oep ...etc)? | - |
 | EU-28 oemof model?! | simon | - | - |
