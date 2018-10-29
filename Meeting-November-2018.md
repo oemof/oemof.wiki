@@ -70,8 +70,8 @@ Protocols will be collected here: https://etherpad.net/p/3u8zT3RMbd
 
 | Topic | Author | Description and goal | Participants |
 | --- | --- | --- | --- |
-| Timeline | - | Current and future projects | all |
-| Decision making process | - | - | simon |
+| Timeline | Caro, jnnr | Current and future projects | all |
+| Decision making process | Caro | - | simon |
 | Project naming | uwe | In public oemof is equivalent to solph and also the name of the overall framework. On the web page exists an entry for oemof.network even though this package does not exist as a usable package. What about oemof.db? | - |
 | EnergySystem, Model and scenarios | simon | How do we look on the actual structure. How do we would like to have it in the future? Are there concrete tasks to be done for a major release -> [#315](https://github.com/oemof/oemof/issues/315) | simon, uwe |
 | oemof-models | simon | Connected to the point above (scenarios etc) is the idea of bringing apps closer to oemof cosmos: How can we do this ? Do we want this? | simon, Bastian |
