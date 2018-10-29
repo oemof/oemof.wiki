@@ -88,8 +88,8 @@ Protocols will be collected here: https://etherpad.net/p/3u8zT3RMbd
 | Error handling | simon | How can we collect error messages to improve usability and model development? | - |
 | Sequences | uwe, henhuy | Decision on how to go on with the Sequence class (needs gnn!) [s. PR #477](https://github.com/oemof/oemof/pull/477) | uwe, henhuy |
 | Offset-Transformer | uwe | Do we want to move offset-Transformer to components? What are the rules to move a class from custom to components? (Docstring, Tests, Example, Support) -> see Hands-on | uwe |
-| oemof data | simon | modelling without data is not possible and takes a major share of the work and effort. It would be great if we can provide a structured way of organizing data. we do not to host the data ourself. However it might be nice to look at different options and provide a workflow (zenodo, openmod-initiative, osf, oep ...etc)? | - |
-| EU-28 oemof model?! | simon | - | - |
+| oemof data | simon | modelling without data is not possible and takes a major share of the work and effort. It would be great if we can provide a structured way of organizing data. we do not to host the data ourself. However it might be nice to look at different options and provide a workflow (zenodo, openmod-initiative, osf, oep ...etc)? | SabineH |
+| EU-28 oemof model?! | simon | - | SabineH |
 | heat grids | jnnr and Francesco | - | jnnr, fwitte, Bastian |
 | Analyzer | Henhuy, jnnr | Feature to easily gather aggregated results from oemof results and parameters) [PR #482](https://github.com/oemof/oemof/pull/482) | Henhuy, jnnr, Bastian |
 | solph speed-up | - | Discuss solph speedup/current status of the Julia initiative [#505](https://github.com/oemof/oemof/issues/505) | - |
@@ -104,9 +104,9 @@ Protocols will be collected here: https://etherpad.net/p/3u8zT3RMbd
 
 | Topic | Author | Description and goal | Participants |
 | --- | --- | --- | --- |
-| Tests - Increase test coverage to >90% | uwe | Start with an introduction and go on with concrete PRs. (views.py, groupings.py, network.py, models.py, plumbing.py) | uwe |
+| Tests - Increase test coverage to >90% | uwe | Start with an introduction and go on with concrete PRs. (views.py, groupings.py, network.py, models.py, plumbing.py) | uwe, SabineH |
 | Offset-Transformer | uwe | Moving the offset-Transformer to components (s. above)| uwe |
-| Video tutorials | Jakob-wo, Sarah |goal: make at least one video tutorial (e.g. install and use oemof, use github to correct docu mistakes) and document all necessary steps to make a video tutorial | Jakob, Sarah, Christian, ... |
+| Video tutorials | Jakob-wo, Sarah |goal: make at least one video tutorial (e.g. install and use oemof, use github to correct docu mistakes) and document all necessary steps to make a video tutorial | Jakob, Sarah, Christian, SabineH, ... |
 | jupyter tutorials | jnnr, Sarah | Bring existing oemof jupyter tutorials to GitHub | |
 | GenericCHP docu | jnnr | Merge pull request [#525](https://github.com/oemof/oemof/pull/525) | jnnr, CK...? |
 | Outputlib docu | - | [#500](https://github.com/oemof/oemof/issues/500) | |
