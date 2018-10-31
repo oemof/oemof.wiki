@@ -75,7 +75,7 @@ Protocols will be collected here: https://etherpad.net/p/3u8zT3RMbd
 | Project naming | uwe | In public oemof is equivalent to solph and also the name of the overall framework. On the web page exists an entry for oemof.network even though this package does not exist as a usable package. What about oemof.db? | - |
 | EnergySystem, Model and scenarios | simon | How do we look on the actual structure. How do we would like to have it in the future? Are there concrete tasks to be done for a major release -> [#315](https://github.com/oemof/oemof/issues/315) | simon, uwe, henhuy, Lluis |
 | oemof-models | simon | Connected to the point above (scenarios etc) is the idea of bringing apps closer to oemof cosmos: How can we do this ? Do we want this? | simon, Bastian |
-| oemof website | Caro | Revise frontpage and projects and applications side as described here https://github.com/oemof/organisation/issues/33 | Caro, ... |
+| oemof website | Caro | Revise frontpage and projects and applications side as described here https://github.com/oemof/organisation/issues/33 It would be good to have a template for the applications sub page. This would hopefully lead to more application examples on the website. And also applications and projects are mixed now. So we might think about an extra project page  | Caro, ... |
 | oemof support | uwe | Who will help to give support in the future? At the moment 99% of the support is done by CK, SH and UK | uwe, henhuy |
 | Disussion plattform | - | Common plattform for discussion / questions etc.... | simon, Lluis, Caro |
 | Reproducible workflow | - | - | simon, uwe |
