@@ -93,7 +93,6 @@ Protocols will be collected here: https://etherpad.net/p/3u8zT3RMbd
 | heat grids | jnnr and Francesco | - | jnnr, fwitte, Bastian, Patrik |
 | Analyzer | Henhuy, jnnr | Feature to easily gather aggregated results from oemof results and parameters) [PR #482](https://github.com/oemof/oemof/pull/482) | Henhuy, jnnr, Bastian |
 | solph speed-up | ? | Discuss solph speedup/current status of the Julia initiative [#505](https://github.com/oemof/oemof/issues/505) | Patrik |
-| economics_BAUM | Caro | goal: understand the economics tool of B.A.U.M and decide on how to integrate it, see https://github.com/baumconsult/gridcon/blob/master/economics_BAUM_171221.py; if time --> hands-on-session | Caro, Lluis |
 | TESPy development | fwitte | feedback/ideas/new stuff/... | fwitte, Christian, Lluis |
 | Peer 2 Peer simulativ energy sharing | Bastian | Goal: discuss possible control mechanisms | Bastian |
 | Initial storage capacity | Bastian | Goal: Decouple last and first timestep of the storage capacity #493 | Bastian, Patrik |
@@ -107,13 +106,12 @@ Protocols will be collected here: https://etherpad.net/p/3u8zT3RMbd
 | --- | --- | --- | --- |
 | Tests - Increase test coverage to >90% | uwe | Start with an introduction and go on with concrete PRs. (views.py, groupings.py, network.py, models.py, plumbing.py) | uwe, SabineH, Lluis |
 | Offset-Transformer | uwe | Moving the offset-Transformer to components (s. above)| uwe |
-| Video tutorials | Jakob-wo, Sarah |goal: make at least one video tutorial (e.g. install and use oemof, use github to correct docu mistakes) and document all necessary steps to make a video tutorial | Jakob, Sarah, Christian, SabineH, ... |
+| Video tutorials | Jakob-wo, Sarah |make at least one video tutorial (e.g. install and use oemof, use github to correct docu mistakes, introduction to the basic concept of oemof (I frequently explain this to people, but I do not want to anymore ;-))) and document all necessary steps to make a video tutorial | Jakob, Sarah, Christian, SabineH, ... |
 | jupyter tutorials | jnnr, Sarah | Bring existing oemof jupyter tutorials to GitHub | Lluis |
 | GenericCHP docu | jnnr | Merge pull request [#525](https://github.com/oemof/oemof/pull/525) | jnnr, CK...? |
 | Outputlib docu | - | [#500](https://github.com/oemof/oemof/issues/500) | Lluis |
 | Node parameters | jnnr | Change node parameters after creation of nodes [#528](https://github.com/oemof/oemof/issues/528) | jnnr |
-
-* Introduction to the basic concept of oemof? (I frequently explain this to people, but I do not want to anymore ;-))  --> gehört das zu den video tutorials?
+| economics_BAUM | Caro | understand the economics tool of B.A.U.M and decide on how to integrate it, see https://github.com/baumconsult/gridcon/blob/master/economics_BAUM_171221.py; see also https://github.com/oemof/organisation/wiki/oemof-user-meeting,-May-2018 and https://github.com/baumconsult/gridcon | Caro, Lluis |
 
 ## Attendants
 
