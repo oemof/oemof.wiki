@@ -112,7 +112,7 @@ Protocols will be collected here: https://etherpad.net/p/3u8zT3RMbd
 | Outputlib docu | - | [#500](https://github.com/oemof/oemof/issues/500) | Lluis |
 | Node parameters | jnnr | Change node parameters after creation of nodes [#528](https://github.com/oemof/oemof/issues/528) | jnnr |
 | economics_BAUM | Caro | understand the economics tool of B.A.U.M and decide on how to integrate it, see https://github.com/baumconsult/gridcon/blob/master/economics_BAUM_171221.py; see also https://github.com/oemof/organisation/wiki/oemof-user-meeting,-May-2018 and https://github.com/baumconsult/gridcon | Caro, Lluis |
-| oemof timeline | jnnr,c-moeller | Make a timeline describing the history of the oemof development | all |
+| oemof timeline | jnnr,c-moeller | Make a timeline describing the history of the oemof development which would be quite helpful for presentations in oemof related projects  | - |
 
 ## Attendants
 
