@@ -73,11 +73,11 @@ Protocols will be collected here: https://etherpad.net/p/3u8zT3RMbd
 | Timeline | Caro, jnnr | Current and future projects | all |
 | Decision making process | Caro | - | simon, henhuy |
 | Project naming | uwe | In public oemof is equivalent to solph and also the name of the overall framework. On the web page exists an entry for oemof.network even though this package does not exist as a usable package. What about oemof.db? | - |
-| EnergySystem, Model and scenarios | simon | How do we look on the actual structure. How do we would like to have it in the future? Are there concrete tasks to be done for a major release -> [#315](https://github.com/oemof/oemof/issues/315) | simon, uwe, henhuy |
+| EnergySystem, Model and scenarios | simon | How do we look on the actual structure. How do we would like to have it in the future? Are there concrete tasks to be done for a major release -> [#315](https://github.com/oemof/oemof/issues/315) | simon, uwe, henhuy, Lluis |
 | oemof-models | simon | Connected to the point above (scenarios etc) is the idea of bringing apps closer to oemof cosmos: How can we do this ? Do we want this? | simon, Bastian |
 | oemof website | - | - | - |
 | oemof support | uwe | Who will help to give support in the future? At the moment 99% of the support is done by CK, SH and UK | uwe, henhuy |
-| Disussion plattform | - | Common plattform for discussion / questions etc.... | simon |
+| Disussion plattform | - | Common plattform for discussion / questions etc.... | simon, Lluis |
 | Reproducible workflow | - | - | simon, uwe |
 
 *Discussions about modelling topics*
@@ -87,16 +87,17 @@ Protocols will be collected here: https://etherpad.net/p/3u8zT3RMbd
 | Major release? | uwe | When? Do we have API-changes? | uwe |
 | Error handling | simon | How can we collect error messages to improve usability and model development? | - |
 | Sequences | uwe, henhuy | Decision on how to go on with the Sequence class (needs gnn!) [s. PR #477](https://github.com/oemof/oemof/pull/477) | uwe, henhuy |
-| Offset-Transformer | uwe | Do we want to move offset-Transformer to components? What are the rules to move a class from custom to components? (Docstring, Tests, Example, Support) -> see Hands-on | uwe |
+| Offset-Transformer | uwe | Do we want to move offset-Transformer to components? What are the rules to move a class from custom to components? (Docstring, Tests, Example, Support) -> see Hands-on | uwe, Lluis |
 | oemof data | simon | modelling without data is not possible and takes a major share of the work and effort. It would be great if we can provide a structured way of organizing data. we do not to host the data ourself. However it might be nice to look at different options and provide a workflow (zenodo, openmod-initiative, osf, oep ...etc)? | SabineH, henhuy |
-| EU-28 oemof model?! | simon | - | SabineH |
-| heat grids | jnnr and Francesco | - | jnnr, fwitte, Bastian |
+| EU-28 oemof model?! | simon | - | SabineH, Lluis |
+| heat grids | jnnr and Francesco | - | jnnr, fwitte, Bastian, Patrik |
 | Analyzer | Henhuy, jnnr | Feature to easily gather aggregated results from oemof results and parameters) [PR #482](https://github.com/oemof/oemof/pull/482) | Henhuy, jnnr, Bastian |
-| solph speed-up | - | Discuss solph speedup/current status of the Julia initiative [#505](https://github.com/oemof/oemof/issues/505) | - |
-| economics_BAUM | Caro | goal: understand the economics tool of B.A.U.M and decide on how to integrate it, see https://github.com/baumconsult/gridcon/blob/master/economics_BAUM_171221.py; if time --> hands-on-session | Caro |
-| TESPy development | fwitte | feedback/ideas/new stuff/... | fwitte, Christian, ... |
+| solph speed-up | ? | Discuss solph speedup/current status of the Julia initiative [#505](https://github.com/oemof/oemof/issues/505) | Patrik |
+| economics_BAUM | Caro | goal: understand the economics tool of B.A.U.M and decide on how to integrate it, see https://github.com/baumconsult/gridcon/blob/master/economics_BAUM_171221.py; if time --> hands-on-session | Caro, Lluis |
+| TESPy development | fwitte | feedback/ideas/new stuff/... | fwitte, Christian, Lluis |
 | Peer 2 Peer simulativ energy sharing | Bastian | Goal: discuss possible control mechanisms | Bastian |
-| Initial storage capacity | Bastian | Goal: Decouple last and first timestep of the storage capacity #493 | Bastian |
+| Initial storage capacity | Bastian | Goal: Decouple last and first timestep of the storage capacity #493 | Bastian, Patrik |
+| Non-linear constraints | Patrik | Discuss approaches for invest optimization with non-linear constraints | Patrik, Jann, (Caro) |
 
 
 *Hands-on sessions*
@@ -104,12 +105,12 @@ Protocols will be collected here: https://etherpad.net/p/3u8zT3RMbd
 
 | Topic | Author | Description and goal | Participants |
 | --- | --- | --- | --- |
-| Tests - Increase test coverage to >90% | uwe | Start with an introduction and go on with concrete PRs. (views.py, groupings.py, network.py, models.py, plumbing.py) | uwe, SabineH |
+| Tests - Increase test coverage to >90% | uwe | Start with an introduction and go on with concrete PRs. (views.py, groupings.py, network.py, models.py, plumbing.py) | uwe, SabineH, Lluis |
 | Offset-Transformer | uwe | Moving the offset-Transformer to components (s. above)| uwe |
 | Video tutorials | Jakob-wo, Sarah |goal: make at least one video tutorial (e.g. install and use oemof, use github to correct docu mistakes) and document all necessary steps to make a video tutorial | Jakob, Sarah, Christian, SabineH, ... |
-| jupyter tutorials | jnnr, Sarah | Bring existing oemof jupyter tutorials to GitHub | |
+| jupyter tutorials | jnnr, Sarah | Bring existing oemof jupyter tutorials to GitHub | Lluis |
 | GenericCHP docu | jnnr | Merge pull request [#525](https://github.com/oemof/oemof/pull/525) | jnnr, CK...? |
-| Outputlib docu | - | [#500](https://github.com/oemof/oemof/issues/500) | |
+| Outputlib docu | - | [#500](https://github.com/oemof/oemof/issues/500) | Lluis |
 | Node parameters | jnnr | Change node parameters after creation of nodes [#528](https://github.com/oemof/oemof/issues/528) | jnnr |
 
 * Introduction to the basic concept of oemof? (I frequently explain this to people, but I do not want to anymore ;-))  --> gehört das zu den video tutorials?
