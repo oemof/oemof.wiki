@@ -70,7 +70,7 @@ Protocols will be collected here: https://etherpad.net/p/3u8zT3RMbd
 
 | Topic | Author | Description and goal | Participants |
 | --- | --- | --- | --- |
-| Timeline | Caro, jnnr | Get an overview about current and future projects | all |
+| Current and future projects | Caro, jnnr | Get an overview about current and future projects | all |
 | Decision making process | Caro | This is a topic frequently discussed in the last years, but never really came to an end. I have gathered some information from the last discussions and would like to discuss again :D ... and hopefully bring some main outcomes to a central place (the documentation or oemof.org) | simon, henhuy |
 | Project naming | uwe | In public oemof is equivalent to solph and also the name of the overall framework. On the web page exists an entry for oemof.network even though this package does not exist as a usable package. What about oemof.db? | - |
 | EnergySystem, Model and scenarios | simon | How do we look on the actual structure. How do we would like to have it in the future? Are there concrete tasks to be done for a major release -> [#315](https://github.com/oemof/oemof/issues/315) | simon, uwe, henhuy, Lluis |
@@ -112,7 +112,7 @@ Protocols will be collected here: https://etherpad.net/p/3u8zT3RMbd
 | Outputlib docu | - | [#500](https://github.com/oemof/oemof/issues/500) | Lluis |
 | Node parameters | jnnr | Change node parameters after creation of nodes [#528](https://github.com/oemof/oemof/issues/528) | jnnr |
 | economics_BAUM | Caro | understand the economics tool of B.A.U.M and decide on how to integrate it, see https://github.com/baumconsult/gridcon/blob/master/economics_BAUM_171221.py; see also https://github.com/oemof/organisation/wiki/oemof-user-meeting,-May-2018 and https://github.com/baumconsult/gridcon | Caro, Lluis |
-| oemof timeline | jnnr,c-moeller | Make a timeline of oemof development | all |
+| oemof timeline | jnnr,c-moeller | Make a timeline describing the history of the oemof development | all |
 
 ## Attendants
 
