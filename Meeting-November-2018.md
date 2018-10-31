@@ -71,14 +71,14 @@ Protocols will be collected here: https://etherpad.net/p/3u8zT3RMbd
 | Topic | Author | Description and goal | Participants |
 | --- | --- | --- | --- |
 | Current and future projects | Caro, jnnr | Get an overview about current and future projects | all |
-| Decision making process | Caro | This is a topic frequently discussed in the last years, but never really came to an end. I have gathered some information from the last discussions and would like to discuss again :D ... and hopefully bring some main outcomes to a central place (the documentation or oemof.org) | simon, henhuy |
+| Decision making process | Caro | This is a topic frequently discussed in the last years, but never really came to an end. I have gathered some information from the last discussions and would like to discuss again :D ... and hopefully bring some main outcomes to a central place (the documentation or oemof.org) | simon, henhuy, jnnr |
 | Project naming | uwe | In public oemof is equivalent to solph and also the name of the overall framework. On the web page exists an entry for oemof.network even though this package does not exist as a usable package. What about oemof.db? | - |
-| EnergySystem, Model and scenarios | simon | How do we look on the actual structure. How do we would like to have it in the future? Are there concrete tasks to be done for a major release -> [#315](https://github.com/oemof/oemof/issues/315) | simon, uwe, henhuy, Lluis |
+| EnergySystem, Model and scenarios | simon | How do we look on the actual structure. How do we would like to have it in the future? Are there concrete tasks to be done for a major release -> [#315](https://github.com/oemof/oemof/issues/315) | simon, uwe, henhuy, Lluis, jnnr |
 | oemof-models | simon | Connected to the point above (scenarios etc) is the idea of bringing apps closer to oemof cosmos: How can we do this ? Do we want this? | simon, Bastian |
 | oemof website | Caro | Revise frontpage and projects and applications side as described here https://github.com/oemof/organisation/issues/33 It would be good to have a template for the applications sub page. This would hopefully lead to more application examples on the website. And also applications and projects are mixed now. So we might think about an extra project page  | Caro, ... |
 | oemof support | uwe | Who will help to give support in the future? At the moment 99% of the support is done by CK, SH and UK | uwe, henhuy |
 | Disussion plattform | - | Common plattform for discussion / questions etc.... | simon, Lluis, Caro |
-| Reproducible workflow | - | - | simon, uwe |
+| Reproducible workflow | - | - | simon, uwe, jnnr |
 
 *Discussions about modelling topics*
 
@@ -96,7 +96,7 @@ Protocols will be collected here: https://etherpad.net/p/3u8zT3RMbd
 | TESPy development | fwitte | feedback/ideas/new stuff/... | fwitte, Christian, Lluis |
 | Peer 2 Peer simulativ energy sharing | Bastian | Goal: discuss possible control mechanisms | Bastian |
 | Initial storage capacity | Bastian | Goal: Decouple last and first timestep of the storage capacity #493 | Bastian, Patrik |
-| Non-linear constraints | Patrik | Discuss approaches for invest optimization with non-linear constraints | Patrik, Jann, (Caro) |
+| Non-linear constraints | Patrik | Discuss approaches for invest optimization with non-linear constraints | Patrik, jnnr, (Caro) |
 
 
 *Hands-on sessions*
