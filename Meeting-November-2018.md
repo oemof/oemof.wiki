@@ -17,35 +17,35 @@ Protocols will be collected here: https://etherpad.net/p/3u8zT3RMbd
 
 14:00 - 14:30 Welcome and introduction
 
-14:30 - 15:00 Joint session (Timeline: Current and future projects)
+14:30 - 15:30 Joint session (Current and future projects)
 
-15:00 - 16:00 Parallel Sessions: oemof cosmos and community
+15:30 - 16:45 Reproducible workflow / TESPy development / oemof website / Initial storage capacity
 
-16:00 - 16:15 Coffee break
+16:45 - 17:00 Coffee break
 
-16:15 - 17:45 Parallel Sessions: oemof cosmos and community
+17:00 - 18:30 Decision making process / Video tutorials
 
-18:00 Dinner
+19:00 Dinner
 
 # Tuesday 06.11.
 
 09:00 - 09:30 Welcome, collection of additional topics and agenda update
 
-09:30 - 11:00 Parallel Sessions: oemof cosmos and community / Discussions about modelling topics
+09:30 - 11:00 Parallel Sessions
 
 11:00 - 12:00 First presentation of the results of each group (also from the day before)
 
 12:00 - 13:00 Lunch break
 
-13:00 - 14:30 Parallel Sessions: Discussions about modelling topics
+13:00 - 14:30 Parallel Sessions
 
 14:30 - 14:45 Coffee break
 
-14:45 - 16:15 Parallel Sessions: Discussions about modelling topics
+14:45 - 16:15 Parallel Sessions
 
 16:15 - 16:30 Coffee break
 
-16:30 - 18:00 Parallel Sessions: Hands-on-sessions
+16:30 - 18:00 Parallel Sessions
 
 18:00 - 18:45 Joint session on cosmos topics (e.g. oemof support, project naming, common platform for discussions)
 
@@ -55,7 +55,7 @@ Protocols will be collected here: https://etherpad.net/p/3u8zT3RMbd
 
 09:00 - 9:30 Welcome, collection of additional topics and agenda update
 
-09:30 - 11:30 Parallel Sessions: Hands-on-sessions
+09:30 - 11:30 Parallel Sessions
 
 11:30 - 12:30 Presentation of the results of each group (also from the day before)
 
