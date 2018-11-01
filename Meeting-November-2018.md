@@ -71,7 +71,7 @@ Protocols will be collected here: https://etherpad.net/p/3u8zT3RMbd
 | Topic | Author | Description and goal | Participants |
 | --- | --- | --- | --- |
 | Current and future projects | Caro, jnnr | Get an overview about current and future projects | all |
-| Decision making process | Caro | This is a topic frequently discussed in the last years, but never really came to an end. I have gathered some information from the last discussions and would like to discuss again :D ... and hopefully bring some main outcomes to a central place (the documentation or oemof.org) | simon, henhuy, jnnr, Caro |
+| Decision making process | Caro | This is a topic frequently discussed in the last years, but never really came to an end. I have gathered some information from the last discussions and would like to discuss again :D ... and hopefully bring some main outcomes to a central place (the documentation or oemof.org) | simon, henhuy, jnnr, Caro, Lucas |
 | Project naming | uwe | In public oemof is equivalent to solph and also the name of the overall framework. On the web page exists an entry for oemof.network even though this package does not exist as a usable package. What about oemof.db? | - |
 | EnergySystem, Model and scenarios | simon | How do we look on the actual structure. How do we would like to have it in the future? Are there concrete tasks to be done for a major release -> [#315](https://github.com/oemof/oemof/issues/315) | simon, uwe, henhuy, Lluis, jnnr |
 | oemof-models | simon | Connected to the point above (scenarios etc) is the idea of bringing apps closer to oemof cosmos: How can we do this ? Do we want this? | simon, Bastian |
@@ -90,11 +90,11 @@ Protocols will be collected here: https://etherpad.net/p/3u8zT3RMbd
 | Offset-Transformer | uwe | Do we want to move offset-Transformer to components? What are the rules to move a class from custom to components? (Docstring, Tests, Example, Support) -> see Hands-on | uwe, Lluis |
 | oemof data | simon | modelling without data is not possible and takes a major share of the work and effort. It would be great if we can provide a structured way of organizing data. we do not to host the data ourself. However it might be nice to look at different options and provide a workflow (zenodo, openmod-initiative, osf, oep ...etc)? | SabineH, henhuy, jnnr |
 | EU-28 oemof model?! | simon | - | SabineH, Lluis |
-| heat grids | jnnr and Francesco | Discuss interfaces for heat grid simulation. Input/Output/Graphical representation/interface to sincal. Discuss differences in problem formulation and simulation methods | jnnr, fwitte, Bastian, Patrik |
-| Analyzer | Henhuy, jnnr | Feature to easily gather aggregated results from oemof results and parameters) [PR #482](https://github.com/oemof/oemof/pull/482) | Henhuy, jnnr, Bastian |
+| heat grids | jnnr and Francesco | Discuss interfaces for heat grid simulation. Input/Output/Graphical representation/interface to sincal. Discuss differences in problem formulation and simulation methods | jnnr, fwitte, Bastian, Patrik, Lucas |
+| Analyzer | Henhuy, jnnr | Feature to easily gather aggregated results from oemof results and parameters) [PR #482](https://github.com/oemof/oemof/pull/482) | Henhuy, jnnr, Bastian, Lucas |
 | solph speed-up | ? | Discuss solph speedup/current status of the Julia initiative [#505](https://github.com/oemof/oemof/issues/505) | Patrik |
 | TESPy development | fwitte | feedback/ideas/new stuff/... | fwitte, Christian, Lluis, jnnr |
-| Peer 2 Peer simulativ energy sharing | Bastian | Goal: discuss possible control mechanisms | Bastian |
+| Peer 2 Peer simulativ energy sharing | Bastian | Goal: discuss possible control mechanisms | Bastian, Lucas |
 | Initial storage capacity | Bastian | Goal: Decouple last and first timestep of the storage capacity #493 | Bastian, Patrik |
 | Non-linear constraints | Patrik | Discuss approaches for invest optimization with non-linear constraint | Patrik, jnnr, (Caro) |
 
@@ -111,7 +111,7 @@ Protocols will be collected here: https://etherpad.net/p/3u8zT3RMbd
 | GenericCHP docu | jnnr | Merge pull request [#525](https://github.com/oemof/oemof/pull/525) | jnnr, CK...? |
 | Outputlib docu | - | [#500](https://github.com/oemof/oemof/issues/500) | Lluis |
 | Node parameters | jnnr | Change node parameters after creation of nodes [#528](https://github.com/oemof/oemof/issues/528) | jnnr |
-| economics_BAUM | Caro | understand the economics tool of B.A.U.M and decide on how to integrate it, see https://github.com/baumconsult/gridcon/blob/master/economics_BAUM_171221.py; see also https://github.com/oemof/organisation/wiki/oemof-user-meeting,-May-2018 and https://github.com/baumconsult/gridcon | Caro, Lluis |
+| economics_BAUM | Caro | understand the economics tool of B.A.U.M and decide on how to integrate it, see https://github.com/baumconsult/gridcon/blob/master/economics_BAUM_171221.py; see also https://github.com/oemof/organisation/wiki/oemof-user-meeting,-May-2018 and https://github.com/baumconsult/gridcon | Caro, Lluis, Lucas |
 | oemof timeline | jnnr,c-moeller | Make a timeline describing the history of the oemof development which would be quite helpful for presentations in oemof related projects  | - |
 
 ## Attendants
