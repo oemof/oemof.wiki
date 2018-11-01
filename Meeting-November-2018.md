@@ -78,7 +78,7 @@ Protocols will be collected here: https://etherpad.net/p/3u8zT3RMbd
 | oemof website | Caro | Revise frontpage and projects and applications side as described here https://github.com/oemof/organisation/issues/33 It would be good to have a template for the applications sub page. This would hopefully lead to more application examples on the website. And also applications and projects are mixed now. So we might think about an extra project page  | Caro, ... |
 | oemof support | uwe | Who will help to give support in the future? At the moment 99% of the support is done by CK, SH and UK | uwe, henhuy |
 | Disussion plattform | - | Common plattform for discussion / questions etc.... | simon, Lluis, Caro |
-| Reproducible workflow | jnnr | compare common practices on how to make oemof modelling replicable and reproducible | simon, uwe, jnnr |
+| Reproducible workflow | jnnr | compare common practices on how to make oemof modelling replicable and reproducible. Outcome: A presentation on our shared best practices | simon, uwe, jnnr |
 
 *Discussions about modelling topics*
 
