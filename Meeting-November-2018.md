@@ -88,15 +88,15 @@ Protocols will be collected here: https://etherpad.net/p/3u8zT3RMbd
 | Error handling | simon | How can we collect error messages to improve usability and model development? | - |
 | Sequences | uwe, henhuy | Decision on how to go on with the Sequence class (needs gnn!) [s. PR #477](https://github.com/oemof/oemof/pull/477) | uwe, henhuy |
 | Offset-Transformer | uwe | Do we want to move offset-Transformer to components? What are the rules to move a class from custom to components? (Docstring, Tests, Example, Support) -> see Hands-on | uwe, Lluis |
-| oemof data | simon | modelling without data is not possible and takes a major share of the work and effort. It would be great if we can provide a structured way of organizing data. we do not to host the data ourself. However it might be nice to look at different options and provide a workflow (zenodo, openmod-initiative, osf, oep ...etc)? | SabineH, henhuy |
+| oemof data | simon | modelling without data is not possible and takes a major share of the work and effort. It would be great if we can provide a structured way of organizing data. we do not to host the data ourself. However it might be nice to look at different options and provide a workflow (zenodo, openmod-initiative, osf, oep ...etc)? | SabineH, henhuy, jnnr |
 | EU-28 oemof model?! | simon | - | SabineH, Lluis |
 | heat grids | jnnr and Francesco | Discuss interfaces for heat grid simulation. Input/Output/Graphical representation/interface to sincal. Discuss differences in problem formulation and simulation methods | jnnr, fwitte, Bastian, Patrik |
 | Analyzer | Henhuy, jnnr | Feature to easily gather aggregated results from oemof results and parameters) [PR #482](https://github.com/oemof/oemof/pull/482) | Henhuy, jnnr, Bastian |
 | solph speed-up | ? | Discuss solph speedup/current status of the Julia initiative [#505](https://github.com/oemof/oemof/issues/505) | Patrik |
-| TESPy development | fwitte | feedback/ideas/new stuff/... | fwitte, Christian, Lluis |
+| TESPy development | fwitte | feedback/ideas/new stuff/... | fwitte, Christian, Lluis, jnnr |
 | Peer 2 Peer simulativ energy sharing | Bastian | Goal: discuss possible control mechanisms | Bastian |
 | Initial storage capacity | Bastian | Goal: Decouple last and first timestep of the storage capacity #493 | Bastian, Patrik |
-| Non-linear constraints | Patrik | Discuss approaches for invest optimization with non-linear constraints | Patrik, jnnr, (Caro) |
+| Non-linear constraints | Patrik | Discuss approaches for invest optimization with non-linear constraint | Patrik, jnnr, (Caro) |
 
 
 *Hands-on sessions*
