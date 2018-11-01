@@ -90,7 +90,7 @@ Protocols will be collected here: https://etherpad.net/p/3u8zT3RMbd
 | Offset-Transformer | uwe | Do we want to move offset-Transformer to components? What are the rules to move a class from custom to components? (Docstring, Tests, Example, Support) -> see Hands-on | uwe, Lluis |
 | oemof data | simon | modelling without data is not possible and takes a major share of the work and effort. It would be great if we can provide a structured way of organizing data. we do not to host the data ourself. However it might be nice to look at different options and provide a workflow (zenodo, openmod-initiative, osf, oep ...etc)? | SabineH, henhuy |
 | EU-28 oemof model?! | simon | - | SabineH, Lluis |
-| heat grids | jnnr and Francesco | - | jnnr, fwitte, Bastian, Patrik |
+| heat grids | jnnr and Francesco | Discuss interfaces for heat grid simulation. Input/Output/Graphical representation/interface to sincal. Discuss differences in problem formulation and simulation methods | jnnr, fwitte, Bastian, Patrik |
 | Analyzer | Henhuy, jnnr | Feature to easily gather aggregated results from oemof results and parameters) [PR #482](https://github.com/oemof/oemof/pull/482) | Henhuy, jnnr, Bastian |
 | solph speed-up | ? | Discuss solph speedup/current status of the Julia initiative [#505](https://github.com/oemof/oemof/issues/505) | Patrik |
 | TESPy development | fwitte | feedback/ideas/new stuff/... | fwitte, Christian, Lluis |
