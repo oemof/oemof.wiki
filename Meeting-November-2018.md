@@ -15,7 +15,7 @@ Protocols will be collected here: https://etherpad.net/p/3u8zT3RMbd
 
 # Monday 05.11.
 
-14:00 - 14:30 Welcome and introduction
+14:00 - 14:30 Welcome, introduction and agenda update
 
 14:30 - 15:30 Joint session (Current and future projects)
 
