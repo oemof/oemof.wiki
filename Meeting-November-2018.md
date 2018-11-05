@@ -97,7 +97,7 @@ Protocols will be collected here: https://etherpad.net/p/3u8zT3RMbd
 | Peer 2 Peer simulativ energy sharing | Bastian | Goal: discuss possible control mechanisms | Bastian, Lucas |
 | Initial storage capacity | Bastian | Goal: Decouple last and first timestep of the storage capacity #493 | Bastian, Patrik |
 | Non-linear constraints | Patrik | Discuss approaches for invest optimization with non-linear constraint | Patrik, jnnr, (Caro) |
-| Heat component capabilities | cord | How can future district heating systems be modelled with solph? Which components are missing on the supply/distribution/storage/demand side? Can we already model seasonal storage and solar thermal plants? If not, let's discuss how we fill the gaps! | cord |
+| Heat component capabilities | cord | How can future district heating systems be modelled with solph? Which components are missing on the supply/distribution/storage/demand side? Can we already model seasonal storage and solar thermal plants? If not, let's discuss how we fill the gaps! | cord, Steffen, Jann, Franzi, Jakob, Simon, (Caro) |
 | Temperature effects | Lluis |Could/should "advanced component models" be created, in which temperature also enters to play as an independent variable? Temperature affects greatly storage degradation, performance and efficiency of inverters, heat pumps, and many others | - |
 
 *Hands-on sessions*
