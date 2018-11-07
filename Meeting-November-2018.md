@@ -52,6 +52,7 @@ oemof data/reproducible workflow, increase test coverage
 
 16:30 - 18:00 Parallel Sessions  
 video tutorials, eu-28-oemof, nonlinear constraints and dynamical simulation
+
 18:00 - 18:45 Joint session on cosmos topics (e.g. oemof support, project naming, common platform for discussions)
 
 19:00 Dinner
