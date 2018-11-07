@@ -43,6 +43,7 @@ https://cloud.rl-institut.de/index.php/s/a2ETAX6Yw48Nyjn
 
 13:00 - 14:30 Parallel Sessions  
 | heat components | decision process | node parameters |
+
 14:30 - 14:45 Coffee break
 
 14:45 - 16:15 Parallel Sessions  
