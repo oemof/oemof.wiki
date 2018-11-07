@@ -58,8 +58,10 @@ https://cloud.rl-institut.de/index.php/s/a2ETAX6Yw48Nyjn
 
 09:00 - 9:30 Welcome, collection of additional topics and agenda update
 
-09:30 - 11:30 Parallel Sessions
-
+09:30 - 10:30 Parallel Sessions
+Peer-to-peer, Financing oemof activities, heat grids
+10:30 - 11:30 Parallel Sessions
+economics Baum, changing node parameters in pyomo model, heat grids
 11:30 - 12:30 Presentation of the results of each group (also from the day before)
 
 12:30 - 13:00 Time for more
