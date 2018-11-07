@@ -35,23 +35,23 @@ https://cloud.rl-institut.de/index.php/s/a2ETAX6Yw48Nyjn
 09:00 - 09:30 Welcome, collection of additional topics and agenda update
 
 09:30 - 11:00 Parallel Sessions  
-Initial storage capacity, oemof timeline, easy participation
+| Initial storage capacity | oemof timeline | easy participation |
 
 11:00 - 12:00 First presentation of the results of each group (also from the day before)
 
 12:00 - 13:00 Lunch break
 
 13:00 - 14:30 Parallel Sessions  
-heat components, decision process, node parameters
+| heat components | decision process | node parameters |
 14:30 - 14:45 Coffee break
 
 14:45 - 16:15 Parallel Sessions  
-oemof data/reproducible workflow, increase test coverage
+| oemof data/reproducible workflow | increase test coverage |
 
 16:15 - 16:30 Coffee break
 
 16:30 - 18:00 Parallel Sessions  
-video tutorials, eu-28-oemof, nonlinear constraints and dynamical simulation
+| video tutorials | eu-28-oemof | nonlinear constraints and dynamical simulation |
 
 18:00 - 18:45 Joint session on cosmos topics (e.g. oemof support, project naming, common platform for discussions)
 
@@ -62,11 +62,10 @@ video tutorials, eu-28-oemof, nonlinear constraints and dynamical simulation
 09:00 - 9:30 Welcome, collection of additional topics and agenda update
 
 09:30 - 10:30 Parallel Sessions  
-Peer-to-peer, Financing oemof activities, heat grids
+| Peer-to-peer | Financing oemof activities | heat grids |
 
 10:30 - 11:30 Parallel Sessions  
 | economics Baum | changing node parameters in pyomo model |  heat grids |
-| --- | --- | --- |
 
 11:30 - 12:30 Presentation of the results of each group (also from the day before)
 
