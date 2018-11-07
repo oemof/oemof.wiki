@@ -66,6 +66,7 @@ Peer-to-peer, Financing oemof activities, heat grids
 
 10:30 - 11:30 Parallel Sessions  
 | economics Baum | changing node parameters in pyomo model |  heat grids |
+| --- | --- | --- |
 
 11:30 - 12:30 Presentation of the results of each group (also from the day before)
 
