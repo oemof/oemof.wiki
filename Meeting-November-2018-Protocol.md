@@ -421,6 +421,7 @@ Just to point out that the Open Energy Modelling Initiative (“openmod”) is c
 * Parallel sessions:
     * reproducible workflow
     * oemof website
+* For sharing slides etc. we can use this cloud storage: https://cloud.rl-institut.de/index.php/s/a2ETAX6Yw48Nyjn
 
 ### Interessensgruppen:
 * changing node parameters: Jann, Hendrik, Cord
