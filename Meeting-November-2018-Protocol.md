@@ -103,10 +103,10 @@ there should be one central element where the information can be found, where sp
 1. technical solution for feedback, etc,...
 2. support
 
-*technical solution for feedback (easy participation)*
+**technical solution for feedback (easy participation)**
 * make a form on oemof webpage which automatically creates an issue on github (how: form sends an email to a bot or a post request is send to the github API), the link to the form should be clearly visible on every page. Issues get a label called "user report" automatically (to provide the possibility to filter). Additionally the users can select 2 or 3 labels within in the input form on the webpage that will appear with the issue. Regarding Spam Protection: we can always disable/shut down the form if missused [Hendrik is going to do it]
 
-*Support*
+**Support**
 * Currently openmod forum used, 
 * Needs transparent and clear where information can be found (link on website). One solution for 'oemof-community'  would be good, because it's easier for users and clear what it is and what it is not . 
 
