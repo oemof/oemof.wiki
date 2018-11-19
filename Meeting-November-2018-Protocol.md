@@ -111,24 +111,26 @@ there should be one central element where the information can be found, where sp
 * Needs transparent and clear where information can be found (link on website). One solution for 'oemof-community'  would be good, because it's easier for users and clear what it is and what it is not . 
 
 Criteria:
-* options: 
-    *mailing list 
-        *alternative solution to google mailinglist --> libre list http://librelist.com/
-        *users can help users
-        *no categories possible (maybe 'tags') 
-        *librelist seems cryptic for non-computer scientist
-        *google is better - but it's google 
-    * forum 
-        * Openmod forum looks good but difficult to host https://www.discourse.org/
-        * self-hosted:  a lot of work - probably not possible? On the website (wordpress)
-        * hosted: Funding needed (might be possilbe, but difficult)
-        * Pro: Categories possible
-    * Reddit -- https://www.reddit.com 
-        * cathegorization may be an advantage vs. mailing list
-        * OseMosys is using it
-        * Subscription via Mail without login possible
-        * for free
-        * contra: you have to log in into the forum to help others - it is easier to answer in a mailing list
+* ....
+
+Options: 
+*mailing list 
+    *alternative solution to google mailinglist --> libre list http://librelist.com/
+    *users can help users
+    *no categories possible (maybe 'tags') 
+    *librelist seems cryptic for non-computer scientist
+    *google is better - but it's google 
+* forum 
+    * Openmod forum looks good but difficult to host https://www.discourse.org/
+    * self-hosted:  a lot of work - probably not possible? On the website (wordpress)
+    * hosted: Funding needed (might be possilbe, but difficult)
+    * Pro: Categories possible
+* Reddit -- https://www.reddit.com 
+    * cathegorization may be an advantage vs. mailing list
+    * OseMosys is using it
+    * Subscription via Mail without login possible
+    * for free
+    * contra: you have to log in into the forum to help others - it is easier to answer in a mailing list
 
 Summary:
 + no mailing list (because of the missing cathegories)
