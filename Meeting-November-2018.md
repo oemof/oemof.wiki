@@ -12,9 +12,6 @@ Recommended accomodation: https://www.flensbed.de/en/homepage/
 
 **For each session, one person should be assigned that writes a protocol.**
 
-For sharing slides etc. we can use this cloud storage:
-https://cloud.rl-institut.de/index.php/s/a2ETAX6Yw48Nyjn
-
 # Monday 05.11.
 
 14:00 - 14:30 Welcome, introduction and agenda update
