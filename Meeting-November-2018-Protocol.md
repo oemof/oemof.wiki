@@ -202,8 +202,8 @@ How are different people handling data?
 
 Common output structure?
 * specific examples for the outputlib
-*functionalities for slicing etc. 
-*.... see issue
+* functionalities for slicing etc. 
+* .... see issue
 
 ### Test coverage
 Participants: Patrik, Jakob
