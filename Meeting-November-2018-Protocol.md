@@ -110,8 +110,7 @@ there should be one central element where the information can be found, where sp
 * Currently openmod forum used, 
 * Needs transparent and clear where information can be found (link on website). One solution for 'oemof-community'  would be good, because it's easier for users and clear what it is and what it is not . 
 
-* Criteria
-    *
+Criteria:
 * options: 
     *mailing list 
         *alternative solution to google mailinglist --> libre list http://librelist.com/
