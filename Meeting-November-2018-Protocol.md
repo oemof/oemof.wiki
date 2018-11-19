@@ -421,3 +421,12 @@ Just to point out that the Open Energy Modelling Initiative (“openmod”) is c
 * Parallel sessions:
     * reproducible workflow
     * oemof website
+
+### Interessensgruppen:
+* changing node parameters: Jann, Hendrik, Cord
+* heat components: Jann, Franziska, Jakob, Sabine (heat pumps), Cord, Uwe, Steffen
+* heat grids: Jann, Johannes, Steffen
+* quartier storage: Patrik, Caro, Steffen, Lluís
+* dynamic modeling: Johannes, Patrik, Bastian, Lluís
+* Video Tutorials: Jakob, Franzi, Andrew, Steffen
+* EU28: Simon, Martin, Christian, Sabine, Inia
