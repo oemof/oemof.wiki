@@ -10,7 +10,6 @@ Recommended accomodation: https://www.flensbed.de/en/homepage/
 
 ## Agenda - See topics (in three categories) below!
 
-Protocols will be collected here: https://etherpad.net/p/3u8zT3RMbd
 **For each session, one person should be assigned that writes a protocol.**
 
 For sharing slides etc. we can use this cloud storage:
