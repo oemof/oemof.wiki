@@ -114,12 +114,12 @@ Criteria:
 * ....
 
 Options: 
-*mailing list 
-    *alternative solution to google mailinglist --> libre list http://librelist.com/
-    *users can help users
-    *no categories possible (maybe 'tags') 
-    *librelist seems cryptic for non-computer scientist
-    *google is better - but it's google 
+* mailing list 
+    * alternative solution to google mailinglist --> libre list http://librelist.com/
+    * users can help users
+    * no categories possible (maybe 'tags') 
+    * librelist seems cryptic for non-computer scientist
+    * google is better - but it's google 
 * forum 
     * Openmod forum looks good but difficult to host https://www.discourse.org/
     * self-hosted:  a lot of work - probably not possible? On the website (wordpress)
