@@ -11,7 +11,7 @@ DLR-Institut für Vernetzte Energiesysteme, Carl-von-Ossietzky-Str. 15, 26129 Ol
 
 The next oemof meeting will take place in Oldenburg from 15th to 17th of May. The event will combine the 3rd annual user meeting and the 10th biannual developer meeting. The developer meeting aims at the design of new features and functions within oemof. The user meeting gives the opportunity to improve and accelerate your work by exchanging with other users. It will also include an introduction to oemof v0.3.
 
-Anyone who is interested is cordially invited to participate. Please find detailed information and the topics we collected up to now at https://github.com/oemof/organisation/wiki/Meeting-2019,-05. If you want to register or have topics to add, please contact us at https://github.com/oemof/organisation/issues/43 or via email (<patrik.schoenfeldt@dlr.de>). We will develop the agenda based on your input.
+Anyone who is interested is cordially invited to participate. Please find detailed information and the topics we collected up to now at https://github.com/oemof/organisation/wiki/Meeting-May-2019. If you want to register or have topics to add, please contact us at https://github.com/oemof/organisation/issues/43 or via email (<patrik.schoenfeldt@dlr.de>). We will develop the agenda based on your input.
 
 
 
