@@ -20,5 +20,15 @@ Anyone who is interested is cordially invited to participate. Please find detail
 
 Protocols will be collected here [[https://etherpad.net/p/oemof_dev_may_2019]]. For each session, one person should be assigned that writes a protocol.
 
+Wednesday
+
+- TESPy: Improve architecture of residual value vector and Jacobian matrix.
+
+Thursday
+
+Friday
+
 
 ## Attendants
+
+fwitte, 
