@@ -46,4 +46,4 @@ The timetable will be refined as more topics are proposed.
 
 ## Attendants
 
-fwitte, p-snft
+fwitte, p-snft, jnnr
