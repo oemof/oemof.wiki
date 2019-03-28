@@ -7,9 +7,9 @@ The meeting is suggested to take place in Oldenburg in May 2019, starting on Wed
 DLR-Institut für Vernetzte Energiesysteme, Carl-von-Ossietzky-Str. 15, 26129 Oldenburg (see https://www.openstreetmap.org/way/29584820)
 
 
-## Suggested Accomodation
+## Suggested Accommodation
 
-[B&B Hotel Oldenburg](https://www.hotelbb.de/de/oldenburg/)
+* [B&B Hotel Oldenburg](https://www.hotelbb.de/de/oldenburg/), 10 minutes (by foot) from Oldenburg central station
 
 ## Invitation
 
@@ -38,6 +38,7 @@ The timetable will be refined as more topics are proposed.
 
 ### Thursday
 - Introduction to oemof v0.3 (user)
+- Overview of projects using oemof (user)
 
 
 ### Friday
@@ -46,4 +47,8 @@ The timetable will be refined as more topics are proposed.
 
 ## Attendants
 
-fwitte, p-snft, jnnr
+1. [fwitte](https://github.com/fwitte)
+2. [Patrik Schönfeldt](https://github.com/p-snft) (+5 further attendants from Oldenburg)
+3. [jnnr](https://github.com/jnnr)
+
+
