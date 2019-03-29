@@ -4,7 +4,7 @@ The meeting is suggested to take place in Oldenburg in May 2019, starting on Wed
 
 ## Venue
 
-DLR-Institut für Vernetzte Energiesysteme, Carl-von-Ossietzky-Str. 15, 26129 Oldenburg (see https://www.openstreetmap.org/way/29584820)
+DLR-Institut für Vernetzte Energiesysteme (Bldg. A), Carl-von-Ossietzky-Str. 15, 26129 Oldenburg (see https://www.openstreetmap.org/way/29584820)
 
 
 ## Suggested Accommodation
