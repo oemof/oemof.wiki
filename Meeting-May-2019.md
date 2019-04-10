@@ -49,9 +49,11 @@ The timetable will be refined as more topics are proposed.
 
 1. [fwitte](https://github.com/fwitte)
 2. [Patrik Schönfeldt](https://github.com/p-snft) + 5 further attendants from Oldenburg
-11. [jnnr](https://github.com/jnnr)
-12. FranziPl
-13. jakob-wo
+8. [jnnr](https://github.com/jnnr)
+9. FranziPl
+10. jakob-wo
+11. Alexander (BU Wuppertal) + 1 further attendant
+13. Christian (FH Münster)
 
 
 
