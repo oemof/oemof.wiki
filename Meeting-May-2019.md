@@ -52,7 +52,8 @@ The timetable will be refined as more topics are proposed.
 8. [jnnr](https://github.com/jnnr)
 9. FranziPl
 10. jakob-wo
-11. Alexander (BU Wuppertal) + 1 further attendant
+11. Alexander (BU Wuppertal)
+12. Björn (BU Wuppertal)
 13. Christian (FH Münster)
 
 
