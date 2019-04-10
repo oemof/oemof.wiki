@@ -56,10 +56,15 @@ A speed poster session combines a poster session with a very brief presentation.
 ## Attendants
 
 1. [fwitte](https://github.com/fwitte)
-2. [Patrik Schönfeldt](https://github.com/p-snft) + 5 further attendants from Oldenburg
+2. [Patrik Schönfeldt](https://github.com/p-snft)
+3. Sunke
+4. Steffen
+5. Lucas
+6. Peter
+7. Uli
 8. [jnnr](https://github.com/jnnr)
-9. FranziPl
-10. jakob-wo
+9. [FranziPl](https://github.com/FranziPl)
+10. [jakob-wo](https://github.com/jakob-wo)
 11. Alexander (BU Wuppertal)
 12. Björn (BU Wuppertal)
 13. Christian (FH Münster)
