@@ -24,33 +24,35 @@ Protocols will be collected here [[https://etherpad.net/p/oemof_dev_may_2019]]. 
 
 ### Timetable
 
-The timetable will be refined as more topics are proposed.
-
  Time | Wednesday | Thursday | Friday
 ------| --------- | -------- | ------
 09:00 - 12:00 | Arrival | (Dev focus) | (User focus)
 13:00 - 18:00 | (Dev focus) | (User focus) | Departure
 
+**Dev**
+- TESPy: Improve architecture of residual value vector and Jacobian matrix.
+- [Dynamic simulation](#dynamic-simulation)
+- Possible speedup of rolling horizon simulations
 
-### Dev Topics
+**User**
+- [Speed poster session: projects using oemof](#speed-poster-session-projects-using-oemof)
+- Simulating heat supply in oemof TESPy and solph
+- Optimization of integrated energy systems of residential areas
+- Applicability of windpowerlib for small scale wind turbines (in residential areas)
 
-#### TESPy: Improve architecture of residual value vector and Jacobian matrix.
 
-(Planned for Wednesday.)
+### Detailed description of topics
 
+#### Dynamic simulation
 
-### User Topics
+Instead of minimizing the cost function, dynamic simulation allows simulation of dispatch following a set of rules. In the last dev meeting, a SIG has formed to discussed implementing that approach as an alternative to solph. Here, the considerations will be presented to decide how to continue.
 
-#### Introduction to oemof v0.3
 
 #### Speed poster session: projects using oemof
 
 (Planned for Thursday.)
 
 A speed poster session combines a poster session with a very brief presentation. Every participant may bring a poster (A1) and one slide (PDF, no animations) which serves as an introduction to the topic presented in the poster. First, the posters are placed in a round. After, during the introduction of participants, the authors are standing next to their posters while the corresponding slide is displayed. So, the others also get visual impressions of the corresponding topic. This way, it is much easier to memorize the interests and topics of the fellow participants: Topic and person as well as the location of the presenter are automatically linked in the audience's minds. When the floor is then opened, the posters remain where their presenter was standing to help inducing productive discussions.
-
-
-#### Simulating heat supply in oemof TESPy and solph
 
 
 ## Attendants
