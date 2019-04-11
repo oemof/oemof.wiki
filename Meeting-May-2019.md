@@ -33,6 +33,7 @@ Protocols will be collected here [[https://etherpad.net/p/oemof_dev_may_2019]]. 
 - TESPy: Improve architecture of residual value vector and Jacobian matrix.
 - [Dynamic simulation](#dynamic-simulation)
 - Possible speedup of rolling horizon simulations
+- Status of heat components
 
 **User**
 - [Speed poster session: projects using oemof](#speed-poster-session-projects-using-oemof)
