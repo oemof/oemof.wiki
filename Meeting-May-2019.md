@@ -34,6 +34,7 @@ Protocols will be collected here [[https://etherpad.net/p/oemof_dev_may_2019]]. 
 - [Dynamic simulation](#dynamic-simulation)
 - Possible speedup of rolling horizon simulations
 - Status of heat components
+- Directed graph vs. mixed graph (see [BIDIRECTIONAL_FLOWS](https://github.com/oemof/oemof/blob/dev/oemof/solph/models.py#L283-L286))
 
 **User**
 - [Speed poster session: projects using oemof](#speed-poster-session-projects-using-oemof)
