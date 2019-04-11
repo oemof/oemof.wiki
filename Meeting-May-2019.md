@@ -34,7 +34,7 @@ Protocols will be collected here [[https://etherpad.net/p/oemof_dev_may_2019]]. 
 - [Dynamic simulation](#dynamic-simulation)
 - Possible speedup of rolling horizon simulations
 - Status of heat components
-- Directed graph vs. mixed graph (see [BIDIRECTIONAL_FLOWS](https://github.com/oemof/oemof/blob/dev/oemof/solph/models.py#L283-L286))
+- [Directed or mixed graph](#directed-or-mixed-graph)
 
 **User**
 - [Speed poster session: projects using oemof](#speed-poster-session-projects-using-oemof)
@@ -48,6 +48,13 @@ Protocols will be collected here [[https://etherpad.net/p/oemof_dev_may_2019]]. 
 #### Dynamic simulation
 
 Instead of minimizing the cost function, dynamic simulation allows simulation of dispatch following a set of rules. In the last dev meeting, a SIG has formed to discussed implementing that approach as an alternative to solph. Here, the considerations will be presented to decide how to continue.
+
+
+#### Directed or mixed graph
+
+Originally, oemof was designed using the concept of directed graphs. However, there are problems that could be modelled easier allowing also undirected edges (e.g. the one in [issue 567](https://github.com/oemof/oemof/issues/567). An example implementing a mixed graph is using [BIDIRECTIONAL_FLOWS](https://github.com/oemof/oemof/blob/dev/oemof/solph/models.py#L283-L286), where negative `actual_value`s are allowed.
+
+
 
 
 #### Speed poster session: projects using oemof
