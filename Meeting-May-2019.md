@@ -37,6 +37,7 @@ Protocols will be collected here [[https://etherpad.net/p/oemof_dev_may_2019]]. 
 - [Dynamic simulation](#dynamic-simulation)
 - Possible speedup of rolling horizon simulations
 - Status of heat components
+- Subnetworks
 - [Directed or mixed graph](#directed-or-mixed-graph)
 
 **User**
