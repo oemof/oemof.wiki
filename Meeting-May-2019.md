@@ -30,6 +30,9 @@ Protocols will be collected here [[https://etherpad.net/p/oemof_dev_may_2019]]. 
 13:00 - 18:00 | (Dev focus) | (User focus) | Departure
 
 **Dev**
+- Consistent docstrings
+- Who feels responsible to review PRs?
+- 0.3 release?
 - TESPy: Improve architecture of residual value vector and Jacobian matrix.
 - [Dynamic simulation](#dynamic-simulation)
 - Possible speedup of rolling horizon simulations
