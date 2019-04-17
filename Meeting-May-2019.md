@@ -36,9 +36,11 @@ Protocols will be collected here [[https://etherpad.net/p/oemof_dev_may_2019]]. 
 - TESPy: Improve architecture of residual value vector and Jacobian matrix.
 - [Dynamic simulation](#dynamic-simulation)
 - Possible speedup of rolling horizon simulations
-- Status of heat components
 - Subnetworks
 - [Directed or mixed graph](#directed-or-mixed-graph)
+
+**Mixed interest**
+- Status of heat components
 
 **User**
 - [Speed poster session: projects using oemof](#speed-poster-session-projects-using-oemof)
@@ -70,7 +72,7 @@ A speed poster session combines a poster session with a very brief presentation.
 
 ## Attendants
 
-1. [fwitte](https://github.com/fwitte)
+1. [fwitte](https://github.com/fwitte), Fr
 2. [Patrik Schönfeldt](https://github.com/p-snft)
 3. Sunke
 4. Steffen
@@ -80,11 +82,12 @@ A speed poster session combines a poster session with a very brief presentation.
 8. [jnnr](https://github.com/jnnr)
 9. [FranziPl](https://github.com/FranziPl)
 10. [jakob-wo](https://github.com/jakob-wo)
-11. [Alex-89](https://github.com/Alex-89), BU Wuppertal (Th, Fr)
-12. Björn, BU Wuppertal (Th, Fr)
-13. Christian FH Münster
+11. [Alex-89](https://github.com/Alex-89) (BU Wuppertal), Th, Fr
+12. Björn (BU Wuppertal), Th, Fr
+13. Christian (FH Münster)
 14. [birgits](https://github.com/birgits)
 15. [Uwe (Uni Bremen)](https://github.com/uvchik)
-16. [gnn](https://github.com/gnn) (We, Th)
+16. [gnn](https://github.com/gnn), We, Th
+17. Eva
 
 
