@@ -85,6 +85,6 @@ A speed poster session combines a poster session with a very brief presentation.
 13. Christian (FH Münster)
 14. [birgits](https://github.com/birgits)
 15. [Uwe (Uni Bremen)](https://github.com/uvchik)
-
+16. [gnn](https://github.com/gnn)
 
 
