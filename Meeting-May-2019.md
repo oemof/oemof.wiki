@@ -38,6 +38,7 @@ Protocols will be collected here [[https://etherpad.net/p/oemof_dev_may_2019]]. 
 - Possible speedup of rolling horizon simulations
 - Subnetworks
 - [Directed or mixed graph](#directed-or-mixed-graph)
+- Use of pull requests and issues
 
 **Mixed interest**
 - Status of heat components
