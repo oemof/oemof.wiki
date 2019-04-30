@@ -92,6 +92,6 @@ A speed poster session combines a poster session with a very brief presentation.
 17. Eva, Th, Fr
 18. [Johannes (Uni Bremen)](https://github.com/joroeder)
 19. [Okan (RLI)](https://github.com/oakca)
-20. Lena (Fraunhofer IFAM)
+20. Lena (Fraunhofer IFAM), Th, Fr
 
 
