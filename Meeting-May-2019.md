@@ -39,6 +39,7 @@ Protocols will be collected here [[https://etherpad.net/p/oemof_dev_may_2019]]. 
 - Subnetworks
 - [Directed or mixed graph](#directed-or-mixed-graph)
 - Use of pull requests and issues
+- Legal framework ("oemof foundation")
 
 **Mixed interest**
 - Status of heat components
