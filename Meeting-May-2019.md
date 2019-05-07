@@ -34,6 +34,7 @@ Protocols will be collected here [[https://etherpad.net/p/oemof_dev_may_2019]]. 
 - Who feels responsible to review PRs?
 - 0.3 release?
 - kwargs, mandatory or optional parameters (s. [Improve handling of kwargs #560](https://github.com/oemof/oemof/issues/560))
+- License - change to a more open license (BSD, MIT) ?
 - TESPy: Improve architecture of residual value vector and Jacobian matrix.
 - [Dynamic simulation](#dynamic-simulation)
 - Possible speedup of rolling horizon simulations
