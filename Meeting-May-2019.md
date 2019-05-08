@@ -38,10 +38,12 @@ Protocols will be collected here [[https://etherpad.net/p/oemof_dev_may_2019]]. 
 - TESPy: Improve architecture of residual value vector and Jacobian matrix.
 - [Dynamic simulation](#dynamic-simulation)
 - Possible speedup of rolling horizon simulations
+- cxvpy: An alternative to Pyomo?
 - Subnetworks
 - [Directed or mixed graph](#directed-or-mixed-graph)
 - Use of pull requests and issues
 - Legal framework ("oemof foundation")
+- Branching and release strategies (Currently, dev is API-compatible to stable.)
 
 **Mixed interest**
 - Status of heat components
