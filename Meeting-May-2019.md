@@ -20,7 +20,7 @@ Anyone who is interested is cordially invited to participate. Please find detail
 
 ## Agenda
 
-Protocols will be collected here [[https://etherpad.net/p/oemof_dev_may_2019]]. For each session, one person should be assigned that writes a protocol.
+Protocols will be collected here [[https://etherpad.net/p/oemof_meeting_may_2019]]. For each session, one person should be assigned that writes a protocol.
 
 ### Timetable
 
