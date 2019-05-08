@@ -27,7 +27,7 @@ Protocols will be collected here [[https://etherpad.net/p/oemof_meeting_may_2019
  Time | Wednesday | Thursday | Friday
 ------| --------- | -------- | ------
 09:00 - 12:00 | Arrival | (Dev focus) | (User focus)
-13:00 - 18:00 | (Dev focus) | (User focus) | Departure
+13:00 - 19:00 | (Dev focus) | (User focus) | Departure
 
 **Dev**
 - Consistent docstrings
