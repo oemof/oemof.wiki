@@ -79,9 +79,9 @@ A speed poster session combines a poster session with a very brief presentation.
 ## Attendants
 
 1. [fwitte](https://github.com/fwitte), Fr
-2. [Patrik Schönfeldt](https://github.com/p-snft)
-3. Sunke
-4. Steffen
+2. [Patrik Schönfeldt](https://github.com/p-snft), Mi, Do, Fr
+3. Sunke, Fr
+4. Steffen, Mi, Do, Fr
 5. Lucas
 6. Peter
 7. Uli
