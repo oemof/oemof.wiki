@@ -41,7 +41,7 @@ Protocols will be collected here [[https://etherpad.net/p/oemof_meeting_may_2019
 -| Günni | API Decision: Directed or mixed graph
 -| Patrik | Roadmap: Dynamic simulation
 16:45 || Coffee Break
-17:00 | Steffen, Franzi | Plenum: presentation and decision making
+17:00 | Steffen | Plenum: presentation and decision making
 18:00 | Steffen, Patrik | Issue assignment
 19:00 || Transfer to Dinner (possible Hotel check-in)
 20:00 || Dinner
@@ -67,7 +67,7 @@ Protocols will be collected here [[https://etherpad.net/p/oemof_meeting_may_2019
 17:00 || Parallel sessions
 -| Uwe | Core concepts of oemof
 -| Steffen | Best practise hands on
--| Patrik | Design of new custom components
+-| Jakob, Patrik | Design of new custom components
 18:30 | Steffen | Plenum
 19:00 || Transfer to Dinner (possible Hotel check-in)
 20:00 || Dinner
