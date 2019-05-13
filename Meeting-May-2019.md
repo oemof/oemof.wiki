@@ -134,7 +134,7 @@ Originally, oemof was designed using the concept of directed graphs. However, th
 
 (Planned for Thursday.)
 
-A speed poster session combines a poster session with a very brief presentation. Every participant may bring one slide (PDF, no animations) and a poster (optional, max. A1) which serves as an introduction to the topic presented in the poster. During the introduction of participants, the corresponding slide is displayed. So, the others also get visual impressions of the corresponding topic. This way, it is much easier to memorize the interests and topics of the fellow participants: Topic and person are automatically linked in the audience's minds. When the floor is then opened, the posters can help inducing productive discussions.
+A speed poster session combines a poster session with a very brief presentation. Every participant may bring one slide (PDF, no animations) and a poster (optional, max. A1) which serves as an introduction to the topic presented in the poster. During the introduction of participants, the corresponding slide is displayed. So, the others also get visual impressions of the corresponding topic. This way, it is much easier to memorize the interests and topics of the fellow participants: Topic and person are automatically linked in the audience's minds. When the floor is then opened, the posters can help inducing productive discussions. (For those, who do not bring a poster, the slide will be printed and used instead.)
 
 
 ## Attendants
