@@ -160,5 +160,7 @@ A speed poster session combines a poster session with a very brief presentation.
 19. [Okan (RLI)](https://github.com/oakca)
 20. Lena (Fraunhofer IFAM), Th, Fr
 21. Lukas (HS Pforzheim)
+22. Benedikt (Uni Bremen), User-Part
+23. David (Uni Bremen), User-Part
 
 
