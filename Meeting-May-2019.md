@@ -226,7 +226,7 @@ To-Dos:
 * Find other projects, which are in a similar situation, and find out, how they do
 * Johannes: ask and collect information from start-up supporting initatives about foundation (Bremen Starthaus, etc.)
 * Jann: Will follow the issue and keep the contact to his RLI's colleague with expertise in foundations & business models
-* Steffen: opens issues for oemof foundation
+* Steffen: opens [issue](https://github.com/oemof/organisation/issues/44) for oemof foundation 
 * Jann: financing. (Create an Issue to discuss the topic and collecting arguments) I will summarise the documented protokoll and ask the contributing institutions to give a statement.
 
 **14:30 Parallel Session: CVXPY**
