@@ -209,10 +209,9 @@ Examples of foundations:
 * openEMS as an example for a software foundation
 
 Website oemof.org:
-Remark: oemof.org | Projects  could name the partners of the listed projects
-Who is represented on the website?
 
-Remark:
+oemof.org | Projects  could name the partners of the listed projects
+Who is represented on the website?
 * Openstreetmap has "copyright osm contributors"
 * Förderverein 
 
