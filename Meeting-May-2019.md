@@ -431,7 +431,9 @@ Presentation of neighbourhood projects:
 * Lena: EnaQ und QUARREE100
 * Lukas: residential area, optimization with LCA 3data 
 * Christian: resourceneffizienz: strom, wärme; Modelling of status quo and further efficient solutions for district energy systems - modeling just    starting
-* Björn: Enavi: energy cells, residential aereas, heat load profiles for single houses: mainly solph modeling battery as primary regulation 
+* Björn: Enavi: energy cells, residential aereas, heat load profiles for single houses: mainly solph modeling battery as primary regulation
+
+to do:  
 
 sub-groups:
 mobility:
@@ -461,6 +463,9 @@ to do: create "fill-out" template to descripe the modell - link to github - mayb
 * VPP Modell: Alexander
 * R2Q Modell: Christian
 * QUARREE100 Modell: Johannes
+
+to do:
+contribute to [improve oemof website issue](https://github.com/oemof/organisation/issues/41)
 
 Tool for optimization of on- and off-grid electrification solutions (ie. SHS, various MGs including GenSet, PV, Wind, AC/DC Demand, National grid (with blackouts)), input through excel: Martha
 
