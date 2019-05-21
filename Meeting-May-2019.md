@@ -30,7 +30,7 @@ Protocols will be collected here [[https://etherpad.net/p/oemof_meeting_may_2019
 ------|-------|-------
 13:00 | Steffen, Patrik | Welcome and recap of previous meeting(s)
 13:45 | Steffen | Presentation of and (possible) amendments to the agenda
-14:00 | Uwe | 0.3 release plan and upcoming milestones
+14:00 | Uwe | [0.3 release plan and upcoming milestones](#0.3-release-plan-and-upcoming-milestones)
 14:30 | | Parallel sessions
 -| Steffen | Organisational: Legal Framework ("oemof foundation")
 -| Günni | API Decision: Kwargs, mandatory or optional parameters
@@ -90,84 +90,15 @@ Protocols will be collected here [[https://etherpad.net/p/oemof_meeting_may_2019
 12:00|| End
 
 
-**Dev**
-- Consistent docstrings
-- Who feels responsible to review PRs?
-- 0.3 release?
-- kwargs, mandatory or optional parameters (s. [Improve handling of kwargs #560](https://github.com/oemof/oemof/issues/560))
-- License - change to a more open license (BSD, MIT) ?
-- TESPy: Improve architecture of residual value vector and Jacobian matrix.
-- [Dynamic simulation](#dynamic-simulation)
-- Possible speedup of rolling horizon simulations
-- cxvpy: An alternative to Pyomo?
-- Subnetworks
-- [Directed or mixed graph](#directed-or-mixed-graph)
-- Use of pull requests and issues
-- Legal framework ("oemof foundation")
-- Branching and release strategies (Currently, dev is API-compatible to stable.)
 
-**Mixed interest**
-- Status of heat components
+## Detailed description of topics
 
-**User**
-- [Speed poster session: projects using oemof](#speed-poster-session-projects-using-oemof)
-- Simulating heat supply in oemof TESPy and solph
-- Optimization of integrated energy systems of residential areas
-- Applicability of windpowerlib for small scale wind turbines (in residential areas)
-
-
-### Detailed description of topics
-
-#### Dynamic simulation
+### Dynamic simulation
 
 Instead of minimizing the cost function, dynamic simulation allows simulation of dispatch following a set of rules. In the last dev meeting, a SIG has formed to discussed implementing that approach as an alternative to solph. Here, the considerations will be presented to decide how to continue.
 
 
-#### Directed or mixed graph
-
-Originally, oemof was designed using the concept of directed graphs. However, there are problems that could be modelled easier allowing also undirected edges (e.g. the one in [issue 567](https://github.com/oemof/oemof/issues/567). An example implementing a mixed graph is using [BIDIRECTIONAL_FLOWS](https://github.com/oemof/oemof/blob/dev/oemof/solph/models.py#L283-L286), where negative `actual_value`s are allowed.
-
-
-
-
-#### Speed poster session: projects using oemof
-
-(Planned for Thursday.)
-
-A speed poster session combines a poster session with a very brief presentation. Every participant may bring one slide (PDF, no animations) and a poster (optional, max. A1) which serves as an introduction to the topic presented in the poster. During the introduction of participants, the corresponding slide is displayed. So, the others also get visual impressions of the corresponding topic. This way, it is much easier to memorize the interests and topics of the fellow participants: Topic and person are automatically linked in the audience's minds. When the floor is then opened, the posters can help inducing productive discussions. (For those, who do not bring a poster, the slide will be printed and used instead.)
-
-
-## Attendants
-
-1. [fwitte](https://github.com/fwitte), Fr
-2. [Patrik Schönfeldt](https://github.com/p-snft), Mi, Do, Fr
-3. Sunke, Fr
-4. Steffen, Mi, Do, Fr
-5. Lucas
-6. Peter
-7. Uli
-8. [jnnr](https://github.com/jnnr)
-9. [FranziPl](https://github.com/FranziPl)
-10. [jakob-wo](https://github.com/jakob-wo)
-11. [Alex-89](https://github.com/Alex-89) (BU Wuppertal), Th, Fr
-12. Björn (BU Wuppertal), Th, Fr
-13. Christian (FH Münster)
-14. [birgits](https://github.com/birgits)
-15. [Uwe (Uni Bremen)](https://github.com/uvchik)
-16. [gnn](https://github.com/gnn), We, Th
-17. Eva, Th, Fr
-18. [Johannes (Uni Bremen)](https://github.com/joroeder)
-19. [Okan (RLI)](https://github.com/oakca)
-20. Lena (Fraunhofer IFAM), Th, Fr
-21. Lukas (HS Pforzheim)
-22. Benedikt (Uni Bremen), User-Part
-23. David (Uni Bremen), User-Part
-
-## Notes at the meeting
-
-### Wednesday, 15.05.2019
-
-**14:00 0.3 release plan and upcoming milestones (Uwe)**
+### 0.3 release plan and upcoming milestones
 
 Introduction to the logic of version numbers: Example 1.3.5
 * major release: i.e. 1.3.5 becomes 2.0.0 (API changes possible)
@@ -182,7 +113,7 @@ Objective: when 0.3.0 is released, there should be no more issues that have a 0.
 
 Relationship of issue to pull-request at oemof: Create issue with information about the project to get the okay from the community; then create a pull-request; request review if you think you're done;
 
-**14:30 Parallel Sessions: Organisational: Legal Framework ("oemof foundation") (Steffen)**
+### Legal Framework
 
 Benefits of a foundation:
 * Representation of oemof as an organisation that is independent from the participating institutes.
@@ -229,19 +160,24 @@ To-Dos:
 * Steffen: opens [issue](https://github.com/oemof/organisation/issues/44) for oemof foundation 
 * Jann: financing. (Create an Issue to discuss the topic and collecting arguments) I will summarise the documented protokoll and ask the contributing institutions to give a statement.
 
-**14:30 Parallel Session: CVXPY**
+### CVXPY
 
 * Probably not a way to speed up `solph` but an alternative module
 * Also probably even an easier entry point to writing a solph alternative than a dynamic optimisation module
 * Needs contact persons with `solph` and `core` knowledge: @gnn & @uvchik can answer questions but don't have coding capacity
 * Fix a workshop date to build a prototype
 
-**14:30 Parallel Session: Kwargs, mandatory or optional parameters (s. Improve handling of kwargs #560)**
+### Kwargs
 
-* Günni and Patrik develop concept/idea for some kind of validation function (or similar) that checks for wanted/unwanted keywordarguments until mid June.
+* Günni and Patrik develop concept/idea for some kind of validation function (or similar) that checks for wanted/unwanted keyword arguments until mid June.
 * will also solve problem with inconsistent signatures of constructors
+* In a small poll, kwargs beat named constructor parameters.
 
-**16:00 Parallel Sessions: Organisational: Use of pull requests and issues, Branching and release strategies**
+(See also [Improve handling of kwargs #560](https://github.com/oemof/oemof/issues/560).)
+
+
+
+### Git workflow
 
 initial remark: The current workflow can be adapted, if the community decides to do so
 Workflow with issues and pull requests:
@@ -289,11 +225,14 @@ Todos
 * Update team membership by writing to the issue https://github.com/oemof/organisation/issues/26
 * Update developer docu: Describe process of becoming a member of the oemof organisation and teams: Johannes
 
-**16:00 Bipartite directed graph**
+### Bipartite directed graph
+
+Originally, oemof was designed using the concept of directed graphs. However, there are problems that could be modelled easier allowing also undirected edges (e.g. the one in [issue 567](https://github.com/oemof/oemof/issues/567). An example implementing a mixed graph is using [BIDIRECTIONAL_FLOWS](https://github.com/oemof/oemof/blob/dev/oemof/solph/models.py#L283-L286), where negative `actual_value`s are allowed.
+
 * bipartite not important(?) -> delete from documentation
 * directed -> probably important, delete bidirectional option? (currently in custom)
 
-* 16:00 Parallel Session: Roadmap: Dynamic simulation:
+### Dynamic simulation
     
 Motivation:
 * for some problems, generating a linear program is more effort than necessary in order to solve the problem; following an ordered set of rules can generate a solution for such problems much faster and in a more versatile manner
@@ -301,17 +240,17 @@ Motivation:
 Problem: with non-cyclic graphs (cyclic) it is not possible to define the rule without further ado.
 * Otherwise: flow maximizer/ minimizer
 * Rules can/must change -> Dynamic simulation means state machine?
-* Was also solution for Rolling horizon in pyomo, could be solved by cvxpy.
+* Was also solution for Rolling horizon in pyomo, could be solved using [CVXPY](#cvxpy).
 * Control strategies cannot be mapped
 
-### Donnerstag 16.05.2019
 
-**09:10 Lizenzen Stimmungsbild (Uwe)**
+### Licenses
 
-* GPL: Copyleft license (strong): weiterentwicklungen müssen ebenfalls copyleft sein
-* LGPL: copyleft (weak)
-* BSD, MIT
-Possible situation: BSD/MIT licenced code can be used in GPL-Code but not vice versa.
+* GPL: strong copyleft, all derived works have to use same license
+* LGPL: weak copyleft, changes to the work have to use same license
+* BSD, MIT: authors have to be named in derived works
+
+So, BSD/MIT licenced code can be used in GPL-Code but not vice versa.
 
 Change oemof-Licence?
 Note: everone who contributed to oemof in the past has to asked for agreement
@@ -320,7 +259,7 @@ Pro:
 * status quo: sometimes not clear if we/oemof fulfil GPL-rules our self (legaly unclear), eg, using other packages or python itself (?)
     
 Contra:
-* keeping/having (L )GPL might be used as argument to publish code when argueing with superiors
+* keeping/having (L)GPL might be used as argument to publish code when arguing with superiors
 
 Financing/contract projects support:
 * There are currently requests for support orders. 
@@ -332,9 +271,9 @@ Financing/contract projects support:
 * Jann takes the topic in hand and continues the discussion on an issue.
 * Next meeting: Jann gives report of first support order projects
 
-**09:30 Parallel Session: Getting "stuff" done**
 
-Session: New Components (custom)
+### New or custom Components
+
 Questions:
 * Q: We always have two classes for a component (Block and "normal" class). How should we refer to these classes? A: Proposal: Block class and component class
 * Q: When do decision variables have to be defined with "pyomo.Var"? A: When the mathematical model contains a decision variable.
@@ -365,9 +304,9 @@ To build a new component:
 * API 
 * Example
 
-**Session: Consistent docstring (just Block-Docstrings)**
+### Consistent docstring
 
-generell:
+Generall:
 The "old" docstring doesn't show the mathematical background well, it is software oriented. It would be more informative, if it explains the constrains, etc in a mathematical way. Software-intern stuff like the creating of sets is not necessary there (can be seen in the code).
 
 Where to find:
@@ -413,18 +352,19 @@ P and Q must be explained in a table like in GenericCHP
 New order in the table: attribute before explanation
 Table should contain a new column which shows, what is a parameter and what is a decision variable
 
-
 ToDo:
 * Franzi will update the issue with this information
 
 
+### Speed poster session: projects using oemof
 
-### User Part
+A speed poster session combines a poster session with a very brief presentation. Every participant may bring one slide (PDF, no animations) and a poster (optional, max. A1) which serves as an introduction to the topic presented in the poster. During the introduction of participants, the corresponding slide is displayed. So, the others also get visual impressions of the corresponding topic. This way, it is much easier to memorize the interests and topics of the fellow participants: Topic and person are automatically linked in the audience's minds. When the floor is then opened, the posters can help inducing productive discussions. (For those, who do not bring a poster, the slide will be printed and used instead.)
 
-**15:30 Parallel Session: district energy systems**
-    
+
+### District energy systems
+
 Presentation of neighbourhood projects:
-* Steffen: Operational and plant optimisation
+* Steffen: Operational and plant optimisation in ENaQ
 * Alexander: Network load in neighbourhoods
 * Johannes: QUARREE100: Conceptual design and plant dimensioning
 * Martha: E-Land: energetic island systems (at the edge of the electrical grid), consideration of mobility, heat und power
@@ -457,7 +397,7 @@ approach 3: Battery charge optimized but including times at which SOC is known (
 * Realized through generic storage as above and car utilization sink, but additionally a "Trigger" sink that requires the battery to be charged at eg. 8AM by demanding CAP_batt*Crate_discharge. To equal this out, a "balancing" Source feeds in exactly this demand a time step later (ensuring no circular flow). This can lead to issues with the car utilization pattern, so the "trigger" should be activated one timestep earlier than the car utilization starts.
 
 
-**oemof.org - register: Modelle**
+**oemof.org - register: Models**
 to do: create "fill-out" template to descripe the modell - link to github - maybe link to institution/project/user
 * ENaQ Modell: Steffen & Patrik
 * VPP Modell: Alexander
@@ -472,32 +412,23 @@ Tool for optimization of on- and off-grid electrification solutions (ie. SHS, va
 Integrate with "existing modells" (https://github.com/oemof/organisation/wiki/Existing-models)
 
 
-**Session Input/Time series**
+### Time series for input data
 
-Tutorials (discussion):
-* windpowerlib -> 
-* pvlib -> could be easier
-Discussion:
-* generation of demand time series
+Ddiscussion results:
+* windpowerlib is currently not suitable for 
+* pvlib is made to simulate fully laid out PV systems. Thus, it is not the best choice for optimizing the size of PV systems. It was suggested to have a simple model in feedinlib, to address this issue.
+* generation of demand time series using SLP can be done using demandlib. An alternative approach using "noisy demands" would be better suited for small networks.
 
-
-Misc:
-    **kwargs beat named constructor parameters
-
-
-### Freitag 17.05.2019
-
-
-**09:15 Parallel session: oemof - solph**
+### User ideas for solph
 * groups of components to represent e.g. electric car, house, etc.
   * Uwe indrocues groupings for building sets
-  * bundeling of element to one bigger component - how to do?
+  * bundeling of element to one bigger component - how to do [subnetworks](https://github.com/oemof/oemof/issues/577)?
   * alias classes for redefining
   * define a class which builds other classes
   * how to find results of e.g. house class
-  * there is a approach for combining classes is in tabula
+  * there is a approach for combining classes is in tabular
 
-* objective function / costs / multiobjective
+* objective function / costs / multi-objective
   * how to use different costs (emission, costs, etc.) to get different results
   * im modul constraints different additional constraints can be defined
   * for investment: the investment in nominal value can be coupled
@@ -507,17 +438,35 @@ Misc:
   * for everything you need
 
 * investmentmode, how to do reinvest:
-  * epc costen as a sequence ofr reinvestements ?
+  * epc costen as a sequence of reinvestements?
 
-**11:20 Closing**
+## Attendants
 
-Next meeting
-* keep maintainer/dev and dev/user split
-* November or early December (five years party!)
-* Beuth/RLI (Berlin)
+1. [fwitte](https://github.com/fwitte), Fr
+2. [Patrik Schönfeldt](https://github.com/p-snft), Mi, Do, Fr
+3. Sunke, Fr
+4. Steffen, Mi, Do, Fr
+5. Lucas
+6. Peter
+7. Uli
+8. [jnnr](https://github.com/jnnr)
+9. [FranziPl](https://github.com/FranziPl)
+10. [jakob-wo](https://github.com/jakob-wo)
+11. [Alex-89](https://github.com/Alex-89) (BU Wuppertal), Th, Fr
+12. Björn (BU Wuppertal), Th, Fr
+13. Christian (FH Münster)
+14. [birgits](https://github.com/birgits)
+15. [Uwe (Uni Bremen)](https://github.com/uvchik)
+16. [gnn](https://github.com/gnn), We, Th
+17. Eva, Th, Fr
+18. [Johannes (Uni Bremen)](https://github.com/joroeder)
+19. [Okan (RLI)](https://github.com/oakca)
+20. Lena (Fraunhofer IFAM), Th, Fr
+21. Lukas (HS Pforzheim)
+22. Benedikt (Uni Bremen), User-Part
+23. David (Uni Bremen), User-Part
 
-
-Lessons learned/ feedback
+## Lessons learned/ feedback
 * more coding and show more examples
 * show models closer to the code(?)
 * live coding tutorial was great
@@ -530,3 +479,7 @@ Lessons learned/ feedback
 * agenda announcement should be earlier
 * add possible session interests (incl. proposals) to registration
 
+## Next meeting
+* keep maintainer/dev and dev/user split, next meeting will be maintainer/dev.
+* November or early December (five years party!)
+* Beuth/RLI (Berlin)
