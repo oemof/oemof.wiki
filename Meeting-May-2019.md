@@ -32,14 +32,14 @@ Protocols will be collected here [[https://etherpad.net/p/oemof_meeting_may_2019
 13:45 | Steffen | Presentation of and (possible) amendments to the agenda
 14:00 | Uwe | [0.3 release plan and upcoming milestones](#0.3-release-plan-and-upcoming-milestones)
 14:30 | | Parallel sessions
--| Steffen | Organisational: Legal Framework ("oemof foundation")
--| Günni | API Decision: Kwargs, mandatory or optional parameters
--| Patrik | Roadmap: Possible solph-speedup (cvxpy & rolling horizon)
+-| Steffen | Organisational: [Legal Framework ("oemof foundation")](#legal-framework)
+-| Günni | API Decision: [Kwargs, mandatory or optional parameters](#kwargs)
+-| Patrik | Roadmap: Possible solph-speedup [cvxpy & rolling horizon](#cvxpy)
 15:30 || Coffee Break
 15:45 || Parallel sessions
--| Uwe | Organisational: Use of pull requests and issues, Branching and release strategies
--| Günni | API Decision: Directed or mixed graph
--| Patrik | Roadmap: Dynamic simulation
+-| Uwe | Organisational: [Use of pull requests and issues, Branching and release strategies](#git-workflow)
+-| Günni | API Decision: [Directed or mixed graph](#bipartite-directed-graph)
+-| Patrik | Roadmap: [Dynamic simulation](#dynamic-simulation)
 16:45 || Coffee Break
 17:00 | Steffen | Plenum: presentation and decision making
 18:00 | Steffen, Patrik | Issue assignment
@@ -50,23 +50,19 @@ Protocols will be collected here [[https://etherpad.net/p/oemof_meeting_may_2019
 
  Time | Chair | Topic
 ------|-------|-------
-09:00 | Steffen | Plenum discussions: License, Consistent docstrings
+09:00 | Steffen | Plenum discussions: [License](#licenses)
 09:30 || Parallel hands on sessions: Getting "stuff" done - Issue work
+-|| [Custom components](#new-or-custom-components)
+-|| [Docstrings](#consistent-docstring)
 11:30 | Steffen | Dev recap + Lessons Learned
 12:00 || Lunch break
 13:00 | Steffen, Patrik | Welcome user (including presentation first agenda topics)
 13:30 | Steffen | Dev meeting recap for users
-14:00 | Patrik | Speed poster session: projects related to oemof
-14:XX | Patrik | Presentation of agenda, including possible amendments to the it
+14:00 | Patrik | [Speed poster session: projects related to oemof](#speed-poster-session-projects-using-oemof)
 15:00 || Coffee Break
 15:15 || Parallel sessions
--|Patrik| Introduction to oemof: installation & trouble shooting
--|Uwe| Switching from 0.2 to 0.3: What's new? & What's planned?
--|| (Flexible)
-16:45 || Coffee Break
-17:00 || Parallel sessions
--| Uwe | Core concepts of oemof
--| Steffen | Best practise hands on
+-|Steffen| [Best practice: district energy systems](#district-energy-systems)
+-|Patrik| [Input data and time series](#time-series-for-input-data)
 -| Jakob, Patrik | Design of new custom components
 18:30 | Steffen | Plenum
 19:00 || Transfer to Dinner (possible Hotel check-in)
@@ -79,14 +75,12 @@ Protocols will be collected here [[https://etherpad.net/p/oemof_meeting_may_2019
 09:00|Patrik| Morning briefing
 09:15||Parallel Session
 -|Francesco|Tutorial: TESPy
--|Johannes|SIG: Approaches to optimise integrated energy systems in residential areas
--||(Flexible)
+-|Uwe, Patrik|[Q&A: Solph](#user-ideas-for-solph)
 10:15||Coffee Break
 10:30||Parallel Session
--|Uwe|Tutorial: oemof.Solph
--|Francesco, Patrik| SIG: Heat in Solph
+-|Francesco, Patrik| Heat in Solph
 -||(Flexible)
-11:30|Steffen| User recap and leasons learned
+11:30|Steffen| [User recap and lessons learned](#lessons-learned-feedback)
 12:00|| End
 
 
