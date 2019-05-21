@@ -93,11 +93,6 @@ Protocols will be collected here [[https://etherpad.net/p/oemof_meeting_may_2019
 
 ## Detailed description of topics
 
-### Dynamic simulation
-
-Instead of minimizing the cost function, dynamic simulation allows simulation of dispatch following a set of rules. In the last dev meeting, a SIG has formed to discussed implementing that approach as an alternative to solph. Here, the considerations will be presented to decide how to continue.
-
-
 ### 0.3 release plan and upcoming milestones
 
 Introduction to the logic of version numbers: Example 1.3.5
@@ -233,6 +228,8 @@ Originally, oemof was designed using the concept of directed graphs. However, th
 * directed -> probably important, delete bidirectional option? (currently in custom)
 
 ### Dynamic simulation
+
+Instead of minimizing the cost function, dynamic simulation allows simulation of dispatch following a set of rules. In the last dev meeting, a SIG has formed to discussed implementing that approach as an alternative to solph. Here, the considerations will be presented to decide how to continue.
     
 Motivation:
 * for some problems, generating a linear program is more effort than necessary in order to solve the problem; following an ordered set of rules can generate a solution for such problems much faster and in a more versatile manner
