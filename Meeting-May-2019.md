@@ -52,8 +52,8 @@ Protocols will be collected here [[https://etherpad.net/p/oemof_meeting_may_2019
 ------|-------|-------
 09:00 | Steffen | Plenum discussions: [License](#licenses)
 09:30 || Parallel hands on sessions: Getting "stuff" done - Issue work
--|| [Custom components](#new-or-custom-components)
--|| [Docstrings](#consistent-docstring)
+-|Jann| [Custom components](#new-or-custom-components)
+-|Franzi| [Docstrings](#consistent-docstring)
 11:30 | Steffen | Dev recap + Lessons Learned
 12:00 || Lunch break
 13:00 | Steffen, Patrik | Welcome user (including presentation first agenda topics)
@@ -63,7 +63,7 @@ Protocols will be collected here [[https://etherpad.net/p/oemof_meeting_may_2019
 15:15 || Parallel sessions
 -|Steffen| [Best practice: district energy systems](#district-energy-systems)
 -|Patrik| [Input data and time series](#time-series-for-input-data)
--| Jakob, Patrik | Design of new custom components
+-|Jann| [Custom components](#new-or-custom-components)
 18:30 | Steffen | Plenum
 19:00 || Transfer to Dinner (possible Hotel check-in)
 20:00 || Dinner
@@ -77,9 +77,7 @@ Protocols will be collected here [[https://etherpad.net/p/oemof_meeting_may_2019
 -|Francesco|Tutorial: TESPy
 -|Uwe, Patrik|[Q&A: Solph](#user-ideas-for-solph)
 10:15||Coffee Break
-10:30||Parallel Session
--|Francesco, Patrik| Heat in Solph
--||(Flexible)
+10:30|Francesco, Patrik| Heat in Solph
 11:30|Steffen| [User recap and lessons learned](#lessons-learned-feedback)
 12:00|| End
 
