@@ -13,7 +13,7 @@ Beuth Hochschule für Technik und Wirtschaft Berlin
 
 ## Agenda
 
-Protocols will be collected here [[https://etherpad.net/p/oemof_meeting_may_2019]]. For each session, one person should be assigned that writes a protocol.
+Protocols will be collected here [[]]. For each session, one person should be assigned that writes a protocol.
 
 ### Timetable
 
