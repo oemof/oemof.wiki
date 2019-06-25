@@ -1,6 +1,6 @@
 ## Date
 
-The meeting is suggested to take place in Berlin in May 2019, starting on Wednesday 05/15/1019 at about noon and ending on Friday, 05/17/2019 also about noon.
+The meeting is suggested to take place in Berlin in December 2019, starting on Wednesday 12/04/1019 at about noon and ending on Friday, 12/06/1019 also about noon.
 
 ## Venue
 
