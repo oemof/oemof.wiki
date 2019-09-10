@@ -39,4 +39,7 @@ Protocols will be collected here [[]]. For each session, one person should be as
 
 ## Detailed description of topics
 
+- finalize models tab on oemof.org
+- come to a conclusion in the oemof foundation idea
+
 
