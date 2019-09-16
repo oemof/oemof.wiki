@@ -1,13 +1,15 @@
 ## Date
 
-The meeting is suggested to take place in Berlin in December 2019, starting on Wednesday 12/04/1019 at about noon and ending on Friday, 12/06/1019 also about noon.
+The meeting will take place in Berlin in December 2019, starting on Wednesday 04.12.2019 at about noon and ending on Friday, 06.12.2019 also about noon.
 
 ## Venue
 
-Beuth Hochschule für Technik und Wirtschaft Berlin
+Beuth Hochschule für Technik Berlin ([location on OSM](https://www.openstreetmap.org/node/410124012#map=17/52.54550/13.35320))
 
 
 ## Suggested Accommodation
+
+tba
 
 ## Invitation
 
@@ -49,4 +51,5 @@ Protocols will be collected here [[]]. For each session, one person should be as
 3. gplssm (RLI)
 4. c-moeller (RLI)
 5. jakob-wo (Beuth)
+6. FranziPl (Beuth)
 
