@@ -43,7 +43,8 @@ Protocols will be collected here [[]]. For each session, one person should be as
 
 - finalize models tab on oemof.org
 - come to a conclusion in the oemof foundation discussion: https://github.com/oemof/organisation/issues/44
-- talk/session about the custom component SinkDSM https://github.com/oemof/oemof/issues/622
+- talk/session about the custom component SinkDSM https://github.com/oemof/oemof/issues/622 (glpssm)
+- "postprocess multicriteria analysis" in order to select the best optimized scenario considering not only the economical criterion, but also other criteria (technical, social and environmental, for example) (Marc)
 
 ## Participants
 1. Martha (RLI)
