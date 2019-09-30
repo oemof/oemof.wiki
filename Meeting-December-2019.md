@@ -52,8 +52,8 @@ Protocols will be collected here [[]]. For each session, one person should be as
 - "postprocess multicriteria analysis" in order to select the best optimized scenario considering not only the economical criterion, but also other criteria (technical, social and environmental, for example) (Marc)
 - RLI mobility team built a wrapper for the rolling horizon approach (simulation with nonlinear constraints is possible) --> could we adapt this approach for heat questions as well?
 - heat components under development:
-** for heat grid, heat storage, concentrating solar thermal, solar thermal and compressor heat pump there will be a PR until the developer meeting --> open questions can be discussed --> the plan is to have a first release of the oemof-thermal repository until the end of the year.
-** other components and functionalities like absorption heat pump, CCGT with additional firing, aquifer and aggregation of decentralized solar thermal plants are under development and could be discussed as well
+1. for heat grid, heat storage, concentrating solar thermal, solar thermal and compressor heat pump there will be a PR until the developer meeting --> open questions can be discussed --> the plan is to have a first release of the oemof-thermal repository until the end of the year.
+2. other components and functionalities like absorption heat pump, CCGT with additional firing, aquifer and aggregation of decentralized solar thermal plants are under development and could be discussed as well
 
 
 ## Participants
