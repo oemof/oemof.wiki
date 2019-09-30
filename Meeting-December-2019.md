@@ -19,6 +19,8 @@ If you want to register or have topics to add please contact us at https://githu
 
 ## Agenda
 
+Topics are be collected in the next point. The agenda will be finalized in the end of October. If you want to be involved, please enter your name to the doodle: https://dudle.inf.tu-dresden.de/mxN07JImcw/
+
 Protocols will be collected here [[]]. For each session, one person should be assigned that writes a protocol.
 
 ### Timetable
