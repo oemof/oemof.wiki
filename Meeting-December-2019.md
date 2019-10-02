@@ -52,6 +52,7 @@ Protocols will be collected here [[]]. For each session, one person should be as
 - license discussion
 - Scope, capabilities and limits of the [custom component SinkDSM](https://github.com/oemof/oemof/issues/622) (Session by @glssm/@nailend)
 - "postprocess multicriteria analysis" in order to select the best optimized scenario considering not only the economical criterion, but also other criteria (technical, social and environmental, for example) (Marc)
+- Short report on the experience giving paid support on python and oemof (@jnnr, https://github.com/oemof/organisation/issues/45) 
 - RLI mobility team built a wrapper for the rolling horizon approach (simulation with nonlinear constraints is possible) --> could we adapt this approach for heat questions as well?
 - Five years of oemof development: A look back to the very beginnings (talk by @gplssm :point_up_2: contributors welcome!)
 - heat components under development:
