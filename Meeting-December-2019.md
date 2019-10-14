@@ -68,5 +68,6 @@ Protocols will be collected here [[]]. For each session, one person should be as
 5. jakob-wo (Beuth)
 6. FranziPl (Beuth)
 7. jnnr (RLI)
-7. birgits (RLI)
-8. srhbrnds (RLI)
+8. birgits (RLI)
+9. srhbrnds (RLI)
+10. fwitte (HSFL)
