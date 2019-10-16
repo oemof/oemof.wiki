@@ -70,5 +70,6 @@ Protocols will be collected here [[]]. For each session, one person should be as
 7. jnnr (RLI)
 8. birgits (RLI)
 9. srhbrnds (RLI)
-10. fwitte (HSFL)
+10. [fwitte](https://github.com/fwitte) (HSFL)
 11. timroepcke (RLI)
+12. [maltefritz](https://github.com/maltefritz) (HSFL)
