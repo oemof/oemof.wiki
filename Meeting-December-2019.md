@@ -73,3 +73,4 @@ Protocols will be collected here [[]]. For each session, one person should be as
 10. [fwitte](https://github.com/fwitte) (HSFL)
 11. timroepcke (RLI)
 12. [maltefritz](https://github.com/maltefritz) (HSFL)
+12. [ckaldemeyer](https://github.com/ckaldemeyer) (ZNES)
