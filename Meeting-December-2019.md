@@ -60,6 +60,8 @@ Protocols will be collected here [[]]. For each session, one person should be as
 - heat components under development:
 1. for the five components heat grid, heat storage, concentrating solar thermal, solar thermal and compressor heat pump there will be a PR until the developer meeting --> open questions can be discussed --> the plan is to have a first release of the oemof-thermal repository until the end of the year. (session(s) by oemof_heat Team (Beuth/RLI))
 2. other components and functionalities like absorption heat pump, CCGT with additional firing, aquifer and aggregation of decentralized solar thermal plants are under development and could be discussed as well (session(s) by oemof_heat Team (Beuth/RLI))
+- code organization/code maintenance in TESPy (fwitte)
+- lower the access barriers for new devs in TESPy (fwitte)
 
 
 ## Participants
