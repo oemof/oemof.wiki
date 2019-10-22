@@ -77,4 +77,5 @@ Protocols will be collected here [[]]. For each session, one person should be as
 10. [fwitte](https://github.com/fwitte) (ZNES)
 11. timroepcke (RLI)
 12. [maltefritz](https://github.com/maltefritz) (ZNES)
-12. [ckaldemeyer](https://github.com/ckaldemeyer) (ZNES)
+13. [ckaldemeyer](https://github.com/ckaldemeyer) (ZNES)
+14. SabineHaas (RLI)
