@@ -53,16 +53,19 @@ Protocols will be collected here [[]]. For each session, one person should be as
 - come to a conclusion in the oemof foundation discussion: https://github.com/oemof/organisation/issues/44
 - license discussion (@uvchik: just a report? see [#50](https://github.com/oemof/organisation/issues/50))
 - Scope, capabilities and limits of the [custom component SinkDSM](https://github.com/oemof/oemof/issues/622) (Session by @glssm/@nailend)
-- "postprocess multicriteria analysis" in order to select the best optimized scenario considering not only the economical criterion, but also other criteria (technical, social and environmental, for example) (Marc)
+- "postprocess multicriteria analysis" in order to select the best optimized scenario considering not only the economical criterion, but also other criteria (technical, social and environmental, for example) (Marc) (dev or user meeting?)
 - Short report on the experience giving paid support on python and oemof (@jnnr, https://github.com/oemof/organisation/issues/45) 
 - RLI mobility team built a wrapper for the rolling horizon approach (simulation with nonlinear constraints is possible) --> could we adapt this approach for heat questions as well?
-- Five years of oemof development: A look back to the very beginnings (talk by @gplssm :point_up_2: contributors welcome!)
+- Five years of oemof development: A look back to the very beginnings (talk by @gplssm / @uvchik :point_up_2: contributors welcome!) -> open the first evening event also to people who will not be at the meeting but anyhow connected to oemof in some way.
 - heat components under development:
-1. for the five components heat grid, heat storage, concentrating solar thermal, solar thermal and compressor heat pump there will be a PR until the developer meeting --> open questions can be discussed --> the plan is to have a first release of the oemof-thermal repository until the end of the year. (session(s) by oemof_heat Team (Beuth/RLI))
-2. other components and functionalities like absorption heat pump, CCGT with additional firing, aquifer and aggregation of decentralized solar thermal plants are under development and could be discussed as well (session(s) by oemof_heat Team (Beuth/RLI))
+  1. for the five components heat grid, heat storage, concentrating solar thermal, solar thermal and compressor heat   pump there will be a PR until the developer meeting --> open questions can be discussed --> the plan is to have a first release of the oemof-thermal repository until the end of the year. (session(s) by oemof_heat Team (Beuth/RLI))
+  2. other components and functionalities like absorption heat pump, CCGT with additional firing, aquifer and aggregation of decentralized solar thermal plants are under development and could be discussed as well (session(s) by oemof_heat Team (Beuth/RLI))
+
 - code organization/code maintenance in TESPy (fwitte)
 - lower the access barriers for new devs in TESPy (fwitte)
-- Windpowerlib - working meeting and next steps & priorities
+- Windpowerlib - working meeting and next steps & priorities -> roadmap (@birgits, @SabineHaas, @uvchik)
+- Discussion: unbundle `oemof` and `solph` to clarify the structure [#639](https://github.com/oemof/oemof/issues/639) (@uvchik).
+- structure of a component and/or an alias/facade (see [#594](https://github.com/oemof/oemof/issues/594))
 
 ## Participants
 1. Martha (RLI)
@@ -79,4 +82,4 @@ Protocols will be collected here [[]]. For each session, one person should be as
 12. [maltefritz](https://github.com/maltefritz) (ZNES)
 13. [ckaldemeyer](https://github.com/ckaldemeyer) (ZNES)
 14. SabineHaas (RLI) (Only Thursday until 03:00 PM and maybe Wednesday)
-15. [@uvchik](https://github.com/uvchik) (Uni Bremen)
+15. [uvchik](https://github.com/uvchik) (Uni Bremen)
