@@ -78,4 +78,4 @@ Protocols will be collected here [[]]. For each session, one person should be as
 11. timroepcke (RLI)
 12. [maltefritz](https://github.com/maltefritz) (ZNES)
 13. [ckaldemeyer](https://github.com/ckaldemeyer) (ZNES)
-14. SabineHaas (RLI)
+14. SabineHaas (RLI) (Only Thursday until 03:00 PM and maybe Wednesday)
