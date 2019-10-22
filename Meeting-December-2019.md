@@ -62,7 +62,7 @@ Protocols will be collected here [[]]. For each session, one person should be as
 2. other components and functionalities like absorption heat pump, CCGT with additional firing, aquifer and aggregation of decentralized solar thermal plants are under development and could be discussed as well (session(s) by oemof_heat Team (Beuth/RLI))
 - code organization/code maintenance in TESPy (fwitte)
 - lower the access barriers for new devs in TESPy (fwitte)
-
+- Windpowerlib - working meeting and next steps & priorities
 
 ## Participants
 1. Martha (RLI)
