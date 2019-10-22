@@ -51,7 +51,7 @@ Protocols will be collected here [[]]. For each session, one person should be as
 
 - finalize models tab on oemof.org
 - come to a conclusion in the oemof foundation discussion: https://github.com/oemof/organisation/issues/44
-- license discussion
+- license discussion (@uvchik: just a report? see [#50](https://github.com/oemof/organisation/issues/50))
 - Scope, capabilities and limits of the [custom component SinkDSM](https://github.com/oemof/oemof/issues/622) (Session by @glssm/@nailend)
 - "postprocess multicriteria analysis" in order to select the best optimized scenario considering not only the economical criterion, but also other criteria (technical, social and environmental, for example) (Marc)
 - Short report on the experience giving paid support on python and oemof (@jnnr, https://github.com/oemof/organisation/issues/45) 
@@ -79,3 +79,4 @@ Protocols will be collected here [[]]. For each session, one person should be as
 12. [maltefritz](https://github.com/maltefritz) (ZNES)
 13. [ckaldemeyer](https://github.com/ckaldemeyer) (ZNES)
 14. SabineHaas (RLI) (Only Thursday until 03:00 PM and maybe Wednesday)
+15. [@uvchik](https://github.com/uvchik) (Uni Bremen)
