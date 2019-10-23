@@ -84,3 +84,4 @@ Protocols will be collected here [[]]. For each session, one person should be as
 13. [ckaldemeyer](https://github.com/ckaldemeyer) (ZNES)
 14. SabineHaas (RLI) (Only Thursday until 03:00 PM and maybe Wednesday)
 15. [uvchik](https://github.com/uvchik) (Uni Bremen)
+16. Jonas Freißmann (ZNES)
