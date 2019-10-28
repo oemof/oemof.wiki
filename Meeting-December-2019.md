@@ -58,7 +58,24 @@ Protocols will be collected here [[]]. For each session, one person should be as
 
  Time | Chair | Topic
 ------|-------|-------
-09:00 | xxx | xxx
+09:00 |  | Plenum discussions
+09:30 || Parallel hands on sessions: Getting "stuff" done - Issue work
+-| | 
+-| | 
+11:30 |  |
+12:00 || Lunch break
+13:00 |  |
+13:30 |  | 
+14:00 |  | 
+15:00 || Coffee Break
+15:15 || Parallel sessions
+-| | 
+-| | 
+-| | 
+18:30 |  | Plenum
+19:00 || Transfer to Dinner (possible Hotel check-in)
+20:00 || Dinner
+
 #### Friday
 
  Time | Chair | Topic
