@@ -92,26 +92,26 @@ Protocols will be collected here [[]]. For each session, one person should be as
 
 ## Detailed description of topics
 
-- Do-a-thon: finalize models tab on oemof.org
-- Decision: come to a conclusion in the oemof foundation discussion: https://github.com/oemof/organisation/issues/44
-- Decision: license discussion (@uvchik: just a report? see [#50](https://github.com/oemof/organisation/issues/50))
-- Presentation: Scope, capabilities and limits of the [custom component SinkDSM](https://github.com/oemof/oemof/issues/622) (Session by @glssm/@nailend)
-- Presentation: "postprocess multicriteria analysis" in order to select the best optimized scenario considering not only the economical criterion, but also other criteria (technical, social and environmental, for example) (Marc) (dev or user meeting?)
-- Presentation: Short report on the experience giving paid support on python and oemof (@jnnr, https://github.com/oemof/organisation/issues/45) 
-- Presentation: RLI mobility team built a wrapper for the rolling horizon approach (simulation with nonlinear constraints is possible) --> could we adapt this approach for heat questions as well?
-- Presentation Five years of oemof development: A look back to the very beginnings (talk by @gplssm / @uvchik :point_up_2: contributors welcome!) -> open the first evening event also to people who will not be at the meeting but anyhow connected to oemof in some way.
-- Presentation: Heat components under development:
+- **Do-a-thon**: finalize models tab on oemof.org
+- **Decision**: come to a conclusion in the oemof foundation discussion: https://github.com/oemof/organisation/issues/44
+- **Decision**: license discussion (@uvchik: just a report? see [#50](https://github.com/oemof/organisation/issues/50))
+- **Presentation**: Scope, capabilities and limits of the [custom component SinkDSM](https://github.com/oemof/oemof/issues/622) (Session by @glssm/@nailend)
+- **Presentation**: "postprocess multicriteria analysis" in order to select the best optimized scenario considering not only the economical criterion, but also other criteria (technical, social and environmental, for example) (Marc) (dev or user meeting?)
+- **Presentation**: Short report on the experience giving paid support on python and oemof (@jnnr, https://github.com/oemof/organisation/issues/45) 
+- **Presentation**: RLI mobility team built a wrapper for the rolling horizon approach (simulation with nonlinear constraints is possible) --> could we adapt this approach for heat questions as well?
+- **Presentation**: Five years of oemof development: A look back to the very beginnings (talk by @gplssm / @uvchik :point_up_2: contributors welcome!) -> open the first evening event also to people who will not be at the meeting but anyhow connected to oemof in some way.
+- **Presentation**: Heat components under development:
   1. for the five components heat grid, heat storage, concentrating solar thermal, solar thermal and compressor heat   pump there will be a PR until the developer meeting --> open questions can be discussed --> the plan is to have a first release of the oemof-thermal repository until the end of the year. (session(s) by oemof_heat Team (Beuth/RLI))
   2. other components and functionalities like absorption heat pump, CCGT with additional firing, aquifer and aggregation of decentralized solar thermal plants are under development and could be discussed as well (session(s) by oemof_heat Team (Beuth/RLI))
 
-- Do-a-thon: code organization/code maintenance in TESPy (fwitte)
-- Do-a-thon: lower the access barriers for new devs in TESPy (fwitte)
-- Do-a-thon: Windpowerlib - working meeting and next steps & priorities -> roadmap (@birgits, @SabineHaas, @uvchik)
-- Discussion: unbundle `oemof` and `solph` to clarify the structure [#639](https://github.com/oemof/oemof/issues/639) (@uvchik).
-- Decision: structure of a component and/or an alias/facade (see [#594](https://github.com/oemof/oemof/issues/594))
-- Decision: Future of oemof.db?
-- Hack-athon: Full review of oemof-solph's Docs. Update, find errors, make a draft for a glossary.
-- Presentation: (tentative) [Poster session](https://github.com/oemof/organisation/issues/46#issuecomment-539419178). We could repeat the poster session to allow attendants to present their modeling with oemof, or we could say that this is something we reserve exclusively for the user meetings.
+- **Do-a-thon**: code organization/code maintenance in TESPy (fwitte)
+- **Do-a-thon**: lower the access barriers for new devs in TESPy (fwitte)
+- **Do-a-thon**: Windpowerlib - working meeting and next steps & priorities -> roadmap (@birgits, @SabineHaas, @uvchik)
+- **Discussion**: unbundle `oemof` and `solph` to clarify the structure [#639](https://github.com/oemof/oemof/issues/639) (@uvchik).
+- **Decision**: structure of a component and/or an alias/facade (see [#594](https://github.com/oemof/oemof/issues/594))
+- **Decision**: Future of oemof.db?
+- **Do-a-thon**: Full review of oemof-solph's Docs. Update, find errors, make a draft for a glossary.
+- **Presentation**: (tentative) [Poster session](https://github.com/oemof/organisation/issues/46#issuecomment-539419178). We could repeat the poster session to allow attendants to present their modeling with oemof, or we could say that this is something we reserve exclusively for the user meetings.
 - Leave some slots open?
 - Time for greeting words of representatives/oemof supporters ?
 - Evening event (Champagne, old pictures etc.)
