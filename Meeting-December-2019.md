@@ -96,7 +96,7 @@ Protocols will be collected here [[]]. For each session, one person should be as
 - Decision: come to a conclusion in the oemof foundation discussion: https://github.com/oemof/organisation/issues/44
 - Decision: license discussion (@uvchik: just a report? see [#50](https://github.com/oemof/organisation/issues/50))
 - Presentation: Scope, capabilities and limits of the [custom component SinkDSM](https://github.com/oemof/oemof/issues/622) (Session by @glssm/@nailend)
-- "postprocess multicriteria analysis" in order to select the best optimized scenario considering not only the economical criterion, but also other criteria (technical, social and environmental, for example) (Marc) (dev or user meeting?)
+- Presentation: "postprocess multicriteria analysis" in order to select the best optimized scenario considering not only the economical criterion, but also other criteria (technical, social and environmental, for example) (Marc) (dev or user meeting?)
 - Presentation: Short report on the experience giving paid support on python and oemof (@jnnr, https://github.com/oemof/organisation/issues/45) 
 - Presentation: RLI mobility team built a wrapper for the rolling horizon approach (simulation with nonlinear constraints is possible) --> could we adapt this approach for heat questions as well?
 - Presentation Five years of oemof development: A look back to the very beginnings (talk by @gplssm / @uvchik :point_up_2: contributors welcome!) -> open the first evening event also to people who will not be at the meeting but anyhow connected to oemof in some way.
