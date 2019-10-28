@@ -55,38 +55,38 @@ Protocols will be collected here [[]]. For each session, one person should be as
 
 #### Thursday
 
- Time | Chair | Topic
-------|-------|-------
-09:00 |  | Plenum discussions
-09:30 || Parallel hands on sessions: Getting "stuff" done - Issue work
--| | 
--| | 
-11:30 |  |
-12:00 || Lunch break
-13:00 |  |
-13:30 |  | 
-14:00 |  | 
-15:00 || Coffee Break
-15:15 || Parallel sessions
--| | 
--| | 
--| | 
-18:30 |  | Plenum
-19:00 || Transfer to Dinner
-20:00 || Dinner
+ Time | Chair | Type | Topic
+------|-------|-------|-------
+09:00 ||  | Plenum discussions
+09:30 ||| Parallel hands on sessions: Getting "stuff" done - Issue work
+-| | |
+-| | |
+11:30 ||  |
+12:00 ||| Lunch break
+13:00 | | |
+13:30 |  || 
+14:00 |  || 
+15:00 ||| Coffee Break
+15:15 ||| Parallel sessions
+-| || 
+-| || 
+-| || 
+18:30 | | | Plenum
+19:00 ||| Transfer to Dinner
+20:00 ||| Dinner
 
 #### Friday
 
- Time | Chair | Topic
-------|-------|-------
-09:00| | Morning briefing
-09:15|| Parallel Session
--| |
--| |
-10:15||Coffee Break
-10:30| | 
-11:30| | [Recap and lessons learned](#lessons-learned-feedback)
-12:00|| End
+ Time | Chair | Type | Topic
+------|-------|-------|-------
+09:00| || Morning briefing
+09:15||| Parallel Session
+-| ||
+-| ||
+10:15|||Coffee Break
+10:30| || 
+11:30| || [Recap and lessons learned](#lessons-learned-feedback)
+12:00||| End
 
 
 ## Detailed description of topics
