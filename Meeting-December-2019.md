@@ -33,25 +33,25 @@ Protocols will be collected here [[]]. For each session, one person should be as
 
 #### Wednesday
 
- Time | Chair | Topic
-------|-------|-------
-13:00 |  | Welcome and recap of previous meeting(s)
-13:45 |  | Presentation of and (possible) amendments to the agenda
-14:00 |  | 
-14:30 | | Parallel sessions
--|  | 
--|  | 
--|  | 
-15:30 || Coffee Break
-15:45 || Parallel sessions
--|  | 
--|  | 
--|  | 
-16:45 || Coffee Break
-17:00 |  | Plenum: Presentation and decision making
-18:00 |  | 
-19:00 || Transfer to Dinner (possible Hotel check-in)
-20:00 || Dinner
+ Time | Chair | Type |Topic
+------|-------|-------|------
+13:00 |  || Welcome and recap of previous meeting(s)
+13:45 |  || Presentation of and (possible) amendments to the agenda
+14:00 |  || 
+14:30 | || Parallel sessions
+-|  || 
+-|  ||
+-|  || 
+15:30 ||| Coffee Break
+15:45 ||| Parallel sessions
+-|  || 
+-|  || 
+-|  ||
+16:45 ||| Coffee Break
+17:00 ||  | Plenum: Presentation and decision making
+18:00 ||  | 
+19:00 ||| Transfer to Dinner (possible Hotel check-in)
+20:00 ||| Dinner
 
 #### Thursday
 
