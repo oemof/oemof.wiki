@@ -80,7 +80,14 @@ Protocols will be collected here [[]]. For each session, one person should be as
 
  Time | Chair | Topic
 ------|-------|-------
-09:00|xxx| xxx
+09:00| | Morning briefing
+09:15|| Parallel Session
+-| |
+-| |
+10:15||Coffee Break
+10:30| | 
+11:30| | [Recap and lessons learned](#lessons-learned-feedback)
+12:00|| End
 
 
 ## Detailed description of topics
