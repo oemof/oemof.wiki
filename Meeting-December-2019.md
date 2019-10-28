@@ -54,6 +54,7 @@ Protocols will be collected here [[]]. For each session, one person should be as
 - **Decision**: Future of oemof.db?
 - **Do-a-thon**: Full review of oemof-solph's (and tespy's?) Docs. Update, find errors, make a draft for a glossary.
 - **Presentation**: (tentative) [Poster session](https://github.com/oemof/organisation/issues/46#issuecomment-539419178). We could repeat the poster session to allow attendants to present their modeling with oemof, or we could say that this is something we reserve exclusively for the user meetings.
+- Custom DSM component
 - Leave some slots open?
 - Time for greeting words of representatives/oemof supporters ?
 - Evening event (Champagne, old pictures etc.)
