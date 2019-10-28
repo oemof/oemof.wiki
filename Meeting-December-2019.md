@@ -52,7 +52,7 @@ Protocols will be collected here [[]]. For each session, one person should be as
 - **Discussion**: unbundle `oemof` and `solph` to clarify the structure [#639](https://github.com/oemof/oemof/issues/639) (@uvchik).
 - **Decision**: structure of a component and/or an alias/facade (see [#594](https://github.com/oemof/oemof/issues/594))
 - **Decision**: Future of oemof.db?
-- **Do-a-thon**: Full review of oemof-solph's Docs. Update, find errors, make a draft for a glossary.
+- **Do-a-thon**: Full review of oemof-solph's (and tespy's?) Docs. Update, find errors, make a draft for a glossary.
 - **Presentation**: (tentative) [Poster session](https://github.com/oemof/organisation/issues/46#issuecomment-539419178). We could repeat the poster session to allow attendants to present their modeling with oemof, or we could say that this is something we reserve exclusively for the user meetings.
 - Leave some slots open?
 - Time for greeting words of representatives/oemof supporters ?
