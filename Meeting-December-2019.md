@@ -68,6 +68,7 @@ Protocols will be collected here [[]]. For each session, one person should be as
 - structure of a component and/or an alias/facade (see [#594](https://github.com/oemof/oemof/issues/594))
 - Future of oemof.db?
 - Hack-athon proposal: Full review of oemof-solph's Docs. Update, find errors, make a draft for a glossary.
+- (tentative) [Poster session](https://github.com/oemof/organisation/issues/46#issuecomment-539419178). We could repeat the poster session to allow attendants to present their modeling with oemof, or we could say that this is something we reserve exclusively for the user meetings.
 
 ## Participants
 1. Martha (RLI)
