@@ -85,3 +85,8 @@ Protocols will be collected here [[]]. For each session, one person should be as
 14. SabineHaas (RLI) (Only Thursday until 03:00 PM and maybe Wednesday)
 15. [uvchik](https://github.com/uvchik) (Uni Bremen)
 16. Jonas Freißmann (ZNES)
+17. jokechems (TU Berlin)
+18. Yannick M. (TU Berlin)
+19. Laura W. (RLI)
+20. 
+21. 
