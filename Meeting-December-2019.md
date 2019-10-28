@@ -100,7 +100,7 @@ Protocols will be collected here [[]]. For each session, one person should be as
 - **Presentation**: Short report on the experience giving paid support on python and oemof (@jnnr, https://github.com/oemof/organisation/issues/45) 
 - **Presentation**: RLI mobility team built a wrapper for the rolling horizon approach (simulation with nonlinear constraints is possible) --> could we adapt this approach for heat questions as well?
 - **Presentation**: Five years of oemof development: A look back to the very beginnings (talk by @gplssm / @uvchik :point_up_2: contributors welcome!) -> open the first evening event also to people who will not be at the meeting but anyhow connected to oemof in some way.
-- **Presentation**: Heat components under development:
+- **Presentation/Discussion**: Heat components under development:
   1. for the five components heat grid, heat storage, concentrating solar thermal, solar thermal and compressor heat   pump there will be a PR until the developer meeting --> open questions can be discussed --> the plan is to have a first release of the oemof-thermal repository until the end of the year. (session(s) by oemof_heat Team (Beuth/RLI))
   2. other components and functionalities like absorption heat pump, CCGT with additional firing, aquifer and aggregation of decentralized solar thermal plants are under development and could be discussed as well (session(s) by oemof_heat Team (Beuth/RLI))
 
