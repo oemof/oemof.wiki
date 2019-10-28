@@ -73,7 +73,7 @@ Protocols will be collected here [[]]. For each session, one person should be as
 -| | 
 -| | 
 18:30 |  | Plenum
-19:00 || Transfer to Dinner (possible Hotel check-in)
+19:00 || Transfer to Dinner
 20:00 || Dinner
 
 #### Friday
