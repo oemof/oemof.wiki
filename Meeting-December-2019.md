@@ -60,10 +60,14 @@ _10:30_ |_Coffee Break_| -     |
  a)     |TESPy future maintenance|      | Do
  b)     |Time Series Agglomeration (tsam) and Clustering|      | P
  c)     |oemof.db|      | Do
-_15:00_ |_Coffee Break_| -     | 
-15:30   |Plenary |      |
+_12:30_ |_Lunch_| -     | 
+13:45   |Plenary |      |
  .     |Issue Auction|      | P/talk
  .     |Pending Issues Do-a-Thon|      | Do
+_15:00_ |_Coffee Break_| -     | 
+15:30   |Plenary |      |
+ .     |Experiences with paid Support| jnnr | P
+ .     |oemof-foundation|      | Do/talk
 _16:30_ |_Small Break_| -     | 
 16:45   |Parallel Sessions |      |
  a)     |TESPy Heat Components|      |
