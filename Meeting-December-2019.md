@@ -59,7 +59,7 @@ tba     |Dinner||
 _10:30_ |_Coffee Break_| -     | 
 11:00   |Parallel Sessions |      |
  a)     |TESPy future maintenance|      | Do
- b)     |Time Series Agglomeration (tsam) and Clustering|      | P
+ b)     |Time Series Aggregation (tsam) and Clustering|      | P
  c)     |oemof.db|      | Do
 12:10   |3x Report from the Sessions|      |
 _12:30_ |_Lunch_| -     | 
