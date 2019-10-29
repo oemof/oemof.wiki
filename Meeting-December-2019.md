@@ -46,6 +46,31 @@ _15:00_ |_Coffee Break_| -     |
 tba     |Transfer to Dinner (possible Hotel check-in)|| 
 tba     |Dinner||
 
+#### Thursday
+
+ Time   | Topic | Chair | Type  
+------  |-------|-------|------
+09:00   |Morning Briefing  |      | P
+09:10   |Parallel Sessions |      |
+ a)     |WindpowerLib      |      | Do
+ b)     |Postprocess Multiciteria Analysis|      | P
+ c)     |Solph/TESPy docs review|      | Do
+_10:30_ |_Coffee Break_| -     | 
+11:00   |Parallel Sessions |      |
+ a)     |TESPy future maintenance|      | Do
+ b)     |Time Series Agglomeration (tsam) and Clustering|      | P
+ c)     |oemof.db|      | Do
+_15:00_ |_Coffee Break_| -     | 
+15:30   |Plenary |      |
+ .     |Issue Auction|      | P/talk
+ .     |Pending Issues Do-a-Thon|      | Do
+_16:30_ |_Small Break_| -     | 
+16:45   |Parallel Sessions |      |
+ a)     |TESPy Heat Components|      |
+ b)     |Rolling Horizon|      | P
+ c)     |unbundle oemof and solph|      | Do
+_18:00_ |_Dinner_ |      | Food
+
 ## Detailed description of topics
 
 - **Do-a-thon**: finalize models tab on oemof.org
