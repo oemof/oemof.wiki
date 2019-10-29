@@ -89,6 +89,7 @@ _18:00_ |Transfer to _Dinner_ |      | Food
  a)     |oemof-thermal     |      | P
  b)     |Models tab on oemof.org|      | Do
  c)     |Demand Site Management (DSM)|      | P
+ d)     |open time for additional session|      | 
 10:10   |3x Report from the Sessions|      |
 _10:30_ |_Coffee Break_| -     | 
 11:00   |Recap, Feedback and Lessons Learned|      |
