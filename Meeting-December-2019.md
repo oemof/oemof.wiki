@@ -55,13 +55,15 @@ tba     |Dinner||
  a)     |WindpowerLib      |      | Do
  b)     |Postprocess Multiciteria Analysis|      | P
  c)     |Solph/TESPy docs review|      | Do
+ d)     |open time for additional session|      | 
 10:10   |3x Report from the Sessions|      |
 _10:30_ |_Coffee Break_| -     | 
 11:00   |Parallel Sessions |      |
  a)     |TESPy future maintenance|      | Do
  b)     |Time Series Aggregation (tsam) and Clustering|      | P
  c)     |oemof.db|      | Do
-12:10   |3x Report from the Sessions|      |
+ d)     |Facades|      | talk
+12:10   |4x Report from the Sessions|      |
 _12:30_ |_Lunch_| -     | 
 13:45   |Plenary |      |
  .     |Issue Auction|      | P/talk
@@ -75,6 +77,7 @@ _16:30_ |_Small Break_| -     |
  a)     |TESPy Heat Components|      |
  b)     |Rolling Horizon|      | P
  c)     |unbundle oemof and solph|      | Do
+ d)     |open time for additional session|      | 
 17:40   |3x Report from the Sessions|      |
 _18:00_ |_Dinner_ |      | Food
 
