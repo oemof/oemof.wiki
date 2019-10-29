@@ -35,16 +35,16 @@ For each session, one person should be assigned that writes a protocol. Protocol
 
 #### Wednesday
 
- Time | Chair | Type  |Topic
+ Time | Topic | Chair | Type  
 ------|-------|-------|------
-13:00 |       |       | Arrival and Welcome
-13:20 |       |       | Presentation of the agenda
-13:40 |       |       | New License
-14:00 |       |       | Poster Session
-15:00 |  -    | -     | _Coffee Break_
-15:30 |Uwe, Guido | P | Looking back on 5 yrs of oemof development
-tba ||| Transfer to Dinner (possible Hotel check-in)
-tba ||| Dinner
+13:00   |Arrival and Welcome|       | 
+13:20   |Presentation of the agenda |       |
+13:40   |New License|       | 
+14:00   |Poster Session|       | P/Talk
+_15:00_ |_Coffee Break_| -     | 
+15:30   |Looking back on 5 yrs of oemof development|Uwe, Guido | P 
+tba     |Transfer to Dinner (possible Hotel check-in)|| 
+tba     |Dinner||
 
 ## Detailed description of topics
 
