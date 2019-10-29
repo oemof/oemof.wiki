@@ -71,6 +71,19 @@ _16:30_ |_Small Break_| -     |
  c)     |unbundle oemof and solph|      | Do
 _18:00_ |_Dinner_ |      | Food
 
+#### Friday
+
+ Time   | Topic | Chair | Type  
+------  |-------|-------|------
+09:00   |Parallel Sessions |      |
+ a)     |oemof-thermal     |      | P
+ b)     |Models tab on oemof.org|      | Do
+ c)     |Demand Site Management (DSM)|      | P
+_10:30_ |_Coffee Break_| -     | 
+11:00   |Recap, Feedback and Lessons Learned|      |
+_12:30_  |_End of Dev Meeting 2019_|      |
+
+
 ## Detailed description of topics
 
 - **Do-a-thon**: finalize models tab on oemof.org
