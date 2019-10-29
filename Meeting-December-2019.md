@@ -55,7 +55,7 @@ For each session, one person should be assigned that writes a protocol. Protocol
 - Leave some slots open?
 - Time for greeting words of representatives/oemof supporters ?
 - Evening event (Champagne, old pictures etc.)
-
+- **Discussion**: where/how to save custom/commonly used parameter sets for tespy component characteristics?
 
 
 ## Participants
