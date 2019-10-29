@@ -77,6 +77,6 @@ For each session, one person should be assigned that writes a protocol. Protocol
 16. Jonas Freißmann (ZNES)
 17. jokechems (TU Berlin)
 18. Yannick M. (TU Berlin)
-19. Laura W. (RLI)
+19. LauWien (RLI)
 20. 
 21. 
