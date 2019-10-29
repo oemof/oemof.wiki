@@ -85,7 +85,8 @@ _18:00_ |Transfer to _Dinner_ |      | Food
 
  Time   | Topic | Chair | Type  
 ------  |-------|-------|------
-09:00   |Parallel Sessions |      |
+09:00   |Morning Briefing  |      | P
+09:05   |Parallel Sessions |      |
  a)     |oemof-thermal     |      | P
  b)     |Models tab on oemof.org|      | Do
  c)     |Demand Site Management (DSM)|      | P
