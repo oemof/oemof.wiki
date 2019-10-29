@@ -1,6 +1,6 @@
 ## Date
 
-The meeting will take place in Berlin in December 2019, starting on Wednesday 04.12.2019 at about noon and ending on Friday, 06.12.2019 also about noon.
+The meeting will take place in Berlin in December 2019, starting on Wednesday (04.12.2019) at 13:00h and ending on Friday (06.12.2019) at 12:30h.
 
 ## Venue
 
@@ -28,6 +28,23 @@ The agenda will be finalized in the end of October.
 For each session, one person should be assigned that writes a protocol. Protocols will be collected here [[]]. 
 
 ### Timetable
+
+**P**: Presentation/Input
+**Do**: Do-a-thon/Hands-On-Session
+**Talk**: Discussion
+
+#### Wednesday
+
+ Time | Chair | Type  |Topic
+------|-------|-------|------
+13:00 |       |       | Arrival and Welcome
+13:20 |       |       | Presentation of the agenda
+13:40 |       |       | New License
+14:00 |       |       | Poster Session
+15:00 |  -    | -     | _Coffee Break_
+15:30 |Uwe, Guido | P | Looking back on 5 yrs of oemof development
+tba ||| Transfer to Dinner (possible Hotel check-in)
+tba ||| Dinner
 
 ## Detailed description of topics
 
