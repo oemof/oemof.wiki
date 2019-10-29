@@ -79,7 +79,7 @@ _16:30_ |_Small Break_| -     |
  c)     |unbundle oemof and solph|      | Do
  d)     |open time for additional session|      | 
 17:40   |3x Report from the Sessions|      |
-_18:00_ |_Dinner_ |      | Food
+_18:00_ |Transfer to _Dinner_ |      | Food
 
 #### Friday
 
