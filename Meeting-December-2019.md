@@ -23,11 +23,9 @@ If you want to register or have topics to add please contact us at https://githu
 
 ## Agenda
 
-Topics are to be collected in the next point. The agenda will be finalized in the end of October. 
+The agenda will be finalized in the end of October. 
 
-We are going to have a WebConf to structure and finalize the agenda. If you want to be involved, please write your name to the doodle: https://dudle.inf.tu-dresden.de/mxN07JImcw/
-
-Protocols will be collected here [[]]. For each session, one person should be assigned that writes a protocol.
+For each session, one person should be assigned that writes a protocol. Protocols will be collected here [[]]. 
 
 ### Timetable
 
