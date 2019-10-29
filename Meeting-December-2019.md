@@ -55,11 +55,13 @@ tba     |Dinner||
  a)     |WindpowerLib      |      | Do
  b)     |Postprocess Multiciteria Analysis|      | P
  c)     |Solph/TESPy docs review|      | Do
+10:10   |3x Report from the Sessions|      |
 _10:30_ |_Coffee Break_| -     | 
 11:00   |Parallel Sessions |      |
  a)     |TESPy future maintenance|      | Do
  b)     |Time Series Agglomeration (tsam) and Clustering|      | P
  c)     |oemof.db|      | Do
+12:10   |3x Report from the Sessions|      |
 _12:30_ |_Lunch_| -     | 
 13:45   |Plenary |      |
  .     |Issue Auction|      | P/talk
@@ -73,6 +75,7 @@ _16:30_ |_Small Break_| -     |
  a)     |TESPy Heat Components|      |
  b)     |Rolling Horizon|      | P
  c)     |unbundle oemof and solph|      | Do
+17:40   |3x Report from the Sessions|      |
 _18:00_ |_Dinner_ |      | Food
 
 #### Friday
@@ -83,6 +86,7 @@ _18:00_ |_Dinner_ |      | Food
  a)     |oemof-thermal     |      | P
  b)     |Models tab on oemof.org|      | Do
  c)     |Demand Site Management (DSM)|      | P
+10:10   |3x Report from the Sessions|      |
 _10:30_ |_Coffee Break_| -     | 
 11:00   |Recap, Feedback and Lessons Learned|      |
 _12:30_  |_End of Dev Meeting 2019_|      |
