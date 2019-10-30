@@ -61,7 +61,7 @@ _10:30_ |_Coffee Break_| -     |
 11:00   |Parallel Sessions |      |
  a)     |TESPy future maintenance|      | Do
  b)     |Time Series Aggregation (tsam) and Clustering|      | P
- c)     |oemof.db|      | Do
+ c)     |unbundle oemof and solph|      | Do
  d)     |Facades|      | talk
 12:10   |4x Report from the Sessions|      |
 _12:30_ |_Lunch_| -     | 
@@ -76,7 +76,7 @@ _16:30_ |_Small Break_| -     |
 16:45   |Parallel Sessions |      |
  a)     |TESPy Heat Components|      |
  b)     |Rolling Horizon|      | P
- c)     |unbundle oemof and solph|      | Do
+ c)     |oemof.db|      | Do
  d)     |open time for additional session|      | 
 17:40   |3x Report from the Sessions|      |
 _18:00_ |Transfer to _Dinner_ |      | Food
