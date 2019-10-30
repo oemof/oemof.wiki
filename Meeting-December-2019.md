@@ -125,6 +125,11 @@ _12:30_  |_End of Dev Meeting 2019_|      |
 - Evening event (Champagne, old pictures etc.)
 - **Discussion**: where/how to save custom/commonly used parameter sets for tespy component characteristics?
 
+## Posters
+
+*
+*
+*
 
 ## Participants
 1. Martha (RLI)
