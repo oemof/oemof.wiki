@@ -127,7 +127,7 @@ _12:30_  |_End of Dev Meeting 2019_|      |
 
 ## Posters
 
-there is space for 10 posters
+There is space for 10 posters
 
 *
 *
