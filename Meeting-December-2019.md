@@ -155,3 +155,4 @@ There is space for 10 posters
 19. LauWien (RLI)
 20. [busiing](https://github.com/busiing) (OFFIS)
 21. Pyosch
+22. Zakia (RLI) for some sessions
