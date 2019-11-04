@@ -129,7 +129,7 @@ _12:30_  |_End of Dev Meeting 2019_|      |
 
 There is space for 10 posters
 
-*
+* Johannes Kochems - Modelling issues around the ER fundamental power market model
 *
 *
 
