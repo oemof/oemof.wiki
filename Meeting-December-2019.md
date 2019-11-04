@@ -52,7 +52,7 @@ tba     |Dinner||
 09:10   |Parallel Sessions |      |
  a)     |WindpowerLib      |      | Do
  b)     |Postprocess Multiciteria Analysis|      | P
- c)     |Solph/TESPy docs review|      | Do
+ c)     |Solph/TESPy docs review| @jnnr     | Do
  d)     |open time for additional session|      | 
 10:10   |3x Report from the Sessions|      |
 _10:30_ |_Coffee Break_| -     | 
@@ -115,7 +115,12 @@ _12:30_  |_End of Dev Meeting 2019_|      |
 - **Discussion**: unbundle `oemof` and `solph` to clarify the structure [#639](https://github.com/oemof/oemof/issues/639) (@uvchik).
 - **Decision**: structure of a component and/or an alias/facade (see [#594](https://github.com/oemof/oemof/issues/594))
 - **Decision**: Future of oemof.db?
-- **Do-a-thon**: Full review of oemof-solph's (and tespy's?) Docs. Update, find errors, make a draft for a glossary.
+- **Solph/TESPy docs review (Do-a-thon)**: Full review of oemof-solph's (and tespy's?) docs. We want to 
+1. Check for a consistant structure,
+2. update old information, repair broken links, 
+3. fix errors,
+4. fill a glossary.
+
 - **Presentation**: (tentative) [Poster session](https://github.com/oemof/organisation/issues/46#issuecomment-539419178). We could repeat the poster session to allow attendants to present their modeling with oemof, or we could say that this is something we reserve exclusively for the user meetings.
 - Custom DSM component
 - Leave some slots open?
