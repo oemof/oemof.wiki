@@ -19,11 +19,9 @@ The Beuth Hochschule für Technik in Berlin will be our host for the next oemof 
 
 https://oemof.org/2019/09/11/oemof-turns-5-anniversary-developer-meeting-in-december-2019/
 
-If you want to register or have topics to add please contact us at https://github.com/oemof/organisation/issues/46 or via email (caroline.moeller@rl-institut.de). We will develop the agenda based on your input.
+If you want to register or have topics to add please contact us at https://github.com/oemof/organisation/issues/46 or via email (caroline.moeller@rl-institut.de).
 
 ## Agenda
-
-The agenda will be finalized in the end of October. 
 
 For each session, one person should be assigned that writes a protocol. Protocols will be collected here [[]]. 
 
