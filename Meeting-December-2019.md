@@ -85,7 +85,7 @@ _18:00_ |Transfer to _Dinner_ |      | Food
 ------  |-------|-------|------
 09:00   |Morning Briefing  |      | P
 09:05   |Parallel Sessions |      |
- a)     |oemof-thermal     |      | P
+ a)     |oemof-thermal     |  jnnr    | P
  b)     |Models tab on oemof.org|      | Do
  c)     |Demand Site Management (DSM)| Guido, Johannes, Julian  | P
  d)     |open time for additional session|      | 
