@@ -51,7 +51,7 @@ tba     |Dinner||
 09:00   |Morning Briefing  |      | P
 09:10   |Parallel Sessions |      |
  a)     |WindpowerLib      |      | Do
- b)     |Postprocess Multiciteria Analysis|      | P
+ b)     |Postprocess Multiciteria Analysis|  sarah  | P
  c)     |Solph/TESPy docs review| @jnnr     | Do
  d)     |open time for additional session|      | 
 10:10   |3x Report from the Sessions|      |
@@ -87,7 +87,7 @@ _18:00_ |Transfer to _Dinner_ |      | Food
 09:05   |Parallel Sessions |      |
  a)     |oemof-thermal     |      | P
  b)     |Models tab on oemof.org|      | Do
- c)     |Demand Site Management (DSM)|      | P
+ c)     |Demand Site Management (DSM)| Guido, Johannes, Julian  | P
  d)     |open time for additional session|      | 
 10:10   |3x Report from the Sessions|      |
 _10:30_ |_Coffee Break_| -     | 
