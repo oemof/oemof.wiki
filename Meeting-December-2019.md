@@ -52,7 +52,7 @@ tba     |Dinner||
 09:10   |Parallel Sessions |      |
  a)     |WindpowerLib      |      | Do
  b)     |Postprocess Multiciteria Analysis|  sarah  | P
- c)     |Solph/TESPy docs review| @jnnr     | Do
+ c)     |Solph/TESPy docs review| @jnnr @fwitte    | Do
  d)     |open time for additional session|      | 
 10:10   |3x Report from the Sessions|      |
 _10:30_ |_Coffee Break_| -     | 
