@@ -74,7 +74,7 @@ _16:30_ |_Small Break_| -     |
 16:45   |Parallel Sessions |      |
  a)     |TESPy Heat Components|      |
  b)     |Rolling Horizon| timroepcke, lauwien | P
- c)     |oemof.db|      | Do
+ c)     |oemof.db| @uvchik, @gplssm | Do
  d)     |open time for additional session|      | 
 17:40   |3x Report from the Sessions|      |
 _18:00_ |Transfer to _Dinner_ |      | Food
