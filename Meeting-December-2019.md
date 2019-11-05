@@ -156,3 +156,4 @@ There is space for 10 posters
 20. [busiing](https://github.com/busiing) (OFFIS)
 21. Pyosch
 22. Zakia (RLI) for some sessions
+23. mahendrark (RLI)
