@@ -51,7 +51,7 @@ tba     |Dinner||
 09:00   |Morning Briefing  |      | P
 09:10   |Parallel Sessions |      |
  a)     |WindpowerLib      | @birgits @sabineHaas, @uvchik | Do
- b)     |Postprocess Multiciteria Analysis|  sarah  | P
+ b)     |Postprocess Multiciteria Analysis|  marc  | P
  c)     |Solph/TESPy docs review| @jnnr @fwitte    | Do
  d)     |open time for additional session|      | 
 10:10   |3x Report from the Sessions|      |
@@ -73,7 +73,7 @@ _15:00_ |_Coffee Break_| -     |
 _16:30_ |_Small Break_| -     | 
 16:45   |Parallel Sessions |      |
  a)     |TESPy Heat Components|      |
- b)     |Rolling Horizon| timroepcke, lauwien | P
+ b)     |Rolling Horizon| timroepcke, lauwien, @srhbrnds | P
  c)     |oemof.db| @uvchik, @gplssm | Do
  d)     |open time for additional session|      | 
 17:40   |3x Report from the Sessions|      |
