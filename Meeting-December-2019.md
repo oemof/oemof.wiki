@@ -157,3 +157,4 @@ There is space for 10 posters
 21. Pyosch
 22. Zakia (RLI) for some sessions
 23. mahendrark (RLI)
+24. Elias T. (RLI/TU Berlin)(for time series aggregation session)
