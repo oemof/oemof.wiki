@@ -57,7 +57,7 @@ tba     |Dinner||
 10:10   |3x Report from the Sessions|      |
 _10:30_ |_Coffee Break_| -     | 
 11:00   |Parallel Sessions |      |
- a)     |TESPy future maintenance|      | Do
+ a)     |TESPy future maintenance| @fwitte | P/Talk
  b)     |Time Series Aggregation (tsam) and Clustering| @jakobwo | P
  c)     |unbundle oemof and solph| @uvchik | Do
  d)     |Facades|      | talk
