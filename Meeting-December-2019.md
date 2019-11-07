@@ -72,7 +72,7 @@ _15:00_ |_Coffee Break_| -     |
  .     |oemof-foundation|      | Do/talk
 _16:30_ |_Small Break_| -     | 
 16:45   |Parallel Sessions |      |
- a)     |TESPy solph interface|@fwitte|
+ a)     |Interface TESPy <-> solph|@fwitte|
  b)     |Rolling Horizon| timroepcke, lauwien, @srhbrnds | P
  c)     |oemof.db| @uvchik, @gplssm | Do
  d)     |open time for additional session|      | 
