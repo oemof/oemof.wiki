@@ -109,8 +109,8 @@ _12:30_  |_End of Dev Meeting 2019_|      |
   1. for the five components heat grid, heat storage, concentrating solar thermal, solar thermal and compressor heat   pump there will be a PR until the developer meeting --> open questions can be discussed --> the plan is to have a first release of the oemof-thermal repository until the end of the year. (session(s) by oemof_heat Team (Beuth/RLI))
   2. other components and functionalities like absorption heat pump, CCGT with additional firing and aggregation of decentralized solar thermal plants are under development and could be discussed as well (session(s) by oemof_heat Team (Beuth/RLI))
 
-- **Do-a-thon**: code organization/code maintenance in TESPy (fwitte)
-- **Do-a-thon**: lower the access barriers for new devs in TESPy (fwitte)
+- **Do-a-thon**: integrated model using TESPy and solph (fwitte)
+- **Talk/Discussion**: (TESPy)Code maintenance and organisation: How to split up larger modules, naming conventions for modules/classes/methods/... and where to put helpful data, which are not necessarily part of the software (fwitte)
 - **Do-a-thon**: Windpowerlib - working meeting and next steps & priorities -> roadmap (@birgits, @SabineHaas, @uvchik)
 - **Discussion**: unbundle `oemof` and `solph` to clarify the structure [#639](https://github.com/oemof/oemof/issues/639) (@uvchik).
 - **Decision**: structure of a component and/or an alias/facade (see [#594](https://github.com/oemof/oemof/issues/594))
