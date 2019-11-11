@@ -166,4 +166,4 @@ There is space for 10 posters
 24. Elias T. (RLI/TU Berlin)(for time series aggregation session)
 25. sbruche (for time series aggregation session)
 26. mathias-ke
-27. @gnn
+27. gnn
