@@ -167,3 +167,4 @@ There is space for 10 posters
 25. sbruche (for time series aggregation session)
 26. mathias-ke
 27. gnn
+28. [joroeder](https://github.com/joroeder) (Uni Bremen)
