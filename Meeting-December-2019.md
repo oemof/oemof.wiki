@@ -94,7 +94,7 @@ _18:00_ |Transfer to _Dinner_ |      | Food
  a)     |oemof-thermal     |  jnnr    | P
  b)     |Models tab on oemof.org|  @Steffen  | Do
  c)     |Demand Site Management (DSM)| Guido, Johannes, Julian  | P
- d)     |feedinlib|   @birgits   | 
+ d)     |feedinlib|   @birgits @gnn   | 
 10:10   |3x Report from the Sessions|      |
 _10:30_ |_Coffee Break_| -     | 
 11:00   |Recap, Feedback and Lessons Learned|      |
@@ -165,3 +165,4 @@ There is space for 10 posters
 23. mahendrark (RLI)
 24. Elias T. (RLI/TU Berlin)(for time series aggregation session)
 25. sbruche (for time series aggregation session)
+26. @gnn
