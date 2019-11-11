@@ -40,7 +40,13 @@ For each session, one person should be assigned that writes a protocol. Protocol
 13:40   |New License|       | 
 14:00   |Poster Session|       | P/Talk
 _15:00_ |_Coffee Break_| -     | 
-15:30   |Looking back on 5 yrs of oemof development|Uwe, Guido | P 
+15:30   |Parallel Sessions |      |
+ a)     |District heating modeling| @jnnr |
+ b)     |open time for additional session| |
+ c)     |open time for additional session| |
+ d)     |open time for additional session| |
+16:40   |2x Report from the Sessions|      |
+17:00   |Looking back on 5 yrs of oemof development|Uwe, Guido | P 
 tba     |Transfer to Dinner (possible Hotel check-in)|| 
 tba     |Dinner||
 
@@ -88,7 +94,7 @@ _18:00_ |Transfer to _Dinner_ |      | Food
  a)     |oemof-thermal     |  jnnr    | P
  b)     |Models tab on oemof.org|  @Steffen  | Do
  c)     |Demand Site Management (DSM)| Guido, Johannes, Julian  | P
- d)     |open time for additional session|      | 
+ d)     |feedinlib|   @birgits   | 
 10:10   |3x Report from the Sessions|      |
 _10:30_ |_Coffee Break_| -     | 
 11:00   |Recap, Feedback and Lessons Learned|      |
