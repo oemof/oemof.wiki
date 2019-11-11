@@ -168,3 +168,4 @@ There is space for 10 posters
 26. mathias-ke
 27. gnn
 28. [joroeder](https://github.com/joroeder) (Uni Bremen)
+29. David Beier (Uni Bremen)
