@@ -47,8 +47,8 @@ _15:00_ |_Coffee Break_| -     |
  d)     |open time for additional session| |
 16:40   |2x Report from the Sessions|      |
 17:00   |Looking back on 5 yrs of oemof development|Uwe, Guido | P 
-tba     |Transfer to Dinner (possible Hotel check-in)|| 
-tba     |Dinner||
+18:30     |Transfer to Dinner (possible Hotel check-in)|| 
+19:30     |Dinner||
 
 #### Thursday
 
