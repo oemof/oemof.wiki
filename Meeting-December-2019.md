@@ -23,7 +23,7 @@ If you want to register or have topics to add please contact us at https://githu
 
 ## Agenda
 
-For each session, one person should be assigned that writes a protocol. Protocols will be collected here [[]]. 
+For each session, one person should be assigned that writes a protocol. Protocols will be collected here: https://etherpad.wikimedia.org/p/oemof_dev_meeting_dec_2019 
 
 ### Timetable
 
