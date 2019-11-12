@@ -38,7 +38,8 @@ For each session, one person should be assigned that writes a protocol. Protocol
 13:00   |Arrival and Welcome|       | 
 13:20   |Presentation of the agenda |       |
 13:40   |New License|       | 
-14:00   |Poster Session|       | P/Talk
+14:00   |Report from the packages|  @uvchik    | P
+14:30   |Poster Session|       | P/Talk
 _15:00_ |_Coffee Break_| -     | 
 15:30   |Parallel Sessions |      |
  a)     |District heating modeling| @jnnr |
