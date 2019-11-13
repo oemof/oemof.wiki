@@ -66,7 +66,7 @@ _10:30_ |_Coffee Break_| -     |
 11:00   |Parallel Sessions |      |
  a)     |Code maintenance and organisation (example: TESPy)| @fwitte | P/Talk
  b)     |Time Series Aggregation (tsam) and Clustering| @jakobwo | P
- c)     |unbundle oemof and solph| @uvchik | Do
+ c)     |Unbundle oemof and solph| @uvchik | Do
  d)     |Facades|      | talk
 12:10   |Report from the Sessions|      |
 _12:30_ |_Lunch_| -     | 
@@ -75,7 +75,7 @@ _12:30_ |_Lunch_| -     |
  .     |Pending Issues Do-a-Thon|      | Do
 _15:00_ |_Coffee Break_| -     | 
 15:30   |Plenary |      |
- .     |Experiences with paid Support| jnnr | P
+ .     |Experiences with paid support| jnnr | P
  .     |oemof-foundation|      | Do/talk
 _16:30_ |_Small Break_| -     | 
 16:45   |Parallel Sessions |      |
@@ -94,7 +94,7 @@ _18:00_ |Transfer to _Dinner_ |      | Food
 09:05   |Parallel Sessions |      |
  a)     |oemof-thermal     |  jnnr    | P
  b)     |Models tab on oemof.org|  @Steffen  | Do
- c)     |Demand Site Management (DSM)| Guido, Johannes, Julian  | P
+ c)     |Demand Side Management (DSM)| Guido, Johannes, Julian  | P
  d)     |feedinlib|   @birgits @gnn   | 
 10:10   |Report from the Sessions|      |
 _10:30_ |_Coffee Break_| -     | 
