@@ -46,7 +46,7 @@ _15:00_ |_Coffee Break_| -     |
  b)     |open time for additional session| |
  c)     |open time for additional session| |
  d)     |open time for additional session| |
-16:40   |2x Report from the Sessions|      |
+16:40   |Report from the Sessions|      |
 17:00   |Looking back on 5 yrs of oemof development|Uwe, Guido | P 
 18:30     |Transfer to Dinner (possible Hotel check-in)|| 
 19:30     |Dinner||
@@ -61,14 +61,14 @@ _15:00_ |_Coffee Break_| -     |
  b)     |Postprocess Multiciteria Analysis|  marc  | P
  c)     |Solph/TESPy docs review| @jnnr @fwitte | Do
  d)     |open time for additional session|      | 
-10:10   |3x Report from the Sessions|      |
+10:10   |Report from the Sessions|      |
 _10:30_ |_Coffee Break_| -     | 
 11:00   |Parallel Sessions |      |
  a)     |Code maintenance and organisation (example: TESPy)| @fwitte | P/Talk
  b)     |Time Series Aggregation (tsam) and Clustering| @jakobwo | P
  c)     |unbundle oemof and solph| @uvchik | Do
  d)     |Facades|      | talk
-12:10   |4x Report from the Sessions|      |
+12:10   |Report from the Sessions|      |
 _12:30_ |_Lunch_| -     | 
 13:45   |Plenary |      |
  .     |Issue Auction|busiing| P/talk
@@ -83,7 +83,7 @@ _16:30_ |_Small Break_| -     |
  b)     |Rolling Horizon| timroepcke, lauwien, @srhbrnds | P
  c)     |oemof.db| @uvchik, @gplssm | Do
  d)     |GitHub Workflows| @c-moeller @jnnr     | P/T
-17:40   |4x Report from the Sessions|      |
+17:40   |Report from the Sessions|      |
 _18:00_ |Transfer to _Dinner_ |      | Food
 
 #### Friday, 6.12.
@@ -96,13 +96,13 @@ _18:00_ |Transfer to _Dinner_ |      | Food
  b)     |Models tab on oemof.org|  @Steffen  | Do
  c)     |Demand Site Management (DSM)| Guido, Johannes, Julian  | P
  d)     |feedinlib|   @birgits @gnn   | 
-10:10   |3x Report from the Sessions|      |
+10:10   |Report from the Sessions|      |
 _10:30_ |_Coffee Break_| -     | 
 11:00   |Recap, Feedback and Lessons Learned|      |
 _12:30_  |_End of Dev Meeting 2019_|      |
 
 
-## Detailed description of topics
+## Detailed description of parallel topics
 
 Please describe your topic here:
 https://etherpad.wikimedia.org/p/oemof_dev_meeting_dec_2019
