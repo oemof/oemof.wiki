@@ -82,8 +82,8 @@ _16:30_ |_Small Break_| -     |
  a)     |Interface TESPy <-> solph|@fwitte|
  b)     |Rolling Horizon| timroepcke, lauwien, @srhbrnds | P
  c)     |oemof.db| @uvchik, @gplssm | Do
- d)     |open time for additional session|      | 
-17:40   |3x Report from the Sessions|      |
+ d)     |GitHub Workflows| @c-moeller @jnnr     | 
+17:40   |4x Report from the Sessions|      |
 _18:00_ |Transfer to _Dinner_ |      | Food
 
 #### Friday
