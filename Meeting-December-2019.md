@@ -58,7 +58,7 @@ _15:00_ |_Coffee Break_| -     |
 09:00   |Morning Briefing  |      | P
 09:10   |Parallel Sessions |      |
  a)     |WindpowerLib      | @birgits @sabineHaas, @uvchik | Do
- b)     |Postprocess Multiciteria Analysis|  marc  | P
+ b)     |Multicriteria postprocess analysis|  @marc-juanpera  | P/Talk
  c)     |Solph/TESPy docs review| @jnnr @fwitte | Do
  d)     |open time for additional session|      | 
 10:10   |Report from the Sessions|      |
