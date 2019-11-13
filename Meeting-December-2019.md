@@ -104,33 +104,8 @@ _12:30_  |_End of Dev Meeting 2019_|      |
 
 ## Detailed description of topics
 
-- **Do-a-thon**: finalize models tab on oemof.org
-- **Decision**: come to a conclusion in the oemof foundation discussion: https://github.com/oemof/organisation/issues/44
-- **Decision**: license discussion (@uvchik: just a report? see [#50](https://github.com/oemof/organisation/issues/50))
-- **Presentation**: Scope, capabilities and limits of the [custom component SinkDSM](https://github.com/oemof/oemof/issues/622) (Session by @glssm/@nailend)
-- **Presentation**: "postprocess multicriteria analysis" in order to select the best optimized scenario considering not only the economical criterion, but also other criteria (technical, social and environmental, for example) (Marc) (dev or user meeting?)
-- **Presentation**: Short report on the experience giving paid support on python and oemof (@jnnr, https://github.com/oemof/organisation/issues/45) 
-- **Presentation**: RLI mobility team built a wrapper for the rolling horizon approach (simulation with nonlinear constraints is possible), soon to be package SMOOTH (SMOOTH allows modelling energy systems and optimizing their behaviour. It enables the detailed modelling of different components with non-linear and state-dependant behavoir as well as the tracking of arbitraty states. The framework uses a stepwise simulation without perfect foresight and makes an parameter optimization with an genetic algorithm possible.)  --> could we adapt this approach for heat questions as well?
-- **Presentation**: Five years of oemof development: A look back to the very beginnings (talk by @gplssm / @uvchik :point_up_2: contributors welcome!) -> open the first evening event also to people who will not be at the meeting but anyhow connected to oemof in some way.
-- **Presentation/Discussion**: Heat components under development:
-  1. for the five components heat grid, heat storage, concentrating solar thermal, solar thermal and compressor heat   pump there will be a PR until the developer meeting --> open questions can be discussed --> the plan is to have a first release of the oemof-thermal repository until the end of the year. (session(s) by oemof_heat Team (Beuth/RLI))
-  2. other components and functionalities like absorption heat pump, CCGT with additional firing and aggregation of decentralized solar thermal plants are under development and could be discussed as well (session(s) by oemof_heat Team (Beuth/RLI))
-
-- **Do-a-thon**: integrated model using TESPy and solph (fwitte)
-- **Talk/Discussion**: (TESPy)Code maintenance and organisation: How to split up larger modules, naming conventions for modules/classes/methods/... and where to put helpful data, which are not necessarily part of the software, also see issues [88](https://github.com/oemof/tespy/issues/88) and [96](https://github.com/oemof/tespy/issues/96) (fwitte)
-- **Do-a-thon**: Windpowerlib - working meeting and next steps & priorities -> roadmap (@birgits, @SabineHaas, @uvchik)
-- **Discussion**: unbundle `oemof` and `solph` to clarify the structure [#639](https://github.com/oemof/oemof/issues/639) (@uvchik).
-- **Decision**: structure of a component and/or an alias/facade (see [#594](https://github.com/oemof/oemof/issues/594))
-- **Decision**: Future of oemof.db?
-- **Solph/TESPy docs review (Do-a-thon)**: Full review of oemof-solph's (and tespy's?) docs. Planning of the session happens in the issues [here](https://github.com/oemof/oemof/issues/646) (oemof-solph) and [here](https://github.com/oemof/tespy/issues/87) (tespy).
-
-
-- **Presentation**: (tentative) [Poster session](https://github.com/oemof/organisation/issues/46#issuecomment-539419178). We could repeat the poster session to allow attendants to present their modeling with oemof, or we could say that this is something we reserve exclusively for the user meetings.
-- Custom DSM component
-- Leave some slots open?
-- Time for greeting words of representatives/oemof supporters ?
-- Evening event (Champagne, old pictures etc.)
-- **Discussion**: where/how to save custom/commonly used parameter sets for tespy component characteristics?
+Please describe your topic here:
+https://etherpad.wikimedia.org/p/oemof_dev_meeting_dec_2019
 
 ## Posters
 
