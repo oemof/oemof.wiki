@@ -72,7 +72,7 @@ _10:30_ |_Coffee Break_| -     |
 _12:30_ |_Lunch_| -     | 
 13:45   |Plenary |      |
  .     |Issue Auction|busiing| P/talk
- .     |Pending Issues Do-a-Thon|      | Do
+ .     |Pending Issues Do-a-thon|      | Do
 _15:00_ |_Coffee Break_| -     | 
 15:30   |Plenary |      |
  .     |Experiences with paid support| jnnr | P
