@@ -31,7 +31,7 @@ For each session, one person should be assigned that writes a protocol. Protocol
 **Do**: Do-a-thon/Hands-On-Session
 **Talk**: Discussion
 
-#### Wednesday
+#### Wednesday, 4.12.
 
  Time | Topic | Chair | Type  
 ------|-------|-------|------
@@ -51,7 +51,7 @@ _15:00_ |_Coffee Break_| -     |
 18:30     |Transfer to Dinner (possible Hotel check-in)|| 
 19:30     |Dinner||
 
-#### Thursday
+#### Thursday, 5.12.
 
  Time   | Topic | Chair | Type  
 ------  |-------|-------|------
@@ -86,7 +86,7 @@ _16:30_ |_Small Break_| -     |
 17:40   |4x Report from the Sessions|      |
 _18:00_ |Transfer to _Dinner_ |      | Food
 
-#### Friday
+#### Friday, 6.12.
 
  Time   | Topic | Chair | Type  
 ------  |-------|-------|------
