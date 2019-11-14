@@ -117,7 +117,7 @@ There is space for 10 posters
 
 ## Participants
 1. Martha (RLI)
-2. Marc (RLI)
+2. [marc-juanpera](https://github.com/marc-juanpera/) (RLI)
 3. [gplssm](https://github.com/gplssm/) (RLI)
 4. [c-moeller](https://github.com/c-moeller/) (RLI)
 5. [jakob-wo](https://github.com/jakob-wo/) (Beuth)
@@ -132,18 +132,18 @@ There is space for 10 posters
 14. [SabineHaas](https://github.com/SabineHaas/) (RLI) (Only Thursday until 03:00 PM and maybe Wednesday)
 15. [uvchik](https://github.com/uvchik) (Uni Bremen)
 16. Jonas Freißmann (ZNES)
-17. [jokechems](https://github.com/jokechems/) (TU Berlin)
+17. [jokochems](https://github.com/jokochems/) (TU Berlin)
 18. Yannick M. (TU Berlin)
-19. LauWien (RLI)
+19. [LauWien](https://github.com/LauWien/) (RLI)
 20. [busiing](https://github.com/busiing) (OFFIS)
-21. Pyosch
+21. [Pyosch](https://github.com/Pyosch/)
 22. Zakia (RLI) for some sessions
-23. mahendrark (RLI)
+23. [mahendrark](https://github.com/mahendrark/) (RLI)
 24. Elias T. (RLI/TU Berlin)(for time series aggregation session)
-25. sbruche (for time series aggregation session)
-26. mathias-ke
-27. gnn
+25. [sbruche](https://github.com/sbruche/) (for time series aggregation session)
+26. [mathias-ke](https://github.com/mathias-ke/)
+27. [gnn](https://github.com/gnn/)
 28. [joroeder](https://github.com/joroeder) (Uni Bremen)
 29. David Beier (Uni Bremen)
 30. Christoph Pels Leusden (Beuth)
-31. nailend
+31. [nailend](https://github.com/nailend/)
