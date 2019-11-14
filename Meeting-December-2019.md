@@ -146,4 +146,4 @@ There is space for 10 posters
 28. [joroeder](https://github.com/joroeder) (Uni Bremen)
 29. David Beier (Uni Bremen)
 30. Christoph Pels Leusden (Beuth)
-31. [nailend](https://github.com/nailend/)
+31. [nailend](https://github.com/nailend/) (RLI)
