@@ -43,7 +43,7 @@ For each session, one person should be assigned that writes a protocol. Protocol
 _15:00_ |_Coffee Break_| -     | 
 15:30   |Parallel Sessions |      |
  a)     |District heating modeling| @jnnr |
- b)     |open time for additional session| |
+ b)     |feedinlib|   @birgits @gnn   | 
  c)     |open time for additional session| |
  d)     |open time for additional session| |
 16:40   |Report from the Sessions|      |
@@ -95,7 +95,7 @@ _18:00_ |Transfer to _Dinner_ |      | Food
  a)     |oemof-thermal     |  jnnr    | P
  b)     |Models tab on oemof.org|  @Steffen  | Do
  c)     |Demand Side Management (DSM)| Guido, Johannes, Julian  | P
- d)     |feedinlib|   @birgits @gnn   | 
+ d)     |open time for additional session| |
 10:10   |Report from the Sessions|      |
 _10:30_ |_Coffee Break_| -     | 
 11:00   |Recap, Feedback and Lessons Learned|      |
