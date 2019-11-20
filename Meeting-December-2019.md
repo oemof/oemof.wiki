@@ -21,6 +21,8 @@ https://oemof.org/2019/09/11/oemof-turns-5-anniversary-developer-meeting-in-dece
 
 If you want to register or have topics to add please contact us at https://github.com/oemof/organisation/issues/46 or via email (caroline.moeller@rl-institut.de) until **November 27th 2019.**
 
+**If you have, please bring your Berlin Mensacard. Lunch will be in the Mensa. Thank you :-)**
+
 ## Agenda
 
 For each session, one person should be assigned that writes a protocol. Protocols will be collected here: https://etherpad.wikimedia.org/p/oemof_dev_meeting_dec_2019 
