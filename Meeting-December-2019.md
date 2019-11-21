@@ -62,7 +62,7 @@ _15:00_ |_Coffee Break_| -     |
 09:10   |Parallel Sessions |      |
  a)     |WindpowerLib      | @birgits @sabineHaas, @uvchik | Do
  b)     |Solph/TESPy docs review| @jnnr @fwitte | Do
- c)     |optional: open todos Website| @c-moeller     | 
+ c)     |optional: open todos website| @c-moeller     | 
  d)     |open time for additional session|      | 
 10:10   |Report from the Sessions|      |
 _10:30_ |_Coffee Break_| -     | 
