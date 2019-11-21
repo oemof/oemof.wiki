@@ -48,7 +48,7 @@ _15:00_ |_Coffee Break_| -     |
  a)     |District heating modeling| @jnnr |
  b)     |feedinlib|   @birgits @gnn   | 
  c)     |Models tab on oemof.org|  @Steffen  | Do
- d)     |open time for additional session| |
+ d)     |demandlib| @c-moeller |
 16:40   |Report from the Sessions|      |
 17:00   |Looking back on 5 yrs of oemof development|Uwe, Guido | P 
 18:30     |Transfer to Dinner (possible Hotel check-in)|| 
@@ -62,7 +62,7 @@ _15:00_ |_Coffee Break_| -     |
 09:10   |Parallel Sessions |      |
  a)     |WindpowerLib      | @birgits @sabineHaas, @uvchik | Do
  b)     |Solph/TESPy docs review| @jnnr @fwitte | Do
- c)     |demandlib| @c-moeller     | 
+ c)     |optional: open todos Website| @c-moeller     | 
  d)     |open time for additional session|      | 
 10:10   |Report from the Sessions|      |
 _10:30_ |_Coffee Break_| -     | 
