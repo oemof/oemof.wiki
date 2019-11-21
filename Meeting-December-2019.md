@@ -6,6 +6,7 @@ The meeting will take place in Berlin in December 2019, starting on Wednesday (0
 
 Beuth Hochschule für Technik Berlin ([location on OSM](https://www.openstreetmap.org/node/410124012#map=17/52.54550/13.35320))
 
+Beuth-Halle, Lütticher Straße 38, 13353 Berlin (Haus Beuth (A))
 
 ## Suggested Accommodation
 
