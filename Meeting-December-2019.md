@@ -150,3 +150,4 @@ There is space for 10 posters
 29. David Beier (Uni Bremen)
 30. Christoph Pels Leusden (Beuth)
 31. [nailend](https://github.com/nailend/) (RLI)
+32. [stianchris](https://github.com/stianchris/) (TH Köln)
