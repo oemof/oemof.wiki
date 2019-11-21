@@ -21,7 +21,7 @@ https://oemof.org/2019/09/11/oemof-turns-5-anniversary-developer-meeting-in-dece
 
 If you want to register or have topics to add please contact us at https://github.com/oemof/organisation/issues/46 or via email (caroline.moeller@rl-institut.de) until **November 27th 2019.**
 
-**If you have, please bring your Berlin Mensacard. Lunch will be in the Mensa. Thank you :-)**
+**If you have, please bring your Berlin Mensacard. We will form groups to pay our lunch in the Mensa. Thank you :-)**
 
 ## Agenda
 
@@ -60,8 +60,8 @@ _15:00_ |_Coffee Break_| -     |
 09:00   |Morning Briefing  |      | P
 09:10   |Parallel Sessions |      |
  a)     |WindpowerLib      | @birgits @sabineHaas, @uvchik | Do
- b)     |Multicriteria postprocess analysis|  @marc-juanpera  | P/Talk
- c)     |Solph/TESPy docs review| @jnnr @fwitte | Do
+ b)     |Solph/TESPy docs review| @jnnr @fwitte | Do
+ c)     |open time for additional session|      | 
  d)     |open time for additional session|      | 
 10:10   |Report from the Sessions|      |
 _10:30_ |_Coffee Break_| -     | 
@@ -114,7 +114,7 @@ https://etherpad.wikimedia.org/p/oemof_dev_meeting_dec_2019
 There is space for 10 posters
 
 * Johannes Kochems - Modelling issues around the ER fundamental power market model
-*
+* Marc Juanpera Gallel - Multicriteria evaluation in oemof
 *
 
 ## Participants
