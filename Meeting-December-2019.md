@@ -152,3 +152,7 @@ There is space for 10 posters
 30. Christoph Pels Leusden (Beuth)
 31. [nailend](https://github.com/nailend/) (RLI)
 32. [stianchris](https://github.com/stianchris/) (TH Köln)
+33. [MaGering](https://github.com/MaGering/) (RLI)
+34. Tim (BBH)
+35. Sebastian
+36. Lene (RLI)
