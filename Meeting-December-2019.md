@@ -39,47 +39,47 @@ For each session, one person should be assigned that writes a protocol. Protocol
 
  Time | Topic | Chair | Type  
 ------|-------|-------|------
-13:00   |Arrival and Welcome|       | 
-13:20   |Presentation of the agenda |       |
+13:00   |Arrival and Welcome| @c-moeller @jakob-wo  | 
+13:20   |Presentation of the agenda | @c-moeller @jakob-wo  |
 13:40   |New License|       | 
 14:00   |Report from the packages|  @uvchik    | P
-14:30   |Poster Session|       | P/Talk
+14:30   |Poster Session| @jnnr      | P/Talk
 _15:00_ |_Coffee Break_| -     | 
 15:30   |Parallel Sessions |      |
  a)     |District heating modeling| @jnnr |
  b)     |feedinlib|   @birgits @gnn   | 
  c)     |Models tab on oemof.org|  @Steffen  | Do
  d)     |demandlib| @c-moeller |
-16:40   |Report from the Sessions|      |
-17:00   |Looking back on 5 yrs of oemof development|Uwe, Guido | P 
-18:30     |Transfer to Dinner (possible Hotel check-in)|| 
+16:40   |Report from the Sessions| @FranziPl   |
+17:00   |Looking back on 5 yrs of oemof development| @gplssm @uvchik | P 
+18:30     |Transfer to Dinner (possible Hotel check-in)| @c-moeller | 
 19:30     |Dinner||
 
 #### Thursday, 5.12.
 
  Time   | Topic | Chair | Type  
 ------  |-------|-------|------
-09:00   |Morning Briefing  |      | P
+09:00   |Morning Briefing  | @FranziPl      | P
 09:10   |Parallel Sessions |      |
  a)     |WindpowerLib      | @birgits @sabineHaas, @uvchik | Do
  b)     |Solph/TESPy docs review| @jnnr @fwitte | Do
  c)     |optional: open todos website| @c-moeller     | 
  d)     |open time for additional session|      | 
-10:10   |Report from the Sessions|      |
+10:10   |Report from the Sessions| @jakob-wo     |
 _10:30_ |_Coffee Break_| -     | 
 11:00   |Parallel Sessions |      |
  a)     |Code maintenance and organisation (example: TESPy)| @fwitte | P/Talk
- b)     |Time Series Aggregation (tsam) and Clustering| @jakobwo | P
+ b)     |Time Series Aggregation (tsam) and Clustering| @jakob-wo | P
  c)     |Unbundle oemof and solph| @uvchik | Do
  d)     |Facades|      | talk
-12:10   |Report from the Sessions|      |
+12:10   |Report from the Sessions| @jnnr     |
 _12:30_ |_Lunch_| -     | 
-13:45   |Plenary |      |
- .     |Issue Auction|busiing| P/talk
+13:45   |Plenary | @c-moeller     |
+ .     |Issue Auction| @busiing | P/talk
  .     |Pending Issues Do-a-thon|      | Do
 _15:00_ |_Coffee Break_| -     | 
-15:30   |Plenary |      |
- .     |Experiences with paid support| jnnr | P
+15:30   |Plenary | @jnnr     |
+ .     |Experiences with paid support| @jnnr | P
  .     |oemof-foundation|      | Do/talk
 _16:30_ |_Small Break_| -     | 
 16:45   |Parallel Sessions |      |
@@ -87,22 +87,22 @@ _16:30_ |_Small Break_| -     |
  b)     |Rolling Horizon| timroepcke, lauwien, @srhbrnds | P
  c)     |oemof.db| @uvchik, @gplssm | Do
  d)     |GitHub Workflows| @c-moeller @jnnr     | P/T
-17:40   |Report from the Sessions|      |
-_18:00_ |Transfer to _Dinner_ |      | Food
+17:40   |Report from the Sessions| @jakob-wo     |
+_18:00_ |Transfer to _Dinner_ | @ChristophPelsLeusden     | Food
 
 #### Friday, 6.12.
 
  Time   | Topic | Chair | Type  
 ------  |-------|-------|------
-09:00   |Morning Briefing  |      | P
+09:00   |Morning Briefing  | @jnnr     | P
 09:05   |Parallel Sessions |      |
  a)     |oemof-thermal     |  jnnr    | P
  b)     |Demand Side Management (DSM)| Guido, Johannes, Julian  | P
  c)     |open time for additional session| |
  d)     |open time for additional session| |
-10:10   |Report from the Sessions|      |
+10:10   |Report from the Sessions|  @FranziPl     |
 _10:30_ |_Coffee Break_| -     | 
-11:00   |Recap, Feedback and Lessons Learned|      |
+11:00   |Recap, Feedback and Lessons Learned| @c-moeller @jakob-wo      |
 _12:30_  |_End of Dev Meeting 2019_|      |
 
 
