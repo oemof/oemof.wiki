@@ -101,7 +101,7 @@ _18:00_ |Transfer to _Dinner_ | @ChristophPelsLeusden     | Food
  c)     |open time for additional session| |
  d)     |open time for additional session| |
 10:10   |Report from the Sessions|  @FranziPl     |
-_10:30_ |_Laboratory and Coffee Break_| -     | 
+_10:30_ |_Laboratory and Coffee Break_| @ChristophPelsLeusden     | 
 11:30   |Recap, Feedback and Lessons Learned| @c-moeller @jakob-wo      |
 _12:30_  |_End of Dev Meeting 2019_|      |
 
