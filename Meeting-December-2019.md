@@ -43,7 +43,7 @@ For each session, one person should be assigned that writes a protocol. Protocol
 ------|-------|-------|------
 13:00   |Arrival and Welcome| @c-moeller @jakob-wo  | 
 13:20   |Presentation of the agenda | @c-moeller @jakob-wo  |
-13:40   |New License|       | 
+13:40   |New License|       | @uvchik | P
 14:00   |Report from the packages|  @uvchik    | P
 14:30   |Poster Session| @jnnr      | P/Talk
 _15:00_ |_Coffee Break_| -     | 
