@@ -135,7 +135,7 @@ There is space for 10 posters
 11. [timroepcke](https://github.com/timroepcke/) (RLI)
 12. [maltefritz](https://github.com/maltefritz) (ZNES)
 13. [ckaldemeyer](https://github.com/ckaldemeyer) (ZNES)
-14. [SabineHaas](https://github.com/SabineHaas/) (RLI) (Only Thursday until 03:00 PM and maybe Wednesday)
+14. [SabineHaas](https://github.com/SabineHaas/) (RLI) (Only Thursday until 03:00 PM and Wednesday)
 15. [uvchik](https://github.com/uvchik) (Uni Bremen)
 16. Jonas Freißmann (ZNES)
 17. [jokochems](https://github.com/jokochems/) (TU Berlin)
