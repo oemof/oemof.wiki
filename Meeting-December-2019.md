@@ -145,7 +145,7 @@ There is space for 10 posters
 21. [Pyosch](https://github.com/Pyosch/)
 22. Zakia (RLI) for some sessions
 23. [mahendrark](https://github.com/mahendrark/) (RLI)
-24. Elias T. (RLI/TU Berlin)(for time series aggregation session)
+24. Elias T. (RLI/TU Berlin) (for time series aggregation session)
 25. [sbruche](https://github.com/sbruche/) (TU Berlin) (for time series aggregation session)
 26. [mathias-ke](https://github.com/mathias-ke/)
 27. [gnn](https://github.com/gnn/)
