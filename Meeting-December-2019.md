@@ -53,7 +53,7 @@ _15:00_ |_Coffee Break_| -     |
  c)     |Models tab on oemof.org|  @Steffen  | Do
  d)     |demandlib| @c-moeller |
 16:40   |Report from the Sessions| @FranziPl   |
-17:00   |Looking back on 5 yrs of oemof development| @gplssm @uvchik | P 
+17:00   |Looking back on 5 years of oemof development| @gplssm @uvchik | P 
 18:30     |Transfer to Dinner (possible Hotel check-in)| @c-moeller | 
 19:30     |Dinner||
 
