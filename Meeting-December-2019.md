@@ -120,6 +120,9 @@ There is space for 10 posters
 * Johannes Kochems - Modelling issues around the ER fundamental power market model
 * Marc Juanpera Gallel - Multicriteria evaluation in oemof
 * Sascha Birk - Analyzing virtual power plants in distribution grids
+* Birgit Schachler - feedinlib use case - Generating PV and wind feed-in time series for a transmission grid region
+* Sabine Haas - Windpowerlib – An open source library for generating wind feed-in time series 
+
 
 ## Participants
 1. Martha (RLI)
