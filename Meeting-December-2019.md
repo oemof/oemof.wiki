@@ -83,14 +83,14 @@ _15:00_ |_Coffee Break_| -     |
 15:30   |Plenary | @jnnr     |
  .     |Experiences with paid support| @jnnr | P
  .     |oemof-foundation|      | Do/talk
-_16:30_ |_Small Break_| -     | 
-16:45   |Parallel Sessions |      |
+_16:30_ |_Coffee Break_| -     | 
+17:00   |Parallel Sessions |      |
  a)     |Interface TESPy <-> solph|@fwitte|
  b)     |Rolling Horizon| timroepcke, lauwien, @srhbrnds | P
  c)     |oemof.db| @uvchik, @gplssm | Do
  d)     |GitHub Workflows| @c-moeller @jnnr     | P/T
-17:40   |Report from the Sessions| @jakob-wo     |
-_18:00_ |Transfer to _Dinner_ | @ChristophPelsLeusden     | Food
+18:00   |Report from the Sessions| @jakob-wo     |
+_18:30_ |Transfer to _Dinner_ | @ChristophPelsLeusden     | Food
 
 #### Friday, 6.12.
 
