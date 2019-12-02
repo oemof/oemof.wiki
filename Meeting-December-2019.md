@@ -51,7 +51,7 @@ _15:00_ |_Coffee Break_| -     |
  a)     |District heating modeling| @jnnr | P/Talk
  b)     |feedinlib|   @birgits @gnn   | 
  c)     |Models tab on oemof.org|  @Steffen  | Do
- d)     |demandlib| @c-moeller | P/Talk
+ d)     |demandlib| @c-moeller | Talk
 16:40   |Report from the Sessions| @FranziPl   |
 17:00   |Looking back on 5 years of oemof development| @gplssm @uvchik | P 
 18:30     |Transfer to Dinner (possible Hotel check-in)| @c-moeller | 
@@ -71,24 +71,24 @@ _15:00_ |_Coffee Break_| -     |
 _10:30_ |_Coffee Break_| -     | 
 11:00   |Parallel Sessions |      |
  a)     |Code maintenance and organisation (example: TESPy)| @fwitte | P/Talk
- b)     |Time Series Aggregation (tsam) and Clustering| @jakob-wo | P
+ b)     |Time Series Aggregation (tsam) and Clustering| @jakob-wo | P/Talk
  c)     |Unbundle oemof and solph| @uvchik | Do
- d)     |Facades|      | talk
+ d)     |Facades|      | Talk
 12:10   |Report from the Sessions| @jnnr     |
 _12:30_ |_Lunch_| -     | 
 13:45   |Plenary | @c-moeller     |
- .     |Issue Auction| @busiing | P/talk
+ .     |Issue Auction| @busiing | P/Talk
  .     |Pending Issues Do-a-thon|      | Do
 _15:00_ |_Coffee Break_| -     | 
 15:30   |Plenary | @jnnr     |
  .     |Experiences with paid support| @jnnr | P
- .     |oemof-foundation|      | Do/talk
+ .     |oemof-foundation|      | Talk/Do
 _16:30_ |_Coffee Break_| -     | 
 17:00   |Parallel Sessions |      |
  a)     |Interface TESPy <-> solph|@fwitte|
- b)     |Rolling Horizon| timroepcke, lauwien, @srhbrnds | P
+ b)     |Rolling Horizon| timroepcke, lauwien, @srhbrnds | P/Talk
  c)     |oemof.db| @uvchik, @gplssm | Do
- d)     |GitHub Workflows| @c-moeller @jnnr     | P/T
+ d)     |GitHub Workflows| @c-moeller @jnnr     | P/Talk
 18:00   |Report from the Sessions| @jakob-wo     |
 _18:30_ |Transfer to _Dinner_ | @ChristophPelsLeusden     | Food
 
