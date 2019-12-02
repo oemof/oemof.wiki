@@ -41,17 +41,17 @@ For each session, one person should be assigned that writes a protocol. Protocol
 
  Time | Topic | Chair | Type  
 ------|-------|-------|------
-13:00   |Arrival and Welcome| @c-moeller @jakob-wo  | 
-13:20   |Presentation of the agenda | @c-moeller @jakob-wo  |
-13:40   |New License|       | @uvchik | P
-14:00   |Report from the packages|  @uvchik    | P
+13:00   |Arrival and Welcome| @c-moeller @jakob-wo  | P
+13:20   |Presentation of the agenda | @c-moeller @jakob-wo  | P
+13:40   |New License| @uvchik | P
+13:50   |Report from the packages|  @uvchik    | P
 14:30   |Poster Session| @jnnr      | P/Talk
 _15:00_ |_Coffee Break_| -     | 
 15:30   |Parallel Sessions |      |
- a)     |District heating modeling| @jnnr |
+ a)     |District heating modeling| @jnnr | P/Talk
  b)     |feedinlib|   @birgits @gnn   | 
  c)     |Models tab on oemof.org|  @Steffen  | Do
- d)     |demandlib| @c-moeller |
+ d)     |demandlib| @c-moeller | P/Talk
 16:40   |Report from the Sessions| @FranziPl   |
 17:00   |Looking back on 5 years of oemof development| @gplssm @uvchik | P 
 18:30     |Transfer to Dinner (possible Hotel check-in)| @c-moeller | 
@@ -65,7 +65,7 @@ _15:00_ |_Coffee Break_| -     |
 09:10   |Parallel Sessions |      |
  a)     |WindpowerLib      | @birgits @sabineHaas, @uvchik | Do
  b)     |Solph/TESPy docs review| @jnnr @fwitte | Do
- c)     |optional: open todos website| @c-moeller     | 
+ c)     |optional: open todos website| @c-moeller | Talk/Do
  d)     |open time for additional session|      | 
 10:10   |Report from the Sessions| @jakob-wo     |
 _10:30_ |_Coffee Break_| -     | 
