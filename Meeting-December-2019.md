@@ -146,7 +146,7 @@ There is space for 10 posters
 22. Zakia (RLI) for some sessions
 23. [mahendrark](https://github.com/mahendrark/) (RLI)
 24. Elias T. (RLI/TU Berlin)(for time series aggregation session)
-25. [sbruche](https://github.com/sbruche/) (for time series aggregation session)
+25. [sbruche](https://github.com/sbruche/) (TU Berlin) (for time series aggregation session)
 26. [mathias-ke](https://github.com/mathias-ke/)
 27. [gnn](https://github.com/gnn/)
 28. [joroeder](https://github.com/joroeder) (Uni Bremen)
@@ -159,3 +159,4 @@ There is space for 10 posters
 35. Sebastian
 36. Lene (RLI)
 37. Peter (ALL4IP)
+38. Hannes (TU Berlin) (for time series aggregation session)
