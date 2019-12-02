@@ -119,7 +119,7 @@ There is space for 10 posters
 
 * Johannes Kochems - Modelling issues around the ER fundamental power market model
 * Marc Juanpera Gallel - Multicriteria evaluation in oemof
-*
+* Sascha Birk - TH Cologne
 
 ## Participants
 1. Martha (RLI)
