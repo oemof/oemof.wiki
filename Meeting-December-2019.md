@@ -52,7 +52,7 @@ _15:00_ |_Coffee Break_| -     | -
  b)     |feedinlib|   @birgits @gnn   | 
  c)     |Models tab on oemof.org|  @Steffen  | Do
  d)     |demandlib| @c-moeller | Talk
-16:40   |Report from the Sessions| @FranziPl   |
+16:40   |Report from the Sessions| @FranziPl   | P
 17:00   |Looking back on 5 years of oemof development| @gplssm @uvchik | P 
 18:30     |Transfer to Dinner (possible Hotel check-in)| @c-moeller | 
 19:30     |Dinner||
@@ -67,14 +67,14 @@ _15:00_ |_Coffee Break_| -     | -
  b)     |Solph/TESPy docs review| @jnnr @fwitte | Do
  c)     |optional: open todos website| @c-moeller | Talk/Do
  d)     |open time for additional session|      | 
-10:10   |Report from the Sessions| @jakob-wo     |
+10:10   |Report from the Sessions| @jakob-wo     | P
 _10:30_ |_Coffee Break_| -     | -
 11:00   |Parallel Sessions |  -    |-
  a)     |Code maintenance and organisation (example: TESPy)| @fwitte | P/Talk
  b)     |Time Series Aggregation (tsam) and Clustering| @jakob-wo | P/Talk
  c)     |Unbundle oemof and solph| @uvchik | Do
  d)     |Facades|      | Talk
-12:10   |Report from the Sessions| @jnnr     |
+12:10   |Report from the Sessions| @jnnr     | P
 _12:30_ |_Lunch_| -     | 
 13:45   |Plenary | @c-moeller     |
  .     |Issue Auction| @busiing | P/Talk
@@ -89,7 +89,7 @@ _16:30_ |_Coffee Break_| -     | -
  b)     |Rolling Horizon| timroepcke, lauwien, @srhbrnds | P/Talk
  c)     |oemof.db| @uvchik, @gplssm | Do
  d)     |GitHub Workflows| @c-moeller @jnnr     | P/Talk
-18:00   |Report from the Sessions| @jakob-wo     |
+18:00   |Report from the Sessions| @jakob-wo     | P
 _18:30_ |Transfer to _Dinner_ | @ChristophPelsLeusden     | Food
 
 #### Friday, 6.12.
@@ -102,7 +102,7 @@ _18:30_ |Transfer to _Dinner_ | @ChristophPelsLeusden     | Food
  b)     |Demand Side Management (DSM)| Guido, Johannes, Julian  | P
  c)     |open time for additional session| |
  d)     |open time for additional session| |
-10:10   |Report from the Sessions|  @FranziPl     |
+10:10   |Report from the Sessions|  @FranziPl     | P
 _10:30_ |_Laboratory and Coffee Break_| @ChristophPelsLeusden     | P
 11:30   |Recap, Feedback and Lessons Learned| @c-moeller @jakob-wo      |
 _12:30_  |_End of Dev Meeting 2019_|      |
