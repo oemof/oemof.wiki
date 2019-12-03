@@ -127,7 +127,7 @@ There is space for 10 posters
 * Sascha Birk - Analyzing virtual power plants in distribution grids
 * Birgit Schachler - feedinlib use case - Generating PV and wind feed-in time series for a transmission grid region
 * Sabine Haas - Windpowerlib – An open source library for generating wind feed-in time series 
-
+* Martha Hoffmann - E-LAND´s Multi-Vector Simulator
 
 ## Participants
 1. Martha (RLI)
