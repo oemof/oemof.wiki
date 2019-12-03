@@ -10,6 +10,10 @@ Beuth-Halle, Lütticher Straße 38, 13353 Berlin (Haus Beuth (A))
 
 Location plan: https://www.beuth-hochschule.de/lageplan
 
+Dinner Wednesday: Lindenbräu im Sony Center am Potsdamer Platz, Bellevuestraße 3, 10785 Berlin (public transport to S und U Potsdamer Platz)
+
+Dinner Thursday: Cafe Schadé, Tegeler Str. 23 (Ecke Sprengelstraße), 13353 Berlin (walking distance)
+
 ## Suggested Accommodation
 
 [Generator Berlin Mitte](https://www.booking.com/hotel/de/generator-berlin-mitte.de.html?aid=304142;label=gen173nr-1FCAEoggI46AdIM1gEaDuIAQGYAQe4ARfIAQ_YAQHoAQH4AQuIAgGoAgO4AsX07OwFwAIB;sid=48d5c9e8b388fec7bb72a64829621536;atlas_src=sr_iw_btn;checkin=2019-12-04;checkout=2019-12-06;dist=0;group_adults=1;group_children=0;highlighted_blocks=44076913_93756024_1_2_0;nflt=pri%3D1%3B;no_rooms=1;room1=A;sb_price_type=total;type=total;ucfs=1&#map_closed)  
