@@ -78,7 +78,7 @@ _10:30_ |_Coffee Break_| -     | -
  a)     |Code maintenance and organisation (example: TESPy)| @fwitte | P/Talk
  b)     |Time Series Aggregation (tsam) and Clustering| @jakob-wo | P/Talk
  c)     |Unbundle oemof and solph| @uvchik | Do
- d)     |Facades|      | Talk
+ d)     |Facades| @joroeder     | Talk
 12:10   |Report from the Sessions| @jnnr     | P
 _12:30_ |_Lunch_| -     | 
 13:45   |Plenary | @c-moeller     |
