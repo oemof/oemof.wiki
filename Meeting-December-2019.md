@@ -90,7 +90,7 @@ _15:00_ |_Coffee Break_| -     | -
  .     |oemof-foundation|      | Talk/Do
 _16:30_ |_Coffee Break_| -     | -
 17:00   |Parallel Sessions | -     |-
- a)     |Interface TESPy <-> solph|@fwitte|
+ a)     |Interface TESPy <-> solph|@fwitte| P/Talk
  b)     |Rolling Horizon| timroepcke, lauwien, @srhbrnds | P/Talk
  c)     |oemof.db| @uvchik, @gplssm | Do
  d)     |GitHub Workflows| @c-moeller @jnnr     | P/Talk
