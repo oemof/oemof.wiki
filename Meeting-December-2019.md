@@ -82,6 +82,7 @@ _10:30_ |_Coffee Break_| -     | -
 12:10   |Report from the Sessions| @jnnr     | P
 _12:30_ |_Lunch_| -     | 
 13:45   |Plenary | @c-moeller     |
+ .     |github workflow| @c-moeller @jnnr| P
  .     |Issue Auction| @busiing | P/Talk
  .     |Pending Issues Do-a-thon|      | Do
 _15:00_ |_Coffee Break_| -     | -
