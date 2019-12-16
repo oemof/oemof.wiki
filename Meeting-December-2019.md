@@ -114,10 +114,185 @@ _10:30_ |_Laboratory and Coffee Break_| @ChristophPelsLeusden     | P
 _12:30_  |_End of Dev Meeting 2019_|      |
 
 
-## Detailed description of parallel topics
+## Protocol of the meeting and detailed description of topics (partly in German)
 
-Please describe your topic here:
-https://etherpad.wikimedia.org/p/oemof_dev_meeting_dec_2019
+oemof developer meeting - Berlin, 04.-06.12.2019
+
+### District heating modeling
+
+In this section, we want to discuss the topic of district heating (or cooling) networks and how to model them. The format of the session will be a blend of presentation and an interactive style. As results, we want to get to a common understanding
+of input data, problem definition, results and derived results of district heating modeling. We can do this along the existing sketch for a new repository that is dedicated to district heating system models https://github.com/oemof-heat/DHNx
+This issue https://github.com/oemof/organisation/issues/51 describes in more detail the idea behind it.
+Please contact @jnnr in advance if you want to show some of your example problems
+- Current status on optimizing/simulating thermal heating networks 
+- Proposed: New oemof package/repro to simplify/speed up modelling of district heating networks
+- CCTSmod (DIW) does a network topology optimization for a set of nodes by attributing this nodes to the nodes of an evenly distributed grid
+- Clear up, whether (at least first) focus lies 
+  - On an investment optimization of assets at predefined locations or whether to optimize where to implement heat plants/heat pumps
+  - On use cases with exisiting thermal grids (defined topology) or on greenfield networks for which a topology has to be optimized
+- Proposal (Jann): Create an open issue to discuss this idea, create repo for development
+- Discussed also way to colloborate in the future (feedback on data structure, issue, problem statement, requirements, review module structure)
+- People interested to help/discuss this issue further:  
+  - Mathias Kersten (TU-Berlin), mathias.kersten@tu-berlin.de (Ideas for actual problems, not yet high developing skills)
+  - Christian Brosig (TH Köln), christian.brosig@th-koeln.de (help with data structure, help import of PSS-Sincal, link to TESPy)
+  - Tim Scherwath
+  - Johannes Röder (Uni Bremen) johannes.roeder@uni-bremen.de
+
+### feedinlib
+
+This session serves for once as an introduction to the new feedinlib v0.1.0 and further as an organisational session to plan the next important steps and hopefully get new developers on board!
+We will start off with a presentation of the current status and by showing you examples on how to use the different provided functionalities. We will then move on to discuss things that from our end are still missing and partly in the works and collect a list of features that you as users of the feedinlib require/would like. This will serve as the basis for planning the next steps and who can join developing them.
+- Trying out feedinlib, giving feedback to devs
+- Proposal: Gather weather data from DWD?
+
+### Website and Models tab on oemof.org
+
+On the last dev meeting we agreed to create a models tab for the homepage. The models tab shall contain a short describtion of models who are published on github.
+On this way we can help people (in addition to the examples collection) to start with their project by giving them an easy access to already existing models.
+If you need something that already exists - don't create it yourself - improve the existing one ;-) open source mentality? Check!
+
+The models tab is now online
+
+Update Publication 
+Issue: Structure Publication (Discussion) (Caro & Steffen)
+  - Articles about oemof
+  - Articles of research using oemof (related work) (Auswahl)
+  - Articles with Case Studies
+Done - Add Publication "Add your own... " Formular
+
+demandlib link has to be set and maybe text should be adapted in order to attrackt more developers/users (caro)
+tabular und oemof-thermal in librabries einfügen? (David)
+Add google search console (Decision wanted? - Admin necessary) (Caro) https://search.google.com/search-console/about?hl=de
+Add Broken Link Checker (Decision wanted? - Admin necessay) (Caro) wordpress plugin
+Isse: Add About us (zusätzlich zur Startseite) fehlt --> kurze Historie + Einfürhung in das Konzept des Frameworks (zB wie hier, vllt. auch einfach Verlinkung? https://oemof.readthedocs.io/en/stable/about_oemof.html) (Steffen & David)
+  - Mögliche Stuktur: Wer wir sind, Idee/Motivation des Frameworks (wofür ist es gut) (David)
+  - Kurzer Abriss History (so wie Uwes und Guidos Vortrag) (Steffen)
+  - oemof foundation (in Planung?) (Wer wir sind) (Steffen)
+  - Historie der meeting (Präsentationen aus Publications entfernen) (David)
+  - Präsentationen von den oemof hierhin verschieben (nicht bei Publikationen - raus) (David)
+
+
+### demandlib
+
+participants: Franziska, David, @srhbrnds, Caro, Marie, Sabine, Johannes K.
+Discuss possibilities for continuous use and development
+
+More information on using the demandlib
+https://github.com/jnnr/models_oemof/tree/master/example_demandlib
+
+More information on discussion about the demandlib
+https://forum.openmod-initiative.org/t/thermal-demand-profiles/749/9
+https://forum.openmod-initiative.org/t/reviewing-approaches-for-thermal-loads-modelling/799
+https://forum.openmod-initiative.org/t/thermal-demand-data-and-models/1374
+
+- presentation on current status:
+    - standard load profiles for households and commercial sector
+    - simplified building block approach for industry
+    - heat: temperature-dependendent profiles (BDEW approach)
+
+- other tool for demand profiles: disaggregator of DemandRegio.
+    - more detailed profiles 
+    - good usability
+    - question: use this tool instead? Import this tool in demandlib?
+    How will it be developed in future? (Project will end in a few month) 
+    - contact is given via TU Berlin
+
+- alternative approaches to BDEW: 
+    - VDI method
+    - HTW profiles in OEP + Tool für Zugriff
+
+- detailled bottom-up simulation approaches (load profile generators)
+    - check whether TU Berlin may provide methods / features -> focus: certain industries
+    - loadprofilegenerator from Noah Pflugradt could potentially be a nice tool. Ask if Code can be implemented in Python under an open license.  (Same for synPRO / synGHD from Fraunhofer ISE)
+- cooling demand
+- mobility demand
+- demand profiles for different countries (paper Lion, Master thesis: https://forum.openmod-initiative.org/t/thermal-demand-profiles/749/14)
+- Vorgehen für Integration des disaggregator in die demandlib überlegen (z. B. durch Integration in demandlib support weiter durch oemof-Community)
+
+Todos:
+- on https://oemof.org/libraries/: demandlib is missing in the list --> Caro: Update auf Website und in Doku, evtl. Tools auflisten, die man mit oemof zusammen nutzen kann (z. B. pvlib, disaggregator)
+- Issues eröffnen und assignen --> Caro
+- Newsmeldung --> Caro (auch am RLI verbreiten)
+- in readthedocs, Using oemof: update "Current oemof libraries"
+- Noah Pflugradt Email schreiben --> David (@beierd)
+- mit Kollegen von DemandRegio sprechen, Bereitschaft disaggregator in demandlib integrieren abfragen, oder wenn nicht: was ist sonst angedacht --> Johannes (@jokochems)
+- Ludwig informieren --> Caro
+
+### WindpowerLib
+
+This is supposed to be a planning and working meeting for the windpowerlib (https://github.com/wind-python/windpowerlib). Let's have a look at the open issues and ideas and define next steps & priorities -> roadmap. After that let's right away start with a working session. Everyone being interested in the development of the windpowerlib is warmly welcomed to join.
+
+Agenda
+- models for models tab on oemof.org
+    - vpplib
+    - reegis
+
+- open issues: 
+    - Anything to discuss (?) / priorities
+    - start working on them (:
+
+We looked at open issues, made decisions and decided on responsibilites.
+Decisions are documented in issues https://github.com/wind-python/windpowerlib/milestone/9
+
+- Feedback documentation 
+    - Cluster: WindFarms that belong to one weather data point
+
+### Solph/TESPy docs review
+
+Full review of oemof-solph's and tespy's docs. Planning of the session happens in the issues [here](https://github.com/oemof/oemof/issues/646) (oemof-solph) and [here](https://github.com/oemof/tespy/issues/87) (tespy).
+
+- more process information would be helpful (how to work with forks, how to build the documentation)
+- where shoud they be? Just Links are enough, there are enough information on other websites. But what to do, when Links change? Linkchecker?
+
+For solph: discussion on how to improve the docs
+    - See the following issue / branch:
+    - https://github.com/oemof/oemof/issues/646
+    - https://github.com/oemof/oemof/pull/661
+    - TODO: Continue with docs review
+
+### Code maintenance and organisation (example: TESPy)
+
+(TESPy)Code maintenance and organisation: How to split up larger modules, naming conventions for modules/classes/methods/... and where to put helpful data, which are not necessarily part of the software, also see issues [88](https://github.com/oemof/tespy/issues/88) and [96](https://github.com/oemof/tespy/issues/96)
+Where/how to save custom/commonly used parameter sets e.g. for tespy component characteristics?
+- Documentation of package structure is most important, create diagrams for the oemof packages visualizing the individual package structure.
+- Provide general literature used for the code basis?
+- Data could be added in an additional submodule, e. g. solution of Windpowerlib: https://github.com/wind-python/windpowerlib/
+
+### Time Series Aggregation (tsam) and Clustering
+
+Tool for time series aggregation and generation of typical periods
+https://github.com/FZJ-IEK3-VSA/tsam
+
+- presentation Hannes Kachel 
+    - overview on tsam workflow and usage; example application
+    - workflow: preprocess (normalize data, choose period length and number of clusters), do aggregation / clustering, add extreme points, do back-scaling
+    - methods for clustering available:  k-means, k-medoids, hierarchical approach
+    - methods for integration of extreme points: None, add to cluster, add a new cluster, set as cluster center for existing cluster
+    - integration of storages: two time-layers: intra-period storage transision, inter-period storage level adjustment
+    - features
+    - several examples given; good documentation
+    - functions for preaggregation / disaggregation, calculation of errors
+    - application in a dummy dispatch model -> variation of number of periods: difference in solution times / errors
+- presentation Stefan Bruche
+    - A Multi-Stage Optimization Approach for Energy Supply Systems with Discrete Design Decisions
+    - optimization model implemented with Pyomo: serving a heat demand -> determining invests + dispatch for gas-based heating units and thermal storage; maximizing NPV in a MILP problem (start-up costs, load-dependent efficiencies)
+    - conventional (closed) optimization requires roughly four hours for hardware setting
+    - design of the optimization problem: coupling variables (storage states etc.) + coupling constraints
+    - time series aggregation -> determine design candidate and fix design
+    - second stage optimization -> use full time series
+    - relax binaries for MILP and create an LP -> difference of optimization values used for quality check
+    - do a quality check and iteratively adjust clustering or introduce integer cuts
+    - autocorrelation used to reveal characteristic patterns: shift of original timeseries -> determine difference in signals -> peaks show high correlation
+    - solution times using tsam / multi-stage approach (<= 1/10 of original solution time)
+    - Hinweis für Reduzierung von Komplexität in Optimierung: AnyMOD – An open framework for energy system modelling (Leonard Göke, TU Berlin)
+
+- input Elias Trommer
+    - network expansion planning -> outlier detection is interesting
+    - focus: how to resolve problems with storage modelling?
+    -> Approach: Change optimization model itself
+    -> proxy for storage state -> prevent infeasible storage states -> storage delta is optimized over full timeframe
+
+(https://etherpad.wikimedia.org/p/oemof_dev_meeting_dec_2019
 
 ## Posters
 
