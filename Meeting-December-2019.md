@@ -303,16 +303,16 @@ The aim of this session is to summarize the issue and prepare some input for a p
 
 - Definition of a Facade:
     no new Constraints
-    Component with Precalculation. Damit ist der Input neu definiert (also zusätzlich zu den Vorberechnungen können Umbenennungen von Parametern enthalten sein)
+    Component with Precalculation. This way, the input is redefined (there can be renamed parameters in addition to precalculations or instead of it)
 - Precalculation is done using facades-internal default-function, user defined functions can be passed.
-- where should the code for new facades go?
+- Where should the code for new facades go?
     - Facades-module in oemof/oemof?
     - decentral in topic-specific repos like thermal, tabular,...?
     - Proposal: Facades are there, where they are used. So e.g. oemof-thermal,...
 - Distinguished concept: Subnetwork, consisting of several components
-    - entweder alle enthaltenen Komponenten als custom component zusammenfügen --> eventuell schwierig
-    - Wenn alle automatisiert in das Energiesystem hinzugefügt werden, aber einzeln, dann sind alle internen Flows etc. mit im Output. Ist aber gut möglich.
-    - Es ist wichtig darauf zu achten, dass energysystem.add wirklich ausgeführt wird (siehe tabular). Günni weiß Näheres. He could create a minimal example
+    - one option: combine all required components in a custom component --> possibly difficult
+    - Other option: defining a subnetwork. With this all the required components were added to the energy system automatically. But this way, all the internal flows between them are in the system output. This option is possible relativly easy.
+    - It is importenat, to ensure, that energysystem.add is run (see tabular). Günni has more information about that. He could create a minimal example
 
 ### Interface TESPy <-> solph
 
