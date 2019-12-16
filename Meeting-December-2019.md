@@ -292,7 +292,247 @@ https://github.com/FZJ-IEK3-VSA/tsam
     -> Approach: Change optimization model itself
     -> proxy for storage state -> prevent infeasible storage states -> storage delta is optimized over full timeframe
 
-(https://etherpad.wikimedia.org/p/oemof_dev_meeting_dec_2019
+### Unbundle oemof and solph
+- next release before next dev meeting @joroeder
+
+### Facades
+
+structure of a component and/or an alias/facade
+https://github.com/oemof/oemof/issues/594
+The aim of this session is to summarize the issue and prepare some input for a plenary decision.
+
+- Definition of a Facade:
+    no new Constraints
+    Component with Precalculation. Damit ist der Input neu definiert (also zusätzlich zu den Vorberechnungen können Umbenennungen von Parametern enthalten sein)
+- Precalculation is done using facades-internal default-function, user defined functions can be passed.
+- where should the code for new facades go?
+    - Facades-module in oemof/oemof?
+    - decentral in topic-specific repos like thermal, tabular,...?
+    - Proposal: Facades are there, where they are used. So e.g. oemof-thermal,...
+- Distinguished concept: Subnetwork, consisting of several components
+    - entweder alle enthaltenen Komponenten als custom component zusammenfügen --> eventuell schwierig
+    - Wenn alle automatisiert in das Energiesystem hinzugefügt werden, aber einzeln, dann sind alle internen Flows etc. mit im Output. Ist aber gut möglich.
+    - Es ist wichtig darauf zu achten, dass energysystem.add wirklich ausgeführt wird (siehe tabular). Günni weiß Näheres. He could create a minimal example
+
+### Interface TESPy <-> solph
+
+Presentation of a way to automate TESPy simulations in order to generate input parameters for a solph simulation.
+- @fwitte presents an example (not online yet) on how to use TESPy to pre-calculate input parameters for solph-component "genericCHP" using a json-file.
+Open Question: where do I get detailed information from that is necessary for TESPy pre-calculation?
+- @fwitte presents second example: solar collector field pre-calculated in TESPy. Resumee: A bit over-engineered for this case. Here the approache of @FranziPl/@c-moeller (oemof.thermal) might be more appropiate
+
+### Rolling Horizon
+
+RLI mobility team built a wrapper for the rolling horizon approach (simulation with nonlinear constraints is possible), soon to be package SMOOTH (SMOOTH allows modelling energy systems and optimizing their behaviour. It enables the detailed modelling of different components with non-linear and state-dependant behavoir as well as the tracking of arbitraty states. The framework uses a stepwise simulation without perfect foresight and makes an parameter optimization with an genetic algorithm possible.)
+
+- introduction: (Sarah)
+    - slice an overall optimization timeframe into smaller ones
+    - predict for shorter horizons
+    - control horizons / prediction horizons (control horizon <= prediciton horizon)
+- presentation Johannes
+    - Rolling horizon implementation in a dispatch resp. invest power market model
+    - discussion: lifetime consideration
+- presentation Tim / Laura
+    - SMOOTH
+    - distinction between dispatchable and non-dispatchable plants
+    - artificial costs
+    - wrapper um oemof -> build and solve oemof model for every timeslice
+- discussion:
+    - address certain components as pyomo outputs
+    - manipulate LP file instead of reading in from results
+    - alternative approach: calculate supporting values
+
+### oemof.db
+Future of oemof.db
+This might be interesting for the Open Energy Family and Open Energy Platform https://github.com/OpenEnergyPlatform - Ludwig
+
+### GitHub Workflows
+New insights on GitHub Workflows. Can we use some of these in the oemof community?
+Find the presentation of Jann here: xxxx
+Was können wir in oemof umsetzen?
+Naming convention für Issues sollte eingehalten werden.
+Beispiele in Doku
+
+Workflow PR/Issue
+- sich selbst im Issue assignen, ich arbeite dran, branch verlinken
+- (draft) PR anlegen, sobald man code hat (auch wenns nur ein bisschen ist), zeitnah, am besten mit erstem commit
+  auf den andere schonmal schauen sollen
+- Vorschlag: PR für codereview diskussionen, issue für allgemeine diskussionen die nicht ins code review passen
+  - kann schiefgehen, aufgrund schlechter Trennbarkeit/unangenehme Doppelstruktur für die Diskussion
+  - deshalb Alternative: ab PR ein Vermerkt im Issue, dass die Diskussion nur noch im PR passiert
+  
+black -Sl 79 (S: strings, -l 79 limitiert Zeilenlänge auf 79)
+
+black -l 79 -S
+
+--> Todo Caro: Übernahme in Doku
+
+### oemof-thermal
+Heat components under development (concentrating and non-concentrating solar thermal, heat grid, heat storage, compression heat pump)
+to be released by the end of the year
+- losses dependency of storage level quite flat, revisit example to check height of the storage
+- check if fixing d/h ratio would indeed lead to nonlinearities in investment case.
+ - literature for thermal storage models to classify the model: https://orbi.uliege.be/bitstream/2268/199778/1/CLIMA_2016_submission_750.pdf
+ - Qfly Project: csp error due to mirrors: http://www.cspservices.de/media/csps/CSPS-QFly-1709.pdf
+ - CSP-Docu: improve explanation of dataframe and the usage of the PV-Lib
+ - Who has interest in joining discussions to thermal component modelling in the openmod forum: https://forum.openmod-initiative.org/ ? We will create a tag "thermal" next week and inform you. Please list your email here:
+
+  - christian.brosig@th-koeln.de (TH Köln)
+  - sascha.birk@th-koeln.de (TH Köln)
+  - malte.fritz@hs-flensburg.de (ZNES, HS Flensburg)
+  - franziska.pleissner@beuth-hochschule.de
+  - johannes.roeder@uni-bremen.de
+  - martha.hoffmann@rl-institut.de (RLI)
+
+    Demand Side Management
+
+In context of the research project [WindNODE](https://reiner-lemoine-institut.de/windnode-schaufenster-fuer-intelligente-energie-nordostdeutschland/), the demand-side management (DSM) component [SinkDSM](https://oemof.readthedocs.io/en/latest/api/oemof.solph.html#oemof.solph.custom.SinkDSM) was developed. Implementation details, example/testing use case, and limits of applicablity will be presented. [jokochems](https://github.com/jokochems/) gives an overview on planned work for the beginning of 2020. The following discussion focuses on further development of DSM modeling in oemof.solph.
+
+- presentation Guido and Julian
+    - The custom SinkDSM component (inherits from Sink)
+    - Background: WindNODE project -> reaearch on local potential for flexibility options
+    - A minimal testing example: customer, PV, grid connection + DSM consideration
+    - Create a SinkDSM: reshape demand within constraints given
+    - Modelling approach from Zerrahn and Schill (2015)
+    - DSM formulation used (Zerrahn and Schill 2015) (method: delay)
+    - load adjustment constraint
+    - energy balance constriant (upshifts equal to downshifts over delay time)
+    - capacity constraints for upshifts resp. downshifts
+    - further capacity constraint (sum of DSM_up and DSM_down is constraint)
+    - discussion on DSM formulation
+    - effects with DSM formulation
+    - artificially extend delay time -> can be interpreted (parts of the portfolio are activated)
+    - limitation by DSM events in between: sum of DSM_up and DSM_down is constrained -> leftover potential will be used
+    - effects on DSM energy on hold
+    - case study: household DSM potential model (percentage of demand)
+      - shifting allowed only within one day allowed (assumption of project partner)
+      - simplified formulation for DSM as alternative option (method: interval)
+      - shifting allowed only within a time window of tau (e.g. 24 h)
+    - comparing both formulations
+
+- presentation Johannes
+
+
+
+## Protocol from the Plenary Sessions
+
+### New License
+the oemof framework has a new license
+https://github.com/oemof/organisation/issues/50
+
+### Report from the packages
+
+- windpowerlib - @SabineHaas
+- tespy - @fwitte
+- oemof-thermal - @jnnr
+- feedinlib - @birgits @gnn
+- oemof-tabular - @gnn
+- cydets - @fwitte
+- demandlib - @uvchik
+- solph - @uvchik
+- oemof_db - @uvchik @gplssm
+
+Slides for windpowerlib and tespy can be downloaded here: xxxx
+
+
+### Issue Auction and Pending Issues Do-a-thon
+
+We want to assign responsibilities to the developer of our oemof communiy. No skills needed - just the willingnes to push the issues development.
+Ask the assigned devs if the issue is still relevant, for which release and inform yourself about the content. This is an easy way to get newcomers to
+work with veteran developers and get their hands on some issues :)
+
+Issues and name assigned:
+    - #630: Uwe
+    - #542: Günni
+    - #187: David
+    - #567: Steffen
+    - #557: Jann Lauer
+    - #556: Johannes K.
+    - #406: Licensing oemof developer group
+    - #140: Uwe
+    - #597 & #544: Christian
+    - #514: 
+    - #528: Jann Lauer
+    - #560: Uwe
+    - #502: Günni
+    - #17: Steffen
+    - demandlib #7: Caro
+    - demandlib #2: Caro
+    - oemof-examples #2 & #26: Uwe
+    - oemof-examples #43: Jakob
+    - oemof-examples #20: Jann
+    - oemof-examples #27: Franzi
+    - #461: Jo
+    - #517: Günni
+    - #555: Jakob
+    - #609: Christian
+    - #592: Jann
+    - oemof-visio #3: Uwe
+    - #558: Jo
+    - #614: Franzi
+    - #627: Uwe
+    - #482: Jakob
+
+### Experiences with paid support and oemof foundation
+
+Short report on the experience giving paid support on python and oemof: https://github.com/oemof/organisation/issues/45
+come to a conclusion in the oemof foundation discussion: https://github.com/oemof/organisation/issues/44
+
+- Experiences with paid support:
+    - Jann berichtet von Erfahrungen des RLI: Firma ist ans RLI rangetreten. Sie überlegten, ob sie oemof nutzen wollen. RLI hat eine bezahlte Schulung für die Firma gemacht.
+    - Fragen, Entscheidungen, noch zu klären:
+        - auf Homepage nennen, dass folgende Institutionen Schulungen anbieten? --> dann müssen wir uns aber auch der Verantwortung stellen, evtl. überrollt uns Welle von Anfragen, aber auch erstmal gut, weil wir dann sehen, wieviele sich dafür interessieren. Anfragen kann man ja auch ablehnen.
+        - mit oemof foundation Schulungen anbieten?
+        - Einheitlichkeit: wieviel ist oemof Support wert?
+- Jann macht Issue, Entscheidung ob Nennung auf Homepage Ende Januar
+    
+### oemof foundation
+
+- Präsentation von Steffen ist hier zu finden: xxxx
+- Anmeldegebühr für developer meetings als (freiwillige) Kosten, nicht als Spende, damit abrechenbar als Dienstreisekosten
+- Zweck des Vereins: Treffen der oemof Community und Weiterentwicklung von oemof fördern
+- alle drei Jahre muss Gemeinnützigkeit überprüft werden
+- Vorteile: oemof repräsentieren unabhängig von den beteiligten Institutionen; Spenden können angenommen werden
+- könnte aber auch Nachteil sein, dass die Mitglieder vom oemof-Verein getrennt werden von der oemof-Community und sich andere ausgegrenzt fühlen
+- Es müssen 7 Mitglieder sein --> können das auch Institutionen sein?
+- alle sind sich einig, dass der Verein nicht den Charakter der offenen Community einschränken soll, Transparenz erfolgt weiter auf GitHub, z. B. PR mit Satzung
+- Weiteres Vorgehen: für alle kritischen offenen Punkte jeweils Issue eröffnen, um zu diskutieren + Deadline --> Steffen
+    
+### unbundling oemof and solph
+
+    - wurde beschlossen
+    - Uwe macht Issue, wartet ein paar Wochen, ob es Einwände gibt
+    
+### Date for v0.4.0 release
+- mit dem Unbundling von oemof und solph hätte oemof keine eigenen Releases mehr
+- deswegen geht es jetzt um das solph-Release v0.4.0
+- timeline: February / March 2020 
+- Jann wird organisatorisch das Release übernehmen und an Termine erinnern
+- Johannes R. wird es technisch durchführen
+
+### Reminder
+- Add Models to the models tab to oemof.org (and projects and publications)
+
+### Open Questions
+- through which channels can we reach people (e.g. when oemof has a new release)
+  - Newsletter (oemof.org) --> läuft gut, bitte eintragen wer Informationen haben will
+  - Github (oemof/organisation) --> detailliertere Informationen zum Mitdiskutieren
+
+### Next dev meeting (incl. user meeting)
+- where: Uni Bremen (Uwe, Johannes, David), user and dev meeting
+- when: May 2020. Holidays: 01.05., 08.05., 21.05.
+- Date: 13.05. to 15.05.2020
+
+
+### Feedback and Lessons learned
+- agenda has to be ready early, also for the user part
+- buffer time between sessions (discussions can be continued in coffee breaks)
+- agenda was well prepared, so not much time was spend with disussions about that
+- instructions to fork repositories, etc. should be published before to prepare yourself before the meeting or there should be a short session in the beginning, so beginners can do this preparation with a instructor
+- agenda proposal: basic workflow tutorial for the user meeting, how to work with git, github, sphinx, how do the teams on oemof work
+- input from outside the oemof community was good --> guest speakers are a good idea (e.g. pypsa, pyomo etc.)
+- black tea was missing and more green tea was needed
+- more small rooms whould help for the parallel sessions because of the noise
 
 ## Posters
 
