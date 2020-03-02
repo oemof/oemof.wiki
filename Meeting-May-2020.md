@@ -52,3 +52,4 @@ coming soon ...
 
 1. Francesco Witte (ZNES Flensburg) - [fwitte](https://github.com/fwitte)
 2. Johannes Röder (Uni Bremen) - [joroeder](https://github.com/joroeder)
+3. Jann Launer (RLI)
