@@ -13,3 +13,5 @@
 
 
 ## Participants
+
+1. @fwitte (ZNES Flensburg)
