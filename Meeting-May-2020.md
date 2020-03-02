@@ -18,6 +18,7 @@ coming soon ...
 ### List of Topics
 
 - Topic A: short explanation / link zu Issue/PR
+- Website: Decision on further financing (oemof foundation? Transfer from Wordpress to GitHub-Page? Other ideas?)
 
 
 ### Timetable
