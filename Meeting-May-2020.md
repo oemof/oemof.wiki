@@ -50,5 +50,5 @@ coming soon ...
 
 ## Participants
 
-1. Francesco Witte (ZNES Flensburg)
+1. Francesco Witte (ZNES Flensburg) - [fwitte](https://github.com/fwitte)
 2. Johannes Röder (Uni Bremen) - [joroeder](https://github.com/joroeder)
