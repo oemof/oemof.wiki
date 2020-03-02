@@ -11,6 +11,7 @@ Klagenfurter Str. 5, 28359 Bremen
 
 ## Suggested Accommodation
 
+coming soon ...
 
 ## Agenda
 
