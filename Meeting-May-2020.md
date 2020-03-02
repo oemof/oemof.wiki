@@ -14,4 +14,4 @@
 
 ## Participants
 
-1. @fwitte (ZNES Flensburg)
+1. Francesco Witte (ZNES Flensburg)
