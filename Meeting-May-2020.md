@@ -34,7 +34,9 @@ Klagenfurter Str. 5, 28359 Bremen
 ------|-------|-------|------
 09:00   | |   | 
 10:00   | |   | 
-11:00   | |   |  
+...     | |   |  
+18:30   | Transfer to Dinner |   |  
+19:30   | Dinner |   |  
 
 #### Friday, 15.05.
 
@@ -43,6 +45,7 @@ Klagenfurter Str. 5, 28359 Bremen
 09:00   | |   | 
 10:00   | |   | 
 11:00   | |   |  
+12:30   | End |   |  
 
 ## Participants
 
