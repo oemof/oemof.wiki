@@ -15,6 +15,11 @@ coming soon ...
 
 ## Agenda
 
+### List of Topics
+
+- Topic A: short explanation / link zu Issue/PR
+
+
 ### Timetable
 
 **P**: Presentation/Input
