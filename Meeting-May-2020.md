@@ -50,3 +50,4 @@ Klagenfurter Str. 5, 28359 Bremen
 ## Participants
 
 1. Francesco Witte (ZNES Flensburg)
+2. [joroeder](https://github.com/joroeder) (Uni Bremen)
