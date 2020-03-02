@@ -7,6 +7,7 @@
 * [[Meeting November 2018]]
 * [[Meeting May 2019]]
 * [[Meeting December 2019]]
+* [[Meeting May 2020]]
 
 ### Listings
 * [[Existing models]] (german)
