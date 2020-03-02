@@ -4,7 +4,7 @@
 
 ## Venue
 
-BIAS - Bremer Institut für angewandte Strahltechnik GmbH,
+BIAS,
 Klagenfurter Str. 5, 28359 Bremen
 
 [https://www.openstreetmap.org/relation/3589067](https://www.openstreetmap.org/relation/3589067)
