@@ -19,6 +19,9 @@ coming soon ...
 
 - Topic A: short explanation / link zu Issue/PR
 - Website: Decision on further financing (oemof foundation? Transfer from Wordpress to GitHub-Page? Other ideas?)
+- oemof.thermal Tutorial - How to use the new components
+- DHNx
+- Session on aggregation of decentralized solar power systems https://github.com/oemof/oemof/issues/647 (c-moeller)
 
 
 ### Timetable
@@ -59,3 +62,4 @@ coming soon ...
 1. Francesco Witte (ZNES Flensburg) - [fwitte](https://github.com/fwitte)
 2. Johannes Röder (Uni Bremen) - [joroeder](https://github.com/joroeder)
 3. Jann Launer (RLI)
+4. Caroline Möller (RLI) - [c-moeller](https://github.com/c-moeller)
