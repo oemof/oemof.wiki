@@ -1,0 +1,68 @@
+
+**Due to the current situation, the plan is to hold the first virtual oemof dev and user meeting! The date stays the same, there will be online sessions during that period.**
+
+## Date
+
+from 13th to 15th of May, 2020
+
+## Agenda
+
+### List of Topics
+
+Everyone is invited to contribute sessions!
+
+Please describe your session (content, type, chair, length) an put it to one of the groups below (user/dev).
+
+A session should address a specific topic.
+
+The type of a session can be for example a web-conference, a webinar, an audioconference, whatever is possible online and suits your intent (discussion, presentation, tutorial, talk, hands-on, ...).
+
+Deadline for contribution of sessions: **30th of April, 2020**
+
+#### Sessions with user focus
+
+Topic | Description | Type| Chair | Length [min] 
+------|-------|-------|------|------
+oemof.thermal Tutorial | How to use the new components |   |  | 
+ aggregation of decentralized solar power systems | https://github.com/oemof/oemof/issues/647 |   | c-moeller | 
+ |  |   |  | 
+
+#### Sessions with developer focus
+
+Topic | Description | Type| Chair | Length [min] 
+------|-------|-------|------|------
+Website | Decision on further financing (oemof foundation? Transfer from Wordpress to GitHub-Page? Other ideas?) |   |  | 
+DHNx | |   |  |
+ | |   |  |
+
+
+### Timetable
+
+The timetable will be filled soon based on the sessions above.
+
+#### Wednesday, 13.05.
+
+ Time | Topic | Chair | Type | Link | Participants 
+------|-------|-------|------|------|------
+ 10:00 - 11:30| |   |  | |
+ 
+
+#### Thursday, 14.05.
+
+ Time | Topic | Chair | Type | Link | Participants 
+------|-------|-------|------|------|------
+ 10:00 - 11:30| |   |  | |
+
+#### Friday, 15.05.
+
+
+ Time | Topic | Chair | Type | Link | Participants 
+------|-------|-------|------|------|------
+ 10:00 - 11:30| |   |  | |
+
+## Participants
+
+1. Francesco Witte (ZNES Flensburg) - [fwitte](https://github.com/fwitte)
+2. Johannes Röder (Uni Bremen) - [joroeder](https://github.com/joroeder)
+3. Jann Launer (RLI)
+4. Caroline Möller (RLI) - [c-moeller](https://github.com/c-moeller)
