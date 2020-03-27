@@ -66,3 +66,4 @@ The timetable will be filled soon based on the sessions above.
 2. Johannes Röder (Uni Bremen) - [joroeder](https://github.com/joroeder)
 3. Jann Launer (RLI)
 4. Caroline Möller (RLI) - [c-moeller](https://github.com/c-moeller)
+5. Sabine Haas (RLI) - [SabineHaas](https://github.com/SabineHaas)
