@@ -24,7 +24,7 @@ Deadline for contribution of sessions: **30th of April, 2020**
 Topic | Description | Type| Chair | Length [min] 
 ------|-------|-------|------|------
 oemof.thermal Tutorial | How to use the new components |   |  | 
- aggregation of decentralized solar power systems | https://github.com/oemof/oemof/issues/647 |   | c-moeller | 
+ aggregation of decentralized solar power systems | https://github.com/oemof/oemof-solph/issues/647 |   | c-moeller | 
  |  |   |  | 
 
 #### Sessions with developer focus
