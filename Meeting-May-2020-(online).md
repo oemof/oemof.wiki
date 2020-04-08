@@ -32,7 +32,7 @@ oemof.thermal Tutorial | How to use the new components |   |  |
 Topic | Description | Type| Chair | Length [min] 
 ------|-------|-------|------|------
 Website | Decision on further financing (oemof foundation? Transfer from Wordpress to GitHub-Page? Other ideas?) |   |  | 
-DHNx | |   |  |
+DHNx | Present the current state and discuss next steps for development of the district heating network toolbox |   | jnnr |
  | |   |  |
 
 
