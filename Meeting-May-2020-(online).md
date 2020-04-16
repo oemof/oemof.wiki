@@ -65,7 +65,8 @@ The timetable will be filled soon based on the sessions above.
 
 1. Francesco Witte (ZNES Flensburg) - [fwitte](https://github.com/fwitte)
 2. Johannes Röder (Uni Bremen) - [joroeder](https://github.com/joroeder)
-3. Jann Launer (RLI)
+3. Jann Launer (RLI) - [jnnr](https://github.com/jnnr)
 4. Caroline Möller (RLI) - [c-moeller](https://github.com/c-moeller)
 5. Sabine Haas (RLI) - [SabineHaas](https://github.com/SabineHaas)
 6. Martha Hoffmann (RLI) - [smartie2076](https://github.com/smartie2076)
+7. Jonathan Amme (RLI) - [nesnoj](https://github.com/nesnoj)
