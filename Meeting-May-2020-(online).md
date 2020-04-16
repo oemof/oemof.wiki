@@ -32,7 +32,7 @@ oemof.thermal Tutorial | How to use the new components |   |  |
 
 Topic | Description | Type| Chair | Length [min] 
 ------|-------|-------|------|------
-Website | Decision on further financing (oemof foundation? Transfer from Wordpress to GitHub-Page? Other ideas?) |   |  | 
+Website | Decision on further financing (oemof foundation? Transfer from Wordpress to GitHub-Page? Other ideas?) |   | busiing | 
 DHNx | Present the current state and discuss next steps for development of the district heating network toolbox |   | jnnr | 90m+
  | |   |  |
 
@@ -70,3 +70,4 @@ The timetable will be filled soon based on the sessions above.
 5. Sabine Haas (RLI) - [SabineHaas](https://github.com/SabineHaas)
 6. Martha Hoffmann (RLI) - [smartie2076](https://github.com/smartie2076)
 7. Jonathan Amme (RLI) - [nesnoj](https://github.com/nesnoj)
+8. Steffen Wehkamp (OFFIS) - [busiing](https://github.com/busiing)
