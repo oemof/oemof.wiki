@@ -25,7 +25,7 @@ Topic | Description | Type| Chair | Length [min]
 ------|-------|-------|------|------
 oemof.thermal Tutorial | How to use the new components |   |  | 
  aggregation of decentralized solar power systems | https://github.com/oemof/oemof-solph/issues/647 |   | c-moeller | 
-[WindNODE ABW](https://github.com/windnode/WindNODE_ABW) | A regional power+heat model with flexibility options | presentation | nesnoj | 30 min
+[WindNODE ABW](https://github.com/windnode/WindNODE_ABW) | A regional power+heat model with flexibility options | presentation | nesnoj | 30..45 min
  |  |   |  | 
 
 #### Sessions with developer focus
