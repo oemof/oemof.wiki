@@ -48,7 +48,13 @@ worth sharing (e.g. bdew-heatprofile implementation in demandlib)?**
 * **Which aspects of grid planning resp. tools have to be respected for further design of oemof/oemof.powerflow (dingo and beyond)?**
 * **Updates in oemof -> effects on dependent packages**
 
-
+Lessons Learned/ Feedback:
+* split sessions for total newbies and more advanced users
+* introduction to oemof - talk about what is possible so people get a quick overview if it is a good tool to use
+* tutorial where to find the documentation and how to work with it
+other:
+* establish forum for users
+* youtube video for installation of oemof for example (use the openmod channel, janet nagel will do it)
 
 #### Marketing
 * **Lately, other open source models e. g. OSeMOSYS and PsyPSA are advertising a lot via different channels e. g. the openmod mailing list**
