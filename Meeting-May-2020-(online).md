@@ -25,7 +25,8 @@ Topic | Description | Type| Chair | Length [min]
 ------|-------|-------|------|------
 oemof.thermal Tutorial | How to use the new components |   |  | 
 [WindNODE ABW](https://github.com/windnode/WindNODE_ABW) | A regional power+heat model with flexibility options | presentation | nesnoj | 30..45 min
- |  |   |  | 
+power market modeling in oemof | Overview on POMMES, a European dispatch and invest power market model using oemof | presentation | jokochems | 30..45 min
+|  |   |  |
 
 #### Sessions with developer focus
 
@@ -34,7 +35,8 @@ Topic | Description | Type| Chair | Length [min]
 Website | Decision on further financing (oemof foundation? Transfer from Wordpress to GitHub-Page? Other ideas?) |   | busiing | 
 DHNx | Present the current state and discuss next steps for development of the district heating network toolbox |   | jnnr | 90m+
 aggregation of decentralized solar power systems | https://github.com/oemof/oemof-solph/issues/647 |   | c-moeller | 
- | |   |  |
+Progress in demand response modelling | Current state / comparison of alternative modeling approaches | presentation | jokochems | 30..45 min
+|  |   |  |
 
 
 ### Timetable
@@ -71,3 +73,4 @@ The timetable will be filled soon based on the sessions above.
 6. Martha Hoffmann (RLI) - [smartie2076](https://github.com/smartie2076)
 7. Jonathan Amme (RLI) - [nesnoj](https://github.com/nesnoj)
 8. Steffen Wehkamp (OFFIS) - [busiing](https://github.com/busiing)
+9. Johannes Kochems (TU Berlin) - [jokochems](https://github.com/jokochems)
