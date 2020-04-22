@@ -74,3 +74,5 @@ The timetable will be filled soon based on the sessions above.
 7. Jonathan Amme (RLI) - [nesnoj](https://github.com/nesnoj)
 8. Steffen Wehkamp (OFFIS) - [busiing](https://github.com/busiing)
 9. Johannes Kochems (TU Berlin) - [jokochems](https://github.com/jokochems)
+10. Fernando Penaherrera (UOL/OFFIS) - [Fernando3161](https://github.com/Fernando3161)
+11. Björn - [B-Uhle](https://github.com/B-Uhle) (user-part)
