@@ -23,7 +23,7 @@ Deadline for contribution of sessions: **30th of April, 2020**
 
 Topic | Description | Type| Chair | Length [min] 
 ------|-------|-------|------|------
-oemof.thermal Tutorial | How to use the new components |   |  | 
+oemof.thermal Tutorial | How to use the new components | presentation  | c-moeller or jnnr  | 
 [WindNODE ABW](https://github.com/windnode/WindNODE_ABW) | A regional power+heat model with flexibility options | presentation | nesnoj | 30..45 min
 power market modeling in oemof | Overview on POMMES, a European dispatch and invest power market model using oemof | presentation | jokochems | 30..45 min
 |  |   |  |
