@@ -26,6 +26,7 @@ Topic | Description | Type| Chair | Length [min]
 oemof.thermal Tutorial | How to use the new components | presentation  | c-moeller or jnnr  | 
 [WindNODE ABW](https://github.com/windnode/WindNODE_ABW) | A regional power+heat model with flexibility options | presentation | nesnoj | 30..45 min
 power market modeling in oemof | Overview on POMMES, a European dispatch and invest power market model using oemof | presentation | jokochems | 30..45 min
+OpenEnergyPlatform - A community database for energy data | Introduction of the newest features | presentation  | Ludee | 30..45 min
 |  |   |  |
 
 #### Sessions with developer focus
@@ -36,6 +37,7 @@ Website | Decision on further financing (oemof foundation? Transfer from Wordpre
 DHNx | Present the current state and discuss next steps for development of the district heating network toolbox |   | jnnr | 90m+
 aggregation of decentralized solar power systems | https://github.com/oemof/oemof-solph/issues/647 |   | c-moeller | 
 Progress in demand response modelling | Current state / comparison of alternative modeling approaches | presentation | jokochems | 30..45 min
+oemof/tabular - OEP - OEO |  | Discussion  | 45 min |
 |  |   |  |
 
 
@@ -77,3 +79,4 @@ The timetable will be filled soon based on the sessions above.
 10. Fernando Penaherrera (UOL/OFFIS) - [Fernando3161](https://github.com/Fernando3161)
 11. Björn - [B-Uhle](https://github.com/B-Uhle) (user-part)
 12. Guido Pleßmann (RLI) - [gplssm](https://github.com/gplssm)
+13. Ludwig Hülk (RLI) - [Ludee](https://github.com/ludee)
