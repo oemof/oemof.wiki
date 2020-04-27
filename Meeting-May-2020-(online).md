@@ -37,7 +37,7 @@ Website | Decision on further financing (oemof foundation? Transfer from Wordpre
 DHNx | Present the current state and discuss next steps for development of the district heating network toolbox |   | jnnr | 90m+
 aggregation of decentralized solar power systems | https://github.com/oemof/oemof-solph/issues/647 |   | c-moeller | 
 Progress in demand response modelling | Current state / comparison of alternative modeling approaches | presentation | jokochems | 30..45 min
-oemof/tabular - OEP - OEO |  | Discussion  | 45 min |
+oemof/tabular - OEP - OEO |  | Discussion  | Ludee | 45 min
 |  |   |  |
 
 
