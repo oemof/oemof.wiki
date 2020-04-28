@@ -11,7 +11,7 @@ from 13th to 15th of May, 2020
 
 Everyone is invited to contribute sessions!
 
-Please describe your session (content, type, chair, length) an put it to one of the groups below (user/dev).
+Please describe your session (content, type, chair, length) an put it to one of the groups below (user/dev). If you do not have write access to this wiki, please describe your topic here: https://github.com/oemof/oemof/issues/59 and we will put it into the wiki.
 
 A session should address a specific topic.
 
