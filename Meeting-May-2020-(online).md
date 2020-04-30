@@ -38,6 +38,7 @@ DHNx | Present the current state and discuss next steps for development of the d
 aggregation of decentralized solar power systems | https://github.com/oemof/oemof-solph/issues/647 |   | c-moeller | 
 Progress in demand response modelling | Current state / comparison of alternative modeling approaches | presentation | jokochems | 30..45 min
 oemof/tabular - OEP - OEO |  | Discussion  | Ludee | 45 min
+windpowerlib | We will talk about the last steps for the upcoming release, open issues and next steps. | Work session | birgits | 45-60 min
 |  |   |  |
 
 
