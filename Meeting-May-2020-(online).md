@@ -19,10 +19,13 @@ The type of a session can be for example a web-conference, a webinar, an audioco
 
 Deadline for contribution of sessions: **30th of April, 2020**
 
+You are welcome to present your current oemof project in the session "project pitches" (see "Sessions with user focus" below). If you want to do that, please post here [https://github.com/oemof/oemof/issues/72](https://github.com/oemof/oemof/issues/72)
+
 #### Sessions with user focus
 
 Topic | Description | Type| Chair | Length [min] 
 ------|-------|-------|------|------
+project pitches | Everybody can shortly pitch their current project with oemof (max. 3 slides! max. 3 min.!) | presentation/plenum |  | 30...60 min, depending on participants
 oemof.thermal Tutorial | How to use the new components | presentation  | c-moeller or jnnr  | 
 [WindNODE ABW](https://github.com/windnode/WindNODE_ABW) | A regional power+heat model with flexibility options | presentation | nesnoj | 30..45 min
 power market modeling in oemof | Overview on POMMES, a European dispatch and invest power market model using oemof | presentation | jokochems | 30..45 min
