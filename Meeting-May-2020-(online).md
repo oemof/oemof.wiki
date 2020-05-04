@@ -85,3 +85,4 @@ The timetable will be filled soon based on the sessions above.
 11. Björn - [B-Uhle](https://github.com/B-Uhle) (user-part)
 12. Guido Pleßmann (RLI) - [gplssm](https://github.com/gplssm)
 13. Ludwig Hülk (RLI) - [Ludee](https://github.com/ludee)
+14. Uwe Krien (Uni Bremen) [uvchik](https://github.com/uvchik)
