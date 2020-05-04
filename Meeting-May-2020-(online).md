@@ -42,6 +42,7 @@ aggregation of decentralized solar power systems | https://github.com/oemof/oemo
 Progress in demand response modelling | Current state / comparison of alternative modeling approaches | presentation | jokochems | 30..45 min
 oemof/tabular - OEP - OEO |  | Discussion  | Ludee | 45 min
 windpowerlib | We will talk about the last steps for the upcoming release, open issues and next steps. | Work session | birgits | 45-60 min
+|Unbundling oemof / new skeletons | Explaining the new structure and the new testing environment. Explaining the new CIs that have been added. Everything is still in the move and can be decided.|Live presentation, discussion| uvchik|30-60 min|
 |  |   |  |
 
 
