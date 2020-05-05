@@ -50,6 +50,9 @@ windpowerlib | We will talk about the last steps for the upcoming release, open 
 
 The timetable will be filled soon based on the sessions above.
 
+- Issue: https://github.com/oemof/oemof/issues/73
+- Current time table: https://ethercalc.org/b2zg1e72npzv
+
 #### Wednesday, 13.05.
 
  Time | Topic | Chair | Type | Link | Participants 
