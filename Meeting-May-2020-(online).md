@@ -90,3 +90,4 @@ The timetable will be filled soon based on the sessions above.
 13. Ludwig Hülk (RLI) - [Ludee](https://github.com/ludee)
 14. Uwe Krien (Uni Bremen) [uvchik](https://github.com/uvchik)
 15. Max Parzen (University of Edinburgh) [pz-max](https://github.com/pz-max)
+16. David Beier (Uni Bremen) [beierd](https://github.com/beierd)
