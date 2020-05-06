@@ -89,3 +89,4 @@ The timetable will be filled soon based on the sessions above.
 12. Guido Pleßmann (RLI) - [gplssm](https://github.com/gplssm)
 13. Ludwig Hülk (RLI) - [Ludee](https://github.com/ludee)
 14. Uwe Krien (Uni Bremen) [uvchik](https://github.com/uvchik)
+15. Max Parzen (University of Edinburgh) [pz-max](https://github.com/pz-max)
