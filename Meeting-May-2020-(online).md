@@ -92,3 +92,4 @@ The timetable will be filled soon based on the sessions above.
 15. Max Parzen (University of Edinburgh) [pz-max](https://github.com/pz-max)
 16. David Beier (Uni Bremen) [beierd](https://github.com/beierd)
 17. Francesco Mezzera (Politecnico di Milano) [fra-mezzera](https://github.com/fra-mezzera)
+18. Sarah Berendes (RLI) [srhbrnds](https://github.com/srhbrnds)
