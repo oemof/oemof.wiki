@@ -95,5 +95,5 @@ The timetable will be filled soon based on the sessions above.
 18. Tim Scherwath (BBHC) [tscherwath](https://github.com/tscherwath)
 19. Martin Dotzauer (DBFZ) [Bitte1Bit](https://github.com/Bitte1Bit)
 20. Yannick Werner (TU Berlin)
-21. Jakob Wolf (Beuth Hochschule) - [jakob-wo]
-22. Hendrik Huyskens (RLI) [henhuy](https://github.com/henhuy)
+21. Jakob Wolf (Beuth Hochschule) - [jakob-wo](https://github.com/jakob-wo)
+22. Hendrik Huyskens (RLI) [henhuy](https://github.com/jakob-wo)
