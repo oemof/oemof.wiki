@@ -97,5 +97,7 @@ The timetable will be filled soon based on the sessions above.
 20. Yannick Werner (TU Berlin)
 21. Jakob Wolf (Beuth Hochschule) - [jakob-wo](https://github.com/jakob-wo)
 22. Hendrik Huyskens (RLI) [henhuy](https://github.com/jakob-wo)
-*********
+
+***
+
 23. Mathias Heiker (Hochschule Osnabrück) [mheiker](https://github.com/mheiker)
