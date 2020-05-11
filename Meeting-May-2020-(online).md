@@ -1,5 +1,5 @@
 
-**Due to the current situation, the plan is to hold the first virtual oemof dev and user meeting! The date stays the same, there will be online sessions during that period.**
+**Due to the current situation, the first virtual oemof dev and user meeting is going to take place! The date stays the same, there will be online sessions during that period.**
 
 ## Date
 
@@ -7,19 +7,28 @@ from 13th to 15th of May, 2020
 
 ## Agenda
 
+### Timetable
+
+Here, you will find the current time table:
+
+- Current time table: https://ethercalc.org/b2zg1e72npzv
+- Issue: https://github.com/oemof/oemof/issues/73
+
+There is a stream available for up to 200 participants without registration. The link can be found [here](https://ethercalc.org/b2zg1e72npzv) (same link as time table).
+
+In the stream, questions can be asked via the chat. If you want to be part of the session and be able to talk you have to send an e-mail with the sessions you want to take part to the following address:
+
+oemof_spring_meeting_2020@posteo.eu
+
+On Tuesday night you will get an e-mail with all login details. The 22 participants, [on this list](https://github.com/oemof/oemof/wiki/Meeting-May-2020-%28online%29#participants) will have priority. The limit for each session is 22.
+
 ### List of Topics
 
-Everyone is invited to contribute sessions!
-
-Please describe your session (content, type, chair, length) an put it to one of the groups below (user/dev). If you do not have write access to this wiki, please describe your topic here: https://github.com/oemof/oemof/issues/59 and we will put it into the wiki.
-
-A session should address a specific topic.
-
-The type of a session can be for example a web-conference, a webinar, an audioconference, whatever is possible online and suits your intent (discussion, presentation, tutorial, talk, hands-on, ...).
-
-Deadline for contribution of sessions: **30th of April, 2020**
-
 You are welcome to present your current oemof project in the session "project pitches" (see "Sessions with user focus" below). If you want to do that, please post here [https://github.com/oemof/oemof/issues/72](https://github.com/oemof/oemof/issues/72)
+
+There could be the option of adding additional sessions, since there are some slots open. Please join the welcome session on Wednesday. This options will be discussed there. You can also post in here: https://github.com/oemof/oemof/issues/59.
+
+The following should give an overview of the announced sessions.
 
 #### Sessions with user focus
 
@@ -46,32 +55,7 @@ windpowerlib | We will talk about the last steps for the upcoming release, open 
 |  |   |  |
 
 
-### Timetable
 
-The timetable will be filled soon based on the sessions above.
-
-- Issue: https://github.com/oemof/oemof/issues/73
-- Current time table: https://ethercalc.org/b2zg1e72npzv
-
-#### Wednesday, 13.05.
-
- Time | Topic | Chair | Type | Link | Participants 
-------|-------|-------|------|------|------
- 10:00 - 11:30| |   |  | |
- 
-
-#### Thursday, 14.05.
-
- Time | Topic | Chair | Type | Link | Participants 
-------|-------|-------|------|------|------
- 10:00 - 11:30| |   |  | |
-
-#### Friday, 15.05.
-
-
- Time | Topic | Chair | Type | Link | Participants 
-------|-------|-------|------|------|------
- 10:00 - 11:30| |   |  | |
 
 ## Participants
 
