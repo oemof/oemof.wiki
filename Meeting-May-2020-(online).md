@@ -81,7 +81,5 @@ windpowerlib | We will talk about the last steps for the upcoming release, open 
 20. Yannick Werner (TU Berlin)
 21. Jakob Wolf (Beuth Hochschule) - [jakob-wo](https://github.com/jakob-wo)
 22. Hendrik Huyskens (RLI) [henhuy](https://github.com/jakob-wo)
-
-***
-
 23. Mathias Heiker (Hochschule Osnabrück) [mheiker](https://github.com/mheiker)
+24. Birgit Schachler (RLI) [birgits](https://github.com/birgits)
