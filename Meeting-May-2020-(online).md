@@ -96,3 +96,4 @@ The timetable will be filled soon based on the sessions above.
 19. Martin Dotzauer (DBFZ) [Bitte1Bit](https://github.com/Bitte1Bit)
 20. Yannick Werner (TU Berlin)
 21. Jakob Wolf (Beuth Hochschule) - [jakob-wo]
+22. Hendrik Huyskens [henhuy](https://github.com/henhuy)
