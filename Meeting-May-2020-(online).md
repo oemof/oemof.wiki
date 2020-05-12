@@ -83,3 +83,4 @@ windpowerlib | We will talk about the last steps for the upcoming release, open 
 22. Hendrik Huyskens (RLI) [henhuy](https://github.com/jakob-wo)
 23. Mathias Heiker (Hochschule Osnabrück) [mheiker](https://github.com/mheiker)
 24. Birgit Schachler (RLI) [birgits](https://github.com/birgits)
+25. Samuel (?) [makki111](https://github.com/makki111)
