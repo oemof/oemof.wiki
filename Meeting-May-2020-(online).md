@@ -5,6 +5,12 @@
 
 from 13th to 15th of May, 2020
 
+## Documentation
+
+Etherpad for documentation:
+
+[https://etherpad.wikimedia.org/p/oemof-dev-user-2020](https://etherpad.wikimedia.org/p/oemof-dev-user-2020)
+
 ## Agenda
 
 ### Timetable
