@@ -31,3 +31,10 @@ from 2nd to 4th of December, 2020
 * Included subtopics: using oemof.network base classes in tespy, share plotting capabilities
 * Would organise:
 * Interested: Patrik Schönfeldt,Francesco Witte
+
+#### Plenum Session: Decisions wanted!
+* Would organise/chair: joroeder
+* Pitch your issue! Place for open issues with open decisions
+* Procedure (max. 10 min per issue): pitch - discussion - decision 
+* If you want to have a feedback/decision on your Issue, please add your Issue and Name here:
+   * [#83](https://github.com/oemof/oemof/issues/83) joroeder
