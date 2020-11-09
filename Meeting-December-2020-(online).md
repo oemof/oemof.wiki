@@ -13,14 +13,14 @@ from 2nd to 4th of December, 2020
 * Interested:
 
 #### Website
-* Included subtopics: Self-hosting, Financing
+* Included subtopics: Self-hosting, Financing, Userforums
 * Would organise:
-* Interested: Patrik Schönfeldt, 
+* Interested: Patrik Schönfeldt, Francesco Witte
 
 #### Function signatures
 * Included subtopics: **kwargs vs. explicit args, harmonising oemof packages (e.g. solph and TESPy), https://github.com/oemof/oemof-solph/issues/729, https://github.com/oemof/oemof-solph/pull/727
 * Would organise: Patrik Schönfeldt,
-* Interested:
+* Interested: Francesco Witte
 
 #### Structure of solph
 * Included subtopics: separation into blocks/ components/ custom/ etc.; https://github.com/oemof/oemof-solph/issues/588#issuecomment-686462159
@@ -30,4 +30,4 @@ from 2nd to 4th of December, 2020
 #### Integration of TESPy
 * Included subtopics: using oemof.network base classes in tespy, share plotting capabilities
 * Would organise:
-* Interested: Patrik Schönfeldt,
+* Interested: Patrik Schönfeldt,Francesco Witte
