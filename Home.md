@@ -10,5 +10,9 @@
 * [[Meeting May 2020 (online)]]
 * [[Meeting-December-2020-(online)]]
 
+### Guides
+
+* [[How to release]]
+
 ### Listings
 * [[Existing models]] (german)
