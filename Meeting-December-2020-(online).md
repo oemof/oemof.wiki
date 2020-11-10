@@ -5,6 +5,8 @@ from 2nd to 4th of December, 2020
 
 ## Agenda
 
+> **Note:** If you do not have write access to the wiki, just add you points at https://github.com/oemof/oemof/issues/80.
+
 ### Collection of Topics
 
 #### Foundation/ association
