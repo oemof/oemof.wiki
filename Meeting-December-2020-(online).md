@@ -40,3 +40,10 @@ from 2nd to 4th of December, 2020
 * Procedure (max. 10 min per issue): pitch - discussion - decision 
 * If you want to have a feedback/decision on your Issue, please add your Issue and Name here:
    * [#83](https://github.com/oemof/oemof/issues/83) joroeder
+
+#### DHNx
+* Discussion of further developments/improvements
+* Session for people who are interested in the development of DHNx
+* Would organize: joroeder
+* Interested: 
+
