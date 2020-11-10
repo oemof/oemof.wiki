@@ -4,6 +4,7 @@ Leave this issue open until the release is done and close it with a comment to i
 * Test the examples and start an issue for non working examples.
 * Keep an eye on open issues that are set to your release but seem to be forgotten.
 * Make sure you have a pypi account with the rights to update [oemof](https://pypi.python.org/pypi/oemof) or ask somebody to upload the release for you.
+* For a first release of a new package, make sure that there is a Zenodo hook before you release such that the new release can trigger a new DOI on Zenodo
 
 ### Day of release
 * Close "forgotten" issues with a recapitulatory comment or set them to a later release if they are still important.
