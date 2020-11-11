@@ -12,7 +12,7 @@ from 2nd to 4th of December, 2020
 #### Foundation/ association
 * Included subtopics: Current status of the process
 * Would organise: Patrik Schönfeldt,
-* Interested:
+* Interested: joroeder
 
 #### Website
 * Included subtopics: Self-hosting, Financing, Userforums
@@ -27,7 +27,7 @@ from 2nd to 4th of December, 2020
 #### Structure of solph
 * Included subtopics: separation into blocks/ components/ custom/ etc.; https://github.com/oemof/oemof-solph/issues/588#issuecomment-686462159
 * Would organise: Patrik Schönfeldt,
-* Interested:
+* Interested: joroeder
 
 #### Integration of TESPy
 * Included subtopics: using oemof.network base classes in tespy, share plotting capabilities
