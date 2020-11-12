@@ -11,28 +11,28 @@ from 2nd to 4th of December, 2020
 
 #### Foundation/ association
 * Included subtopics: Current status of the process
-* Would organise: Patrik Schönfeldt,
+* Would organise: p-snft,
 * Interested: joroeder, c-moeller
 
 #### Website
 * Included subtopics: Self-hosting, Financing, Userforums, Design and Maintenance, Picture licences
 * Would organise: c-moeller
-* Interested: Patrik Schönfeldt, Francesco Witte
+* Interested: p-snft, Francesco Witte
 
 #### Function signatures
 * Included subtopics: **kwargs vs. explicit args, harmonising oemof packages (e.g. solph and TESPy), https://github.com/oemof/oemof-solph/issues/729, https://github.com/oemof/oemof-solph/pull/727
-* Would organise: Patrik Schönfeldt,
+* Would organise: p-snft,
 * Interested: Francesco Witte
 
 #### Structure of solph
 * Included subtopics: separation into blocks/ components/ custom/ etc.; https://github.com/oemof/oemof-solph/issues/588#issuecomment-686462159
-* Would organise: Patrik Schönfeldt,
+* Would organise: p-snft
 * Interested: joroeder, c-moeller
 
 #### Integration of TESPy
 * Included subtopics: using oemof.network base classes in tespy, share plotting capabilities
 * Would organise:
-* Interested: Patrik Schönfeldt,Francesco Witte
+* Interested: p-snft, Francesco Witte
 
 #### Plenum Session: Decisions wanted!
 * Would organise/chair: joroeder
@@ -45,5 +45,5 @@ from 2nd to 4th of December, 2020
 * Discussion of further developments/improvements
 * Session for people who are interested in the development of DHNx
 * Would organize: joroeder
-* Interested: 
+* Interested: p-snft
 
