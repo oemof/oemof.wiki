@@ -47,3 +47,7 @@ from 2nd to 4th of December, 2020
 * Would organize: joroeder
 * Interested: p-snft
 
+#### Drag-and-drop interface
+* Included subtopics: [Multi-Vector Simulator](https://github.com/rl-institut/multi-vector-simulator/)
+* Would organise: smartie2076
+* Interested: p-snft
