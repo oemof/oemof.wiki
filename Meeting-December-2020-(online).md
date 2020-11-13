@@ -9,6 +9,19 @@ from 2nd to 4th of December, 2020
 
 ### Collection of Topics
 
+#### Welcome / Reports from the packages
+* Welcome and general announcements
+* Reports from the packages:
+    * oemof-solph:
+    * oemof-thermal:
+    * demandlib:
+    * DHNx:
+    * tespy:
+    * feedinlib:
+    * oemof-tabular:
+* Would organise:
+* Interested:
+
 #### Foundation/ association
 * Included subtopics: Current status of the process
 * Would organise: p-snft,
