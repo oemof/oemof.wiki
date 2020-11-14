@@ -60,6 +60,12 @@ from 2nd to 4th of December, 2020
 * Would organize: joroeder
 * Interested: p-snft
 
+#### Using iPython Notebooks in some parts of the online documentation
+* Discussion of up- and downsides, challenges for implementation
+* Session for people who are interested or have experience in integration of ipynb into readthedocs
+* Would organize: fwitte (no experience, want to see, whether using ipynb for example documentation is beneficial)
+* Interested:
+
 #### Building up on experience: What to take from individual models for the oemof-community
 * Presentation of models based on oemof from a dev perspective - what can we learn from individual projects?
 * Structure: Model presentation for 5 minutes, learning outcomes/difficulties/oemof issues/reusable code 5 minutes, 10 minutes discussion how we could create synergies/oemof improvements
