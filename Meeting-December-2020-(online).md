@@ -28,7 +28,7 @@ from 2nd to 4th of December, 2020
 | 12:00    |                | **lunchtime**                                                    |   |   |
 | 14:00    |                | Integration of TESPy                                             |   |   |
 | 15:15    | joroeder, jnnr | DHNx                                                             |   |   |
-| 16:30    |                | optional session                                                 |   |   |
+| 16:30    |                | *optional session*                                                |   |   |
 |          |                |                                                                  |   |   |
 | 20:00    |                | virtual social event                                             |   |   |
 
