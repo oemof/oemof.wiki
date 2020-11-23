@@ -15,6 +15,7 @@ from 2nd to 4th of December, 2020
 * Francesco Witte
 * [uvchik](https://github.com/uvchik)
 * jnnr
+* cfoth
 
 ### Collection of Topics
 
@@ -29,27 +30,27 @@ from 2nd to 4th of December, 2020
     * feedinlib:
     * oemof-tabular:
 * Would organise: uvchik
-* Interested: uvchik
+* Interested: uvchik, cfoth
 
 #### Foundation/ association
 * Included subtopics: Current status of the process
 * Would organise: p-snft,
-* Interested: joroeder, c-moeller, uvchik
+* Interested: joroeder, c-moeller, uvchik, cfoth
 
 #### Website
 * Included subtopics: Self-hosting, Financing, Userforums, Design and Maintenance, Picture licences
 * Would organise: c-moeller
-* Interested: p-snft, Francesco Witte
+* Interested: p-snft, Francesco Witte, cfoth
 
 #### Function signatures
 * Included subtopics: **kwargs vs. explicit args, harmonising oemof packages (e.g. solph and TESPy), https://github.com/oemof/oemof-solph/issues/729, https://github.com/oemof/oemof-solph/pull/727
 * Would organise: p-snft,
-* Interested: Francesco Witte, uvchik
+* Interested: Francesco Witte, uvchik, cfoth
 
 #### Structure of solph 1
 * Included subtopics: separation into blocks/ components/ custom/ etc.; https://github.com/oemof/oemof-solph/issues/588#issuecomment-686462159
 * Would organise: p-snft
-* Interested: joroeder, c-moeller, uvchik, jnnr
+* Interested: joroeder, c-moeller, uvchik, jnnr, cfoth
 
 #### Structure of solph 2: Model classes and the EnergySystem class
 * Is the model part of the energy system or the energy system part of the model?
@@ -62,7 +63,7 @@ from 2nd to 4th of December, 2020
 #### Integration of TESPy
 * Included subtopics: using oemof.network base classes in tespy, share plotting capabilities
 * Would organise:
-* Interested: p-snft, Francesco Witte
+* Interested: p-snft, Francesco Witte, cfoth
 
 #### Plenum Session: Decisions wanted!
 * Would organise/chair: joroeder
@@ -76,7 +77,7 @@ from 2nd to 4th of December, 2020
 * Discussion of further developments/improvements
 * Session for people who are interested in the development of DHNx
 * Would organize: joroeder, jnnr
-* Interested: p-snft
+* Interested: p-snft, cfoth
 
 #### Using iPython Notebooks in some parts of the online documentation
 * Discussion of up- and downsides, challenges for implementation
@@ -92,4 +93,4 @@ from 2nd to 4th of December, 2020
     * [Multi-Vector Simulator](https://github.com/rl-institut/multi-vector-simulator/) (smartie2076): ES Graph, drag-and-drop, learning outcomes for tool development
     * ENaQ Meta Model (p-snft): Adapted `solph.custom.Link`
 * Would organise: smartie2076 (Martha Hoffmann, RLI)
-* Interested: p-snft
+* Interested: p-snft, cfoth
