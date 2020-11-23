@@ -59,12 +59,12 @@ from 2nd to 4th of December, 2020
     * oemof-solph:
     * oemof-thermal:
     * demandlib:
-    * DHNx:
+    * DHNx: joroeder
     * tespy:
     * feedinlib:
     * oemof-tabular:
 * Would organise: uvchik
-* Interested: uvchik, cfoth
+* Interested: uvchik, cfoth, joroeder
 
 #### Foundation/ association
 * Included subtopics: Current status of the process
@@ -79,7 +79,7 @@ from 2nd to 4th of December, 2020
 #### Function signatures
 * Included subtopics: **kwargs vs. explicit args, harmonising oemof packages (e.g. solph and TESPy), https://github.com/oemof/oemof-solph/issues/729, https://github.com/oemof/oemof-solph/pull/727
 * Would organise: p-snft,
-* Interested: fwitte, uvchik, cfoth
+* Interested: fwitte, uvchik, cfoth, joroeder
 
 #### Structure of solph 1
 * Included subtopics: separation into blocks/ components/ custom/ etc.; https://github.com/oemof/oemof-solph/issues/588#issuecomment-686462159
@@ -92,12 +92,12 @@ from 2nd to 4th of December, 2020
 * Why are there no results in the EnergySystem.results attribute?
 * How do we want the structure of these classes in the future?
 * Would organise: uvchik
-* Interested:
+* Interested: joroeder
 
 #### Integration of TESPy
 * Included subtopics: using oemof.network base classes in tespy, share plotting capabilities
 * Would organise:
-* Interested: p-snft, fwitte, cfoth
+* Interested: p-snft, fwitte, cfoth, joroeder
 
 #### Plenum Session: Decisions wanted!
 * Would organise/chair: joroeder
@@ -122,7 +122,7 @@ from 2nd to 4th of December, 2020
 #### Multiperiod Optimization
 * We want to implement multiperiod optimization covering several different timelines at the same time. A major usecase would be to have sampling based assessments of interventions, like ancillary service demands.
 * Would organize: fhell, e-zolotarevskaya
-* Interested: c-moeller
+* Interested: c-moeller, joroeder
 + **not possible on Thursday**
 
 #### Building on experience: What to take from individual models for the oemof-community
@@ -133,4 +133,4 @@ from 2nd to 4th of December, 2020
     * [Multi-Vector Simulator](https://github.com/rl-institut/multi-vector-simulator/) (smartie2076): ES Graph, drag-and-drop, learning outcomes for tool development
     * ENaQ Meta Model (p-snft): Adapted `solph.custom.Link`
 * Would organise: smartie2076 (Martha Hoffmann, RLI)
-* Interested: p-snft, cfoth
+* Interested: p-snft, cfoth, joroeder
