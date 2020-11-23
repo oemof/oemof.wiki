@@ -7,6 +7,14 @@ from 2nd to 4th of December, 2020
 
 > **Note:** If you do not have write access to the wiki, just add you points at https://github.com/oemof/oemof/issues/80.
 
+## Attendees 
+
+* p-snft,
+* joroeder
+* c-moeller
+* Francesco Witte
+* [uvchik](https://github.com/uvchik)
+
 ### Collection of Topics
 
 #### Welcome / Reports from the packages
@@ -19,8 +27,8 @@ from 2nd to 4th of December, 2020
     * tespy:
     * feedinlib:
     * oemof-tabular:
-* Would organise:
-* Interested:
+* Would organise: uvchik
+* Interested: uvchik
 
 #### Foundation/ association
 * Included subtopics: Current status of the process
