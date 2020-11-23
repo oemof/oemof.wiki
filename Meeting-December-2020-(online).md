@@ -7,6 +7,40 @@ from 2nd to 4th of December, 2020
 
 > **Note:** If you do not have write access to the wiki, just add you points at https://github.com/oemof/oemof/issues/80.
 
+#### Wednesday, 02.12.2020
+
+| Time  | Chair     | Topic                               |   |   |
+|-------|-----------|-------------------------------------|---|---|
+| 09:00 | uvchik    | Welcome / Reports from the packages |   |   |
+| 10:00 | p-snft    | Foundation / association            |   |   |
+| 11:00 | p-snft    | Function signatures                 |   |   |
+| 12:00 |           | **lunchtime**                       |   |   |
+| 14:00 | uvchik    | oemof.network                       |   |   |
+| 15:15 | c-moeller | Website                             |   |   |
+| 16:30 | fhell, e-zolotarevskaya | Multiperiod Optimization |   |   |
+
+#### Thursday, 03.12.2020
+
+|     Time |     Chair      |     Topic                                                        |   |   |
+|----------|----------------|------------------------------------------------------------------|---|---|
+| 09:00    | p-snft         | Structure   of solph 1                                           |   |   |
+| 10:45    | uvchik         | Structure of solph 2: Model   classes and the EnergySystem class |   |   |
+| 12:00    |                | **lunchtime**                                                    |   |   |
+| 14:00    |                | Integration of TESPy                                             |   |   |
+| 15:15    | joroeder, jnnr | DHNx                                                             |   |   |
+| 16:30    |                | optional session                                                 |   |   |
+|          |                |                                                                  |   |   |
+| 20:00    |                | virtual social event                                             |   |   |
+
+#### Friday, 04.12.2020
+
+| Time  | Chair       | Topic                                                                                 |   |   |
+|-------|-------------|---------------------------------------------------------------------------------------|---|---|
+| 09:00 | joroeder    | Plenum   Session: Decisions wanted!                                                   |   |   |
+| 10:00 | fwitte      | Using iPython Notebooks in   some parts of the online documentation                   |   |   |
+| 11:00 | smartie2076 | Building on experience: What   to take from individual models for the oemof-community |   |   |
+
+
 ## Attendees 
 
 * p-snft,
