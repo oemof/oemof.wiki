@@ -44,7 +44,7 @@ from 2nd to 4th of December, 2020
 ## Attendees 
 
 * p-snft,
-* joroeder
+* [joroeder](https://github.com/joroeder)
 * c-moeller
 * fwitte
 * [uvchik](https://github.com/uvchik)
