@@ -12,7 +12,7 @@ from 2nd to 4th of December, 2020
 * p-snft,
 * joroeder
 * c-moeller
-* Francesco Witte
+* fwitte
 * [uvchik](https://github.com/uvchik)
 * jnnr
 * cfoth
@@ -40,12 +40,12 @@ from 2nd to 4th of December, 2020
 #### Website
 * Included subtopics: Self-hosting, Financing, Userforums, Design and Maintenance, Picture licences
 * Would organise: c-moeller
-* Interested: p-snft, Francesco Witte, cfoth
+* Interested: p-snft, fwitte, cfoth
 
 #### Function signatures
 * Included subtopics: **kwargs vs. explicit args, harmonising oemof packages (e.g. solph and TESPy), https://github.com/oemof/oemof-solph/issues/729, https://github.com/oemof/oemof-solph/pull/727
 * Would organise: p-snft,
-* Interested: Francesco Witte, uvchik, cfoth
+* Interested: fwitte, uvchik, cfoth
 
 #### Structure of solph 1
 * Included subtopics: separation into blocks/ components/ custom/ etc.; https://github.com/oemof/oemof-solph/issues/588#issuecomment-686462159
@@ -63,7 +63,7 @@ from 2nd to 4th of December, 2020
 #### Integration of TESPy
 * Included subtopics: using oemof.network base classes in tespy, share plotting capabilities
 * Would organise:
-* Interested: p-snft, Francesco Witte, cfoth
+* Interested: p-snft, fwitte, cfoth
 
 #### Plenum Session: Decisions wanted!
 * Would organise/chair: joroeder
