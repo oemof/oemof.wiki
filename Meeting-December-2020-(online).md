@@ -85,7 +85,7 @@ from 2nd to 4th of December, 2020
 * Would organize: fwitte (no experience, want to see, whether using ipynb for example documentation is beneficial)
 * Interested:
 
-#### Building up on experience: What to take from individual models for the oemof-community
+#### Building on experience: What to take from individual models for the oemof-community
 * Presentation of models based on oemof from a dev perspective - what can we learn from individual projects?
 * Structure: Model presentation for 5 minutes, learning outcomes/difficulties/oemof issues/reusable code 5 minutes, 10 minutes discussion how we could create synergies/oemof improvements
 * **If you can imagine presenting your model from a dev perspective, please comment in [this issue](https://github.com/oemof/oemof/issues/84)**
