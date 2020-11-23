@@ -14,6 +14,7 @@ from 2nd to 4th of December, 2020
 * c-moeller
 * Francesco Witte
 * [uvchik](https://github.com/uvchik)
+* jnnr
 
 ### Collection of Topics
 
@@ -48,7 +49,7 @@ from 2nd to 4th of December, 2020
 #### Structure of solph 1
 * Included subtopics: separation into blocks/ components/ custom/ etc.; https://github.com/oemof/oemof-solph/issues/588#issuecomment-686462159
 * Would organise: p-snft
-* Interested: joroeder, c-moeller, uvchik
+* Interested: joroeder, c-moeller, uvchik, jnnr
 
 #### Structure of solph 2: Model classes and the EnergySystem class
 * Is the model part of the energy system or the energy system part of the model?
@@ -74,7 +75,7 @@ from 2nd to 4th of December, 2020
 #### DHNx
 * Discussion of further developments/improvements
 * Session for people who are interested in the development of DHNx
-* Would organize: joroeder
+* Would organize: joroeder, jnnr
 * Interested: p-snft
 
 #### Using iPython Notebooks in some parts of the online documentation
