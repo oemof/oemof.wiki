@@ -33,7 +33,7 @@ from 2nd to 4th of December, 2020
 #### Foundation/ association
 * Included subtopics: Current status of the process
 * Would organise: p-snft,
-* Interested: joroeder, c-moeller
+* Interested: joroeder, c-moeller, uvchik
 
 #### Website
 * Included subtopics: Self-hosting, Financing, Userforums, Design and Maintenance, Picture licences
@@ -43,12 +43,20 @@ from 2nd to 4th of December, 2020
 #### Function signatures
 * Included subtopics: **kwargs vs. explicit args, harmonising oemof packages (e.g. solph and TESPy), https://github.com/oemof/oemof-solph/issues/729, https://github.com/oemof/oemof-solph/pull/727
 * Would organise: p-snft,
-* Interested: Francesco Witte
+* Interested: Francesco Witte, uvchik
 
-#### Structure of solph
+#### Structure of solph 1
 * Included subtopics: separation into blocks/ components/ custom/ etc.; https://github.com/oemof/oemof-solph/issues/588#issuecomment-686462159
 * Would organise: p-snft
-* Interested: joroeder, c-moeller
+* Interested: joroeder, c-moeller, uvchik
+
+#### Structure of solph 2: Model classes and the EnergySystem class
+* Is the model part of the energy system or the energy system part of the model?
+* Shalle we reopen [#315](https://github.com/oemof/oemof-solph/issues/315)
+* Why are there no results in the EnergySystem.results attribute?
+* How do we want the structure of these classes in the future?
+* Would organise: uvchik
+* Interested:
 
 #### Integration of TESPy
 * Included subtopics: using oemof.network base classes in tespy, share plotting capabilities
