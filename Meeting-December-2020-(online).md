@@ -85,6 +85,11 @@ from 2nd to 4th of December, 2020
 * Would organize: fwitte (no experience, want to see, whether using ipynb for example documentation is beneficial)
 * Interested:
 
+#### Multiperiod Optimization
+* We want to implement multiperiod optimization covering several different timelines at the same time. A major usecase would be to have sampling based assessments of interventions, like ancillary service demands.
+* Would organize: fhell, e-zolotarevskaya
+* Interested:
+
 #### Building on experience: What to take from individual models for the oemof-community
 * Presentation of models based on oemof from a dev perspective - what can we learn from individual projects?
 * Structure: Model presentation for 5 minutes, learning outcomes/difficulties/oemof issues/reusable code 5 minutes, 10 minutes discussion how we could create synergies/oemof improvements
