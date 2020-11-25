@@ -57,14 +57,14 @@ from 2nd to 4th of December, 2020
 * Welcome and general announcements
 * Reports from the packages:
     * oemof-solph:
-    * oemof-thermal:
+    * oemof-thermal: c-moeller
     * demandlib:
     * DHNx: joroeder
     * tespy:
     * feedinlib:
     * oemof-tabular:
 * Would organise: uvchik
-* Interested: uvchik, cfoth, joroeder
+* Interested: uvchik, cfoth, joroeder, c-moeller
 
 #### Foundation/ association
 * Included subtopics: Current status of the process
@@ -79,7 +79,7 @@ from 2nd to 4th of December, 2020
 #### Function signatures
 * Included subtopics: **kwargs vs. explicit args, harmonising oemof packages (e.g. solph and TESPy), https://github.com/oemof/oemof-solph/issues/729, https://github.com/oemof/oemof-solph/pull/727
 * Would organise: p-snft,
-* Interested: fwitte, uvchik, cfoth, joroeder
+* Interested: fwitte, uvchik, cfoth, joroeder, c-moeller
 
 #### Structure of solph 1
 * Included subtopics: separation into blocks/ components/ custom/ etc.; https://github.com/oemof/oemof-solph/issues/588#issuecomment-686462159
@@ -88,11 +88,11 @@ from 2nd to 4th of December, 2020
 
 #### Structure of solph 2: Model classes and the EnergySystem class
 * Is the model part of the energy system or the energy system part of the model?
-* Shalle we reopen [#315](https://github.com/oemof/oemof-solph/issues/315)
+* Shall we reopen [#315](https://github.com/oemof/oemof-solph/issues/315)
 * Why are there no results in the EnergySystem.results attribute?
 * How do we want the structure of these classes in the future?
 * Would organise: uvchik
-* Interested: joroeder
+* Interested: joroeder, c-moeller
 
 #### Integration of TESPy
 * Included subtopics: using oemof.network base classes in tespy, share plotting capabilities
