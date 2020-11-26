@@ -132,5 +132,6 @@ from 2nd to 4th of December, 2020
 * Included subtopics:
     * [Multi-Vector Simulator](https://github.com/rl-institut/multi-vector-simulator/) (smartie2076): ES Graph, drag-and-drop, learning outcomes for tool development
     * ENaQ Meta Model (p-snft): Adapted `solph.custom.Link`
+    * Using oemof-solph in real world applications ([Consolinno Energy GmbH](https://consolinno.de/) [c-koehl](https://github.com/c-koehl))
 * Would organise: smartie2076 (Martha Hoffmann, RLI)
 * Interested: p-snft, cfoth, joroeder
