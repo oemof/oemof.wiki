@@ -50,6 +50,7 @@ from 2nd to 4th of December, 2020
 * [uvchik](https://github.com/uvchik)
 * jnnr
 * cfoth
+* baumbude
 
 ### Collection of Topics
 
