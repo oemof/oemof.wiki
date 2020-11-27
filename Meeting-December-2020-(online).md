@@ -51,6 +51,7 @@ from 2nd to 4th of December, 2020
 * jnnr
 * cfoth
 * baumbude
+* ckaldemeyer (only for one session on Friday)
 
 ### Collection of Topics
 
