@@ -70,7 +70,7 @@ Meeting room: https://bbb.zfn.uni-bremen.de/b/uwe-cgt-coo-yn2 (open during the c
     * feedinlib:
     * oemof-tabular:
 * Would organise: uvchik
-* Interested: uvchik, cfoth, joroeder, c-moeller
+* Interested: uvchik, cfoth, joroeder, c-moeller, e-ske
 
 #### Foundation/ association
 * Included subtopics: Current status of the process
@@ -85,12 +85,12 @@ Meeting room: https://bbb.zfn.uni-bremen.de/b/uwe-cgt-coo-yn2 (open during the c
 #### Function signatures
 * Included subtopics: **kwargs vs. explicit args, harmonising oemof packages (e.g. solph and TESPy), https://github.com/oemof/oemof-solph/issues/729, https://github.com/oemof/oemof-solph/pull/727
 * Would organise: p-snft,
-* Interested: fwitte, uvchik, cfoth, joroeder, c-moeller
+* Interested: fwitte, uvchik, cfoth, joroeder, c-moeller, e-ske
 
 #### Structure of solph 1
 * Included subtopics: separation into blocks/ components/ custom/ etc.; https://github.com/oemof/oemof-solph/issues/588#issuecomment-686462159
 * Would organise: p-snft
-* Interested: joroeder, c-moeller, uvchik, jnnr, cfoth
+* Interested: joroeder, c-moeller, uvchik, jnnr, cfoth, e-ske
 
 #### Structure of solph 2: Model classes and the EnergySystem class
 * Is the model part of the energy system or the energy system part of the model?
@@ -98,7 +98,7 @@ Meeting room: https://bbb.zfn.uni-bremen.de/b/uwe-cgt-coo-yn2 (open during the c
 * Why are there no results in the EnergySystem.results attribute?
 * How do we want the structure of these classes in the future?
 * Would organise: uvchik
-* Interested: joroeder, c-moeller
+* Interested: joroeder, c-moeller, e-ske
 
 #### Integration of TESPy
 * Included subtopics: using oemof.network base classes in tespy, share plotting capabilities
@@ -128,7 +128,7 @@ Meeting room: https://bbb.zfn.uni-bremen.de/b/uwe-cgt-coo-yn2 (open during the c
 #### Multiperiod Optimization
 * We want to implement multiperiod optimization covering several different timelines at the same time. A major usecase would be to have sampling based assessments of interventions, like ancillary service demands.
 * Would organize: fhell, e-zolotarevskaya
-* Interested: c-moeller, joroeder, cfoth
+* Interested: c-moeller, joroeder, cfoth, e-ske
 + **not possible on Thursday**
 
 #### Building on experience: What to take from individual models for the oemof-community
@@ -140,4 +140,4 @@ Meeting room: https://bbb.zfn.uni-bremen.de/b/uwe-cgt-coo-yn2 (open during the c
     * ENaQ Meta Model (p-snft): Adapted `solph.custom.Link`
     * Using oemof-solph in real world applications ([Consolinno Energy GmbH](https://consolinno.de/) [c-koehl](https://github.com/c-koehl))
 * Would organise: smartie2076 (Martha Hoffmann, RLI)
-* Interested: p-snft, cfoth, joroeder
+* Interested: p-snft, cfoth, joroeder, e-ske
