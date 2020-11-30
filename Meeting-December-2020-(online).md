@@ -58,6 +58,8 @@ Meeting room: https://bbb.zfn.uni-bremen.de/b/uwe-cgt-coo-yn2 (open during the c
 * e-ske
 * a-west1
 * [jokochems](https://github.com/jokochems)
+*  tscherwath (Tim)
+
 
 ### Collection of Topics
 
