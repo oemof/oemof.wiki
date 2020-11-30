@@ -28,9 +28,9 @@ Meeting room: https://bbb.zfn.uni-bremen.de/b/uwe-cgt-coo-yn2 (open during the c
 | 09:00    | p-snft         | Structure   of solph 1                                           |   |   |
 | 10:45    | uvchik         | Structure of solph 2: Model   classes and the EnergySystem class |   |   |
 | 12:00    |                | **lunchtime**                                                    |   |   |
-| 14:00    |                | Integration of TESPy                                             |   |   |
+| 14:00    | fwitte         | Integration of TESPy (may be rescheduled)                        |   |   |
 | 15:15    | joroeder, jnnr | DHNx                                                             |   |   |
-| 16:30    |                | *optional session*                                                |   |   |
+| 16:30    |                | *optional session*                                               |   |   |
 |          |                |                                                                  |   |   |
 | 20:00    |                | virtual social event                                             |   |   |
 
@@ -101,7 +101,7 @@ Meeting room: https://bbb.zfn.uni-bremen.de/b/uwe-cgt-coo-yn2 (open during the c
 
 #### Integration of TESPy
 * Included subtopics: using oemof.network base classes in tespy, share plotting capabilities
-* Would organise:
+* Would organise: fwitte
 * Interested: p-snft, fwitte, cfoth, joroeder
 
 #### Plenum Session: Decisions wanted!
