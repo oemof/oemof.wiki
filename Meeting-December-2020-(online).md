@@ -124,7 +124,7 @@ from 2nd to 4th of December, 2020
 #### Multiperiod Optimization
 * We want to implement multiperiod optimization covering several different timelines at the same time. A major usecase would be to have sampling based assessments of interventions, like ancillary service demands.
 * Would organize: fhell, e-zolotarevskaya
-* Interested: c-moeller, joroeder
+* Interested: c-moeller, joroeder, cfoth
 + **not possible on Thursday**
 
 #### Building on experience: What to take from individual models for the oemof-community
