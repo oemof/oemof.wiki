@@ -54,6 +54,7 @@ Meeting room: https://bbb.zfn.uni-bremen.de/b/uwe-cgt-coo-yn2 (open during the c
 * cfoth
 * baumbude
 * ckaldemeyer (only for one session on Friday)
+* [Bachibouzouk](https://github.com/Bachibouzouk)
 
 ### Collection of Topics
 
