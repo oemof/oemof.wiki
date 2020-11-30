@@ -7,6 +7,8 @@ from 2nd to 4th of December, 2020
 
 > **Note:** If you do not have write access to the wiki, just add you points at https://github.com/oemof/oemof/issues/80.
 
+Meeting room: https://bbb.zfn.uni-bremen.de/b/uwe-cgt-coo-yn2
+
 #### Wednesday, 02.12.2020
 
 | Time  | Chair     | Topic                               |   |   |
