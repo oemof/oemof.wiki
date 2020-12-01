@@ -17,7 +17,7 @@ Meeting room: https://bbb.zfn.uni-bremen.de/b/uwe-cgt-coo-yn2 (open during the c
 | 10:00 | p-snft    | Foundation / association            |   |   |
 | 11:00 | p-snft    | Function signatures                 |   |   |
 | 12:00 |           | **lunchtime**                       |   |   |
-| 14:00 | fwitte    | Integration of TESPy (may be rescheduled)| | |
+| 14:00 | fwitte    | Integration of TESPy                |   |   |
 | 15:15 | c-moeller | Website                             |   |   |
 | 16:30 | fhell, e-zolotarevskaya | Multiperiod Optimization |   |   |
 
