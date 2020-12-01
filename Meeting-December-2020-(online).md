@@ -61,6 +61,7 @@ Meeting room: https://bbb.zfn.uni-bremen.de/b/uwe-cgt-coo-yn2 (open during the c
 * lens17
 * [günni](https://github.com/gnn)
 * unndreay
+* [steffen](https://github.com/busiing)
 
 ### Collection of Topics
 
