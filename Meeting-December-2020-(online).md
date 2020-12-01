@@ -60,6 +60,7 @@ Meeting room: https://bbb.zfn.uni-bremen.de/b/uwe-cgt-coo-yn2 (open during the c
 *  tscherwath (Tim)
 * lens17
 * [günni](https://github.com/gnn)
+* unndreay
 
 ### Collection of Topics
 
@@ -74,7 +75,7 @@ Meeting room: https://bbb.zfn.uni-bremen.de/b/uwe-cgt-coo-yn2 (open during the c
     * feedinlib:
     * oemof-tabular:
 * Would organise: uvchik
-* Interested: uvchik, cfoth, joroeder, c-moeller, e-ske, a-west1, jokochems, lens17
+* Interested: uvchik, cfoth, joroeder, c-moeller, e-ske, a-west1, jokochems, lens17, unndreay
 
 #### Foundation/ association
 * Included subtopics: Current status of the process
@@ -89,7 +90,7 @@ Meeting room: https://bbb.zfn.uni-bremen.de/b/uwe-cgt-coo-yn2 (open during the c
 #### Function signatures
 * Included subtopics: **kwargs vs. explicit args, harmonising oemof packages (e.g. solph and TESPy), https://github.com/oemof/oemof-solph/issues/729, https://github.com/oemof/oemof-solph/pull/727
 * Would organise: p-snft,
-* Interested: fwitte, uvchik, cfoth, joroeder, c-moeller, e-ske, a-west1, jokochems, lens17
+* Interested: fwitte, uvchik, cfoth, joroeder, c-moeller, e-ske, a-west1, jokochems, lens17, unndreay
 
 #### Structure of solph 1
 * Included subtopics: separation into blocks/ components/ custom/ etc.; https://github.com/oemof/oemof-solph/issues/588#issuecomment-686462159
@@ -144,4 +145,4 @@ Meeting room: https://bbb.zfn.uni-bremen.de/b/uwe-cgt-coo-yn2 (open during the c
     * ENaQ Meta Model (p-snft): Adapted `solph.custom.Link`
     * Using oemof-solph in real world applications ([Consolinno Energy GmbH](https://consolinno.de/) [c-koehl](https://github.com/c-koehl))
 * Would organise: smartie2076 (Martha Hoffmann, RLI)
-* Interested: p-snft, cfoth, joroeder, e-ske, a-west1
+* Interested: p-snft, cfoth, joroeder, e-ske, a-west1, unndreay
