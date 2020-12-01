@@ -59,7 +59,7 @@ Meeting room: https://bbb.zfn.uni-bremen.de/b/uwe-cgt-coo-yn2 (open during the c
 * [jokochems](https://github.com/jokochems)
 *  tscherwath (Tim)
 * lens17
-
+* [gnn](https://github.com/gnn)
 
 ### Collection of Topics
 
