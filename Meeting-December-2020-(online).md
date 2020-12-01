@@ -30,7 +30,7 @@ Meeting room: https://bbb.zfn.uni-bremen.de/b/uwe-cgt-coo-yn2 (open during the c
 | 12:00    |                | **lunchtime**                                                    |   |   |
 | 14:00    | gnn/uvchik     | oemof.network                                                    |   |   |
 | 15:15    | joroeder, jnnr | DHNx                                                             |   |   |
-| 16:00    | fwitte         | Integration of TESPy (may be rescheduled)                        |   |   |
+| 16:00    |                | optional session                                                 |   |   |
 | 20:00    |                | virtual social event                                             |   |   |
 
 #### Friday, 04.12.2020
