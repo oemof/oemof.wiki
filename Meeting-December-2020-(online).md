@@ -59,6 +59,7 @@ Meeting room: https://bbb.zfn.uni-bremen.de/b/uwe-cgt-coo-yn2 (open during the c
 * a-west1
 * [jokochems](https://github.com/jokochems)
 *  tscherwath (Tim)
+* lens17
 
 
 ### Collection of Topics
@@ -74,7 +75,7 @@ Meeting room: https://bbb.zfn.uni-bremen.de/b/uwe-cgt-coo-yn2 (open during the c
     * feedinlib:
     * oemof-tabular:
 * Would organise: uvchik
-* Interested: uvchik, cfoth, joroeder, c-moeller, e-ske, a-west1, jokochems
+* Interested: uvchik, cfoth, joroeder, c-moeller, e-ske, a-west1, jokochems, lens17
 
 #### Foundation/ association
 * Included subtopics: Current status of the process
@@ -89,12 +90,12 @@ Meeting room: https://bbb.zfn.uni-bremen.de/b/uwe-cgt-coo-yn2 (open during the c
 #### Function signatures
 * Included subtopics: **kwargs vs. explicit args, harmonising oemof packages (e.g. solph and TESPy), https://github.com/oemof/oemof-solph/issues/729, https://github.com/oemof/oemof-solph/pull/727
 * Would organise: p-snft,
-* Interested: fwitte, uvchik, cfoth, joroeder, c-moeller, e-ske, a-west1, jokochems
+* Interested: fwitte, uvchik, cfoth, joroeder, c-moeller, e-ske, a-west1, jokochems, lens17
 
 #### Structure of solph 1
 * Included subtopics: separation into blocks/ components/ custom/ etc.; https://github.com/oemof/oemof-solph/issues/588#issuecomment-686462159
 * Would organise: p-snft
-* Interested: joroeder, c-moeller, uvchik, jnnr, cfoth, e-ske, jokochems
+* Interested: joroeder, c-moeller, uvchik, jnnr, cfoth, e-ske, jokochems, lens17
 
 #### Structure of solph 2: Model classes and the EnergySystem class
 * Is the model part of the energy system or the energy system part of the model?
@@ -107,7 +108,7 @@ Meeting room: https://bbb.zfn.uni-bremen.de/b/uwe-cgt-coo-yn2 (open during the c
 #### Integration of TESPy
 * Included subtopics: using oemof.network base classes in tespy, share plotting capabilities
 * Would organise: fwitte
-* Interested: p-snft, fwitte, cfoth, joroeder, a-west1
+* Interested: p-snft, fwitte, cfoth, joroeder, a-west1, lens17
 
 #### Plenum Session: Decisions wanted!
 * Would organise/chair: joroeder
@@ -121,7 +122,7 @@ Meeting room: https://bbb.zfn.uni-bremen.de/b/uwe-cgt-coo-yn2 (open during the c
 * Discussion of further developments/improvements
 * Session for people who are interested in the development of DHNx
 * Would organize: joroeder, jnnr
-* Interested: p-snft, cfoth, a-west1
+* Interested: p-snft, cfoth, a-west1, lens17
 
 #### Using iPython Notebooks in some parts of the online documentation
 * Discussion of up- and downsides, challenges for implementation
@@ -132,7 +133,7 @@ Meeting room: https://bbb.zfn.uni-bremen.de/b/uwe-cgt-coo-yn2 (open during the c
 #### Multiperiod Optimization
 * We want to implement multiperiod optimization covering several different timelines at the same time. A major usecase would be to have sampling based assessments of interventions, like ancillary service demands.
 * Would organize: fhell, e-zolotarevskaya
-* Interested: c-moeller, joroeder, cfoth, e-ske, a-west1, jokochems
+* Interested: c-moeller, joroeder, cfoth, e-ske, a-west1, jokochems, lens17
 + **not possible on Thursday**
 
 #### Building on experience: What to take from individual models for the oemof-community
