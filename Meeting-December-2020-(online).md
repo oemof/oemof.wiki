@@ -17,7 +17,7 @@ Meeting room: https://bbb.zfn.uni-bremen.de/b/uwe-cgt-coo-yn2 (open during the c
 | 10:00 | p-snft    | Foundation / association            |   |   |
 | 11:00 | p-snft    | Function signatures                 |   |   |
 | 12:00 |           | **lunchtime**                       |   |   |
-| 14:00 | uvchik    | oemof.network                       |   |   |
+| 14:00 | fwitte    | Integration of TESPy (may be rescheduled)| | |
 | 15:15 | c-moeller | Website                             |   |   |
 | 16:30 | fhell, e-zolotarevskaya | Multiperiod Optimization |   |   |
 
@@ -28,10 +28,9 @@ Meeting room: https://bbb.zfn.uni-bremen.de/b/uwe-cgt-coo-yn2 (open during the c
 | 09:00    | p-snft         | Structure   of solph 1                                           |   |   |
 | 10:45    | uvchik         | Structure of solph 2: Model   classes and the EnergySystem class |   |   |
 | 12:00    |                | **lunchtime**                                                    |   |   |
-| 14:00    | fwitte         | Integration of TESPy (may be rescheduled)                        |   |   |
+| 14:00    | gnn/uvchik     | oemof.network                                                    |   |   |
 | 15:15    | joroeder, jnnr | DHNx                                                             |   |   |
-| 16:30    |                | *optional session*                                               |   |   |
-|          |                |                                                                  |   |   |
+| 16:00    | fwitte         | Integration of TESPy (may be rescheduled)                        |   |   |
 | 20:00    |                | virtual social event                                             |   |   |
 
 #### Friday, 04.12.2020
