@@ -90,12 +90,12 @@ Meeting room: https://bbb.zfn.uni-bremen.de/b/uwe-cgt-coo-yn2 (open during the c
 #### Foundation/ association
 * Included subtopics: Current status of the process
 * Would organise: p-snft,
-* Interested: joroeder, c-moeller, uvchik, cfoth
+* Interested: joroeder, c-moeller, uvchik
 
 #### Website
 * Included subtopics: Self-hosting, Financing, Userforums, Design and Maintenance, Picture licences
 * Would organise: c-moeller
-* Interested: p-snft, fwitte, cfoth
+* Interested: p-snft, fwitte
 
 #### Function signatures
 * Included subtopics: **kwargs vs. explicit args, harmonising oemof packages (e.g. solph and TESPy), https://github.com/oemof/oemof-solph/issues/729, https://github.com/oemof/oemof-solph/pull/727
@@ -132,7 +132,7 @@ Meeting room: https://bbb.zfn.uni-bremen.de/b/uwe-cgt-coo-yn2 (open during the c
 * Discussion of further developments/improvements
 * Session for people who are interested in the development of DHNx
 * Would organize: joroeder, jnnr
-* Interested: p-snft, cfoth, a-west1, lens17
+* Interested: p-snft, a-west1, lens17
 
 #### Using iPython Notebooks in some parts of the online documentation
 * Discussion of up- and downsides, challenges for implementation
