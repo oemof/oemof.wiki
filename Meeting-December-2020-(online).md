@@ -1,3 +1,5 @@
+**FRIDAY 11 am - GROUP SCREENSHOT!**
+
 ## Date
 
 from 2nd to 4th of December, 2020
