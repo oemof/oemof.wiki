@@ -2,6 +2,11 @@
 
 from 2nd to 4th of December, 2020
 
+## Protocol
+
+Please use the following etherpad for notes during the sessions:
+
+[https://etherpad.wikimedia.org/p/oemof-developer-meeting-winter-2020](https://etherpad.wikimedia.org/p/oemof-developer-meeting-winter-2020)
 
 ## Agenda
 
