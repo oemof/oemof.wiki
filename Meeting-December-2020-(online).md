@@ -154,3 +154,4 @@ Meeting room: https://bbb.zfn.uni-bremen.de/b/uwe-cgt-coo-yn2 (open during the c
     * Using oemof-solph in real world applications ([Consolinno Energy GmbH](https://consolinno.de/) [c-koehl](https://github.com/c-koehl))
 * Would organise: smartie2076 (Martha Hoffmann, RLI)
 * Interested: p-snft, cfoth, joroeder, e-ske, a-west1, unndreay
+* cannot attend but would be very interested in the outcomes (robbiemorrison)
