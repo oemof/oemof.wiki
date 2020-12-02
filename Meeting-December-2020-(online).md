@@ -62,6 +62,7 @@ Meeting room: https://bbb.zfn.uni-bremen.de/b/uwe-cgt-coo-yn2 (open during the c
 * [günni](https://github.com/gnn) (First possible attendance: Wednesday, 14:00)
 * unndreay
 * [steffen](https://github.com/busiing)
+* AntonellaConsolinno
 
 ### Collection of Topics
 
