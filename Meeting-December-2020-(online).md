@@ -47,6 +47,7 @@ Meeting room: https://bbb.zfn.uni-bremen.de/b/uwe-cgt-coo-yn2 (open during the c
 | 09:00 | joroeder    | Plenum   Session: Decisions wanted!                                                   |   |   |
 | 10:00 | fwitte      | Using iPython Notebooks in   some parts of the online documentation                   |   |   |
 | 11:00 | smartie2076 | Building on experience: What   to take from individual models for the oemof-community |   |   |
+| 12:00 |  | Feedback & Closing |   |   |
 
 
 ## Attendees 
