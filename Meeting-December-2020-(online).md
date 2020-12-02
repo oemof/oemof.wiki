@@ -91,7 +91,7 @@ Meeting room: https://bbb.zfn.uni-bremen.de/b/uwe-cgt-coo-yn2 (open during the c
 #### Function signatures
 * Included subtopics: **kwargs vs. explicit args, harmonising oemof packages (e.g. solph and TESPy), https://github.com/oemof/oemof-solph/issues/729, https://github.com/oemof/oemof-solph/pull/727
 * Would organise: p-snft,
-* Interested: fwitte, uvchik, cfoth, joroeder, c-moeller, e-ske, a-west1, jokochems, lens17, unndreay
+* Interested: fwitte, uvchik, cfoth, joroeder, e-ske, a-west1, jokochems, lens17, unndreay
 
 #### Structure of solph 1
 * Included subtopics: separation into blocks/ components/ custom/ etc.; https://github.com/oemof/oemof-solph/issues/588#issuecomment-686462159
