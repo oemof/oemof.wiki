@@ -47,7 +47,7 @@ Meeting room: https://bbb.zfn.uni-bremen.de/b/uwe-cgt-coo-yn2 (open during the c
 * p-snft,
 * [joroeder](https://github.com/joroeder)
 * c-moeller
-* fwitte
+* [fwitte](https://github.com/fwitte)
 * [uvchik](https://github.com/uvchik)
 * jnnr
 * cfoth
@@ -63,6 +63,7 @@ Meeting room: https://bbb.zfn.uni-bremen.de/b/uwe-cgt-coo-yn2 (open during the c
 * unndreay
 * [steffen](https://github.com/busiing)
 * AntonellaConsolinno
+* c-koehl
 
 ### Collection of Topics
 
