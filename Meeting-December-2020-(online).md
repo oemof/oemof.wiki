@@ -59,7 +59,7 @@ Meeting room: https://bbb.zfn.uni-bremen.de/b/uwe-cgt-coo-yn2 (open during the c
 * [jokochems](https://github.com/jokochems)
 *  tscherwath (Tim)
 * lens17
-* [günni](https://github.com/gnn)
+* [günni](https://github.com/gnn) (First possible attendance: Wednesday, 14:00)
 * unndreay
 * [steffen](https://github.com/busiing)
 
