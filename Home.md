@@ -1,3 +1,10 @@
+### oemof community handbook 
+
+The documentation of the oemof-oemof meta package contains many important information about the oemof framework and community. This also includes agreements and conventions, which are valid for all oemof repositories. If you are new to oemof, this could be also a good starting point for exploring the world of oemof:
+ 
+[oemof meta-documentation](https://oemof.readthedocs.io/en/latest/)
+
+
 ### Meetings 
 
 * [[Meeting April 2016]]
