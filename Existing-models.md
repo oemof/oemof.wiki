@@ -44,17 +44,6 @@ PTH Potenzial Energievantgarde
   - Wie groß ist das technisch-wirtschaftliche Potenzial für PTH in der Region? (aus Systemsicht in Konkurrenz zu Wärme aus Gas)
   - Wie können PTH und Speicher sinnvoll dimensioniert werden? -> statt Investitionsoptimierung haben wir jeweils PTH und Speicher in 10 Schritten variiert und dann 100 dispatch-Optimierungen pro Szenario durchgeführt (Beispielergebnisgrafiken siehe anbei)
 
-Upcoming:  
-WindNODE Energieavantgarde  
-- Anknüpfend an die PTH-Analyse
-- Die Region in 29 Knoten (Verteilnetzgebiete, hier profitieren wir von openego)
-- Fragestellungen: für Zukunftsszenarien: wie viel Netzausbau auf 110 kV-Ebene kann durch Einsatz von Flexibilitätsoptionen vermieden werden?
-
-WindNODE Uckermark  
-- Abbildung des Regionalkraftwerks Uckermark (1 Knoten, vorrrangig Strom + Wärme als Senke für PTH)
-- Fragestellung: sind die regelungen der Sinteg-VO geeignet, um die systemdienliche Nutzung von abgeregeltem Strom aus EE in bspw. PTH-Anlagen betriebswirtschaftlich darzustellen? Welche anderen rechtlichen Rashmenbedingen werden ggf. benötigt?
-
-
 #### Birgit
 
 ich bin hauptsächlich gerade an den libs zur Generierung von Einspeisezeitreihen im Rahmen von open_FRED. Das Projekt habe ich schon auf die Homepage gestellt.
@@ -110,10 +99,7 @@ Wir setzen oemof in WindNODE ein, in 2 verschiedenen Regionen für unterschiedli
 - Modellierung einer 30-Knoten Region
 - Kombination von oemof mit unseren Verteilnetzen (dingo/edisgo)  -> mehrstufiges Verfahren: erst mit oemof für gesamtes, reduziertes Regionsmodell, dann detailliert mit AC-Lastflussberechnung
 - Ermittlung von Netzausbaubedarf
-- Wieviel Netzausbau kann durch Flex.opt. vermieden werden?
 - Auswirkungen von Flex.opt. auf den Eigenverbrauch in der Region​
-- Investitionskosten
-
 
 #### Sabine
 
