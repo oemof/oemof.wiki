@@ -31,10 +31,10 @@ Meeting room: ???
 | Time  | Chair 1   | Topic 1                                             |  Chair 2 | Topic 2                             |
 |-------|-----------|-----------------------------------------------------|----------|-------------------------------------|
 | 09:00 | ?         | District heating systems (oriented to heat losses)  |          | Rename Master to stable & Location of the examples  |
-| 10:30 | ?         | *open slot*                                         |          | *open slot*                         |
+| 10:30 | ?         | Future strategy                                     |          | *open slot*                         |
 | 12:00 | ?         | **lunchtime**                                       |          | **lunchtime**                       |
 | 13:30 | ?         | Implementation of a user forum                      | jokochems| Multiperiod modeling in oemof.solph |
-| 15:00 | ?         | *open slot*                                         |          | Future strategy                     |
+| 15:00 | ?         | *open slot*                                         |          |                                     |
 | 16:30 | ?         | Virtual social event                                |          | Virtual social event                |
 
 
