@@ -22,7 +22,7 @@ Meeting room: ???
 | 09:30 | ?         | Library overview                    |   |   |
 | 10:00 | steffen   | Project pitches & Modell speeddating|   |   |
 | 12:00 | ?         | **lunchtime**                       |   |   |
-| 13:00 | fwitte    | "Tutorial(s)"                       |   |   |
+| 13:00 | fwitte    | *Tutorial(s)*                       |   |   |
 | 15:00 | jokochems | Demand Response in oemof.solph      |   |   |
 | 16:00 | ?         | Feature requests - dev speeddating  |   |   |
 
@@ -30,11 +30,11 @@ Meeting room: ???
 
 | Time  | Chair 1   | Topic 1                                             |  Chair 2 | Topic 2                             |
 |-------|-----------|-----------------------------------------------------|----------|-------------------------------------|
-| 09:00 | ?         | District heating systems (oriented to heat losses)  |          | Rename Master to stable & Location of the examples  |
-| 10:30 | ?         | Future strategy                                     |          | *open slot*                         |
+| 09:00 | ?         | *open slot*                                         |          | Rename Master to stable & Location of the examples  |
+| 10:30 | ?         | District heating systems (oriented to heat losses)  |          | *open slot*                        |
 | 12:00 | ?         | **lunchtime**                                       |          | **lunchtime**                       |
 | 13:30 | ?         | Implementation of a user forum                      | jokochems| Multiperiod modeling in oemof.solph |
-| 15:00 | ?         | *open slot*                                         |          |                                     |
+| 15:00 | ?         | Future strategy                                     |          | *open slot*                         |
 | 16:30 | ?         | Virtual social event                                |          | Virtual social event                |
 
 
