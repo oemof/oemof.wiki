@@ -35,7 +35,7 @@ Meeting room: ???
 | 12:00 | ?         | **lunchtime**                                       |          | **lunchtime**                       |
 | 13:30 | ?         | Implementation of a user forum                      | jokochems| Multiperiod modeling in oemof.solph |
 | 15:00 | ?         | Future strategy                                     |          | *open slot*                         |
-| 16:30 | ?         | Virtual social event                                |          | Virtual social event                |
+| 19:30 | ?         | Virtual social event                                |          | Virtual social event                |
 
 
 #### Friday, 07.05.2021 DEVELOPER
