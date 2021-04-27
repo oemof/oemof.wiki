@@ -34,7 +34,7 @@ Meeting room: ???
 | 10:30 | jokochems or p-snft ?| Changes from oemof-solph#740 targeted at users      |          | Location of the examples            |
 | 12:00 | ?           | **lunchtime**                                       |          | **lunchtime**                       |
 | 13:30 | jokochems   | Multiperiod modeling in oemof.solph                 |          | Future strategy                     |
-| 15:00 | steffen & fwitte | Users needs - developers work                       |          | Implementation of a user forum      |
+| 15:00 | steffen & fwitte? | Users needs - developers work                       |          | Implementation of a user forum      |
 | 16:30 | ?           | Virtual social event                                |          | Virtual social event                |
 
 
