@@ -23,15 +23,15 @@ Meeting room: ???
 | 10:00 | steffen   | Project pitches & Modell speeddating|   |   |
 | 12:00 | ?         | **lunchtime**                       |   |   |
 | 13:00 | fwitte    | "Tutorial(s)"                       |   |   |
-| 14:30 | jokochems | Demand Response in oemof.solph      |   |   |
+| 15:00 | jokochems | Demand Response in oemof.solph      |   |   |
 | 16:00 | ?         | Users needs - developers work       |   |   |
 
 #### Thursday, 06.05.2021 USER & DEVELOPER
 
 | Time  | Chair 1     | Topic 1                                             |  Chair 2 | Topic 2                             |
 |-------|-------------|-----------------------------------------------------|----------|-------------------------------------|
-| 09:00 | jokochems   | District heating systems (oriented to heat losses)  |          | Rename Master to stable             |
-| 10:30 | jokochems or p-snft ?| Changes from oemof-solph#740 targeted at users      |          | Location of the examples            |
+| 09:00 | ? | District heating systems (oriented to heat losses)  |          | Rename Master to stable             |
+| 10:30 | p-snft | Location of the examples      |          |           |
 | 12:00 | ?           | **lunchtime**                                       |          | **lunchtime**                       |
 | 13:30 | jokochems   | Multiperiod modeling in oemof.solph                 |          | Future strategy                     |
 | 15:00 | steffen & fwitte? | Users needs - developers work                       |          | Implementation of a user forum      |
@@ -54,6 +54,7 @@ Meeting room: ???
 * [steffen](https://github.com/busiing)
 * [p-snft](https://github.com/p-snft)
 * [caro](https://github.com/c-moeller)
+* [jokochems](https://github.com/jokochems)
 * govind-menon110
 * jelic1marko
 * Fernando3161
@@ -69,6 +70,5 @@ Meeting room: ???
 Open?
 * [joroeder](https://github.com/joroeder)
 * [uvchik](https://github.com/uvchik)
-* [jokochems](https://github.com/jokochems)
 * [günni](https://github.com/gnn) 
 
