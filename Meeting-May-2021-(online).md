@@ -30,7 +30,7 @@ Meeting room: ???
 
 | Time  | Chair 1   | Topic 1                                             |  Chair 2 | Topic 2                             |
 |-------|-----------|-----------------------------------------------------|----------|-------------------------------------|
-| 09:00 | ?         | *open slot*                                         |          | Rename Master to stable & Location of the examples  |
+| 09:00 | ?         | *open slot*                                         |          | Rename Master to stable & Location of the examples & Move all oemof packages to oemof-community  |
 | 10:30 | ?         | District heating systems (oriented to heat losses)  |          | *open slot*                        |
 | 12:00 | ?         | **lunchtime**                                       |          | **lunchtime**                       |
 | 13:30 | ?         | Implementation of a user forum                      | jokochems| Multiperiod modeling in oemof.solph |
@@ -44,7 +44,7 @@ Meeting room: ???
 |-------|-------------|---------------------------------------------|----------|--------------------------------------------|
 | 09:00 | p-snft & joroeder| oemof association                      |          |                                            |
 | 10:00 | caro        | General website orga (e.g. emails)          |          |                                            |
-| 11:00 |             | Move all oemof packages to oemof-community  | steffen  | oemof e-learning material                  |
+| 11:00 | steffen     | oemof e-learning material                   |          |                                            |
 | 12:00 |             | Feedback & Closing                          |          |                                            |
 
 
