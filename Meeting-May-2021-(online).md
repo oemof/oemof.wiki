@@ -28,14 +28,14 @@ Meeting room: ???
 
 #### Thursday, 06.05.2021 USER & DEVELOPER
 
-| Time  | Chair 1     | Topic 1                                             |  Chair 2 | Topic 2                             |
-|-------|-------------|-----------------------------------------------------|----------|-------------------------------------|
-| 09:00 | ? | District heating systems (oriented to heat losses)  |          | Rename Master to stable             |
-| 10:30 | p-snft | Location of the examples      |          |           |
-| 12:00 | ?           | **lunchtime**                                       |          | **lunchtime**                       |
-| 13:30 | jokochems   | Multiperiod modeling in oemof.solph                 |          | Future strategy                     |
-| 15:00 | steffen & fwitte? | Users needs - developers work                       |          | Implementation of a user forum      |
-| 16:30 | ?           | Virtual social event                                |          | Virtual social event                |
+| Time  | Chair 1   | Topic 1                                             |  Chair 2 | Topic 2                             |
+|-------|-----------|-----------------------------------------------------|----------|-------------------------------------|
+| 09:00 | ?         | District heating systems (oriented to heat losses)  |          | Rename Master to stable & Location of the examples  |
+| 10:30 | ?         | *open slot*                                         |          | Location of the examples            |
+| 12:00 | ?         | **lunchtime**                                       |          | **lunchtime**                       |
+| 13:30 | ?         | Implementation of a user forum                      |jokochems | Multiperiod modeling in oemof.solph |
+| 15:00 | ?         | *open slot*                                         |          | Future strategy                     |
+| 16:30 | ?         | Virtual social event                                |          | Virtual social event                |
 
 
 #### Friday, 07.05.2021 DEVELOPER
