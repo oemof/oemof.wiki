@@ -13,7 +13,6 @@ https://etherpad.wikimedia.org/p/oemof_user_meeting_spring_2021
 
 Meeting room: ???
 
-
 #### Wednesday, 05.05.2021 USER
 
 | Time  | Chair     | Topic                               |   |   |
@@ -35,6 +34,7 @@ Meeting room: ???
 | 12:00 | ?         | **lunchtime**                                       |          | **lunchtime**                       |
 | 13:30 | ?         | Implementation of a user forum                      | jokochems| Multiperiod modeling in oemof.solph |
 | 15:00 | ?         | Future strategy                                     |          | *open slot*                         |
+| 16:00 | ?         | User Feedback                                       |          | *open slot*                         |
 | 19:30 | ?         | Virtual social event                                |          | Virtual social event                |
 
 
