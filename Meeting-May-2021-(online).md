@@ -31,10 +31,10 @@ Meeting room: ???
 | Time  | Chair 1     | Topic 1                                             |  Chair 2 | Topic 2                             |
 |-------|-------------|-----------------------------------------------------|----------|-------------------------------------|
 | 09:00 | jokochems   | District heating systems (oriented to heat losses)  |          | Rename Master to stable             |
-| 10:30 | ?           | Changes from oemof-solph#740 targeted at users      |          | Location of the examples            |
+| 10:30 | jokochems or p-snft ?| Changes from oemof-solph#740 targeted at users      |          | Location of the examples            |
 | 12:00 | ?           | **lunchtime**                                       |          | **lunchtime**                       |
 | 13:30 | jokochems   | Multiperiod modeling in oemof.solph                 |          | Future strategy                     |
-| 15:00 | ?           | Users needs - developers work                       |          | Implementation of a user forum      |
+| 15:00 | steffen & fwitte | Users needs - developers work                       |          | Implementation of a user forum      |
 | 16:30 | ?           | Virtual social event                                |          | Virtual social event                |
 
 
@@ -42,8 +42,8 @@ Meeting room: ???
  
 | Time  | Chair 1     | Topic 1                                     |  Chair 2 | Topic 2                                    |
 |-------|-------------|---------------------------------------------|----------|--------------------------------------------|
-| 09:00 |             | oemof association                           |          |                                            |
-| 10:00 |             | General website orga (e.g. emails)          |          |                                            |
+| 09:00 | p-snft & joroeder| oemof association                      |          |                                            |
+| 10:00 | caro        | General website orga (e.g. emails)          |          |                                            |
 | 11:00 |             | Move all oemof packages to oemof-community  | steffen  | oemof e-learning material                  |
 | 12:00 |             | Feedback & Closing                          |          |                                            |
 
