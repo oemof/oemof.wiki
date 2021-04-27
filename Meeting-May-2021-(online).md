@@ -14,38 +14,38 @@ https://etherpad.wikimedia.org/p/oemof_user_meeting_spring_2021
 Meeting room: ???
 
 
-#### Wednesday, 02.12.2020
+#### Wednesday, 05.05.2021 USER
 
 | Time  | Chair     | Topic                               |   |   |
 |-------|-----------|-------------------------------------|---|---|
-| 09:00 | uvchik    | Welcome / Reports from the packages |   |   |
-| 10:00 | p-snft    | Foundation / association            |   |   |
-| 11:00 | p-snft    | Function signatures                 |   |   |
-| 12:00 |           | **lunchtime**                       |   |   |
-| 14:00 | fwitte    | Integration of TESPy                |   |   |
-| 15:15 | c-moeller | Website                             |   |   |
-| 16:30 | fhell, e-zolotarevskaya | Multiperiod Optimization |   |   |
+| 09:00 | steffen   | Welcome / Reports from the packages |   |   |
+| 09:30 | ?         | Library overview                    |   |   |
+| 10:00 | steffen   | Project pitches & Modell speeddating|   |   |
+| 12:00 | ?         | **lunchtime**                       |   |   |
+| 13:00 | fwitte    | "Tutorial(s)"                       |   |   |
+| 14:30 | jokochems | Demand Response in oemof.solph      |   |   |
+| 16:00 | ?         | Users needs - developers work       |   |   |
 
-#### Thursday, 03.12.2020
+#### Thursday, 06.05.2021 USER & DEVELOPER
 
-|     Time |     Chair      |     Topic                                                        |   |   |
-|----------|----------------|------------------------------------------------------------------|---|---|
-| 09:00    | p-snft         | Structure   of solph 1                                           |   |   |
-| 10:45    | uvchik         | Structure of solph 2: Model   classes and the EnergySystem class |   |   |
-| 12:00    |                | **lunchtime**                                                    |   |   |
-| 14:00    | gnn/uvchik     | oemof.network                                                    |   |   |
-| 15:15    | joroeder, jnnr | DHNx                                                             |   |   |
-| 16:30    |                | optional session                                                 |   |   |
-| 20:00    |                | virtual social event                                             |   |   |
+| Time  | Chair 1     | Topic 1                                             |  Chair 2 | Topic 2                             |
+|-------|-------------|-----------------------------------------------------|----------|-------------------------------------|
+| 09:00 | jokochems   | District heating systems (oriented to heat losses)  |          | Rename Master to stable             |
+| 10:30 | ?           | Changes from oemof-solph#740 targeted at users      |          | Location of the examples            |
+| 12:00 | ?           | **lunchtime**                                       |          | **lunchtime**                       |
+| 13:30 | jokochems   | Multiperiod modeling in oemof.solph                 |          | Future strategy                     |
+| 15:00 | ?           | Users needs - developers work                       |          | Implementation of a user forum      |
+| 16:30 | ?           | Virtual social event                                |          | Virtual social event                |
 
-#### Friday, 04.12.2020
 
-| Time  | Chair       | Topic                                                                                 |   |   |
-|-------|-------------|---------------------------------------------------------------------------------------|---|---|
-| 09:00 | joroeder    | Plenum   Session: Decisions wanted!                                                   |   |   |
-| 10:00 | fwitte      | Using iPython Notebooks in   some parts of the online documentation                   |   |   |
-| 11:00 | smartie2076 | Building on experience: What   to take from individual models for the oemof-community |   |   |
-| 12:00 |  | Feedback & Closing |   |   |
+#### Friday, 07.05.2021 DEVELOPER
+ 
+| Time  | Chair 1     | Topic 1                                     |  Chair 2 | Topic 2                                    |
+|-------|-------------|---------------------------------------------|----------|--------------------------------------------|
+| 09:00 |             | oemof association                           |          |                                            |
+| 10:00 |             | General website orga (e.g. emails)          |          |                                            |
+| 11:00 |             | Move all oemof packages to oemof-community  | steffen  | oemof e-learning material                  |
+| 12:00 |             | Feedback & Closing                          |          |                                            |
 
 
 ## Attendees 
