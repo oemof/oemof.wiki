@@ -24,7 +24,7 @@ Meeting room: ???
 | 12:00 | ?         | **lunchtime**                       |   |   |
 | 13:00 | fwitte    | "Tutorial(s)"                       |   |   |
 | 15:00 | jokochems | Demand Response in oemof.solph      |   |   |
-| 16:00 | ?         | Users needs - developers work       |   |   |
+| 16:00 | ?         | Feature requests - dev speeddating  |   |   |
 
 #### Thursday, 06.05.2021 USER & DEVELOPER
 
