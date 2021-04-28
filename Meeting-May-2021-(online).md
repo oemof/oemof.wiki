@@ -11,7 +11,7 @@ https://etherpad.wikimedia.org/p/oemof_user_meeting_spring_2021
 
 > **Note:** If you do not have write access to the wiki, just add your points at https://github.com/oemof/oemof/issues/93.
 
-Meeting room: ???
+Meeting room: https://bbb.offis.de/b/weh-ghe-ezu-jja
 
 #### Wednesday, 05.05.2021 USER
 
