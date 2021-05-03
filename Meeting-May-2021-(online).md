@@ -67,8 +67,21 @@ Meeting room: https://bbb.offis.de/b/weh-ghe-ezu-jja
 * joscap
 * nhacki
 
-Open?
+* JuneCienfuegos
+* AntonellaConsolinno
 * [joroeder](https://github.com/joroeder)
+* mathias-ke
+* c-moeller
+* dgoku
+* Zaph-O
+* jss-niro
+* smn
+* elifturhan
+* c-koehl
+* ktatgithub
+* chrklemm
 * [uvchik](https://github.com/uvchik)
+
+Open?
 * [günni](https://github.com/gnn) 
 
