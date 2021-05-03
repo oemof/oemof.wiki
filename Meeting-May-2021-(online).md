@@ -19,7 +19,7 @@ Meeting room: https://bbb.offis.de/b/weh-ghe-ezu-jja
 |-------|-----------|-------------------------------------|---|---|
 | 09:00 | steffen   | Welcome / Reports from the packages |   |   |
 | 09:30 | ?         | Library overview                    |   |   |
-| 10:00 | steffen   | Project pitches & Modell speeddating|   |   |
+| 10:00 | steffen   | Project pitches & Model speeddating |   |   |
 | 12:00 | ?         | **lunchtime**                       |   |   |
 | 13:00 | fwitte    | *Tutorial(s)*                       |   |   |
 | 15:00 | jokochems | Demand Response in oemof.solph      |   |   |
