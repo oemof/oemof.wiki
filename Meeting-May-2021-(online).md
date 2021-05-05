@@ -22,7 +22,7 @@ Meeting room: https://bbb.offis.de/b/weh-ghe-ezu-jja
 | 10:00 | steffen   | Project pitches & Model speeddating |   |   |
 | 12:00 | ?         | **lunchtime**                       |   |   |
 | 13:00 | fwitte    | *Tutorial(s)*                       |   |   |
-| 15:00 | jokochems | Demand Response in oemof.solph      |   |   |
+| 15:00 | jokochems | oemof.solph tutorial - Demand Response in oemof.solph      |   |   |
 | 16:00 | ?         | Feature requests - dev speeddating  |   |   |
 
 #### Thursday, 06.05.2021 USER & DEVELOPER
