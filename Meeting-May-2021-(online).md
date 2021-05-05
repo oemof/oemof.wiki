@@ -17,10 +17,9 @@ Meeting room: https://bbb.offis.de/b/weh-ghe-ezu-jja
 
 | Time  | Chair     | Topic                               |   |   |
 |-------|-----------|-------------------------------------|---|---|
-| 09:00 | steffen   | Welcome / Reports from the packages |   |   |
-| 09:30 | ?         | Library overview                    |   |   |
+| 09:00 | steffen   | Welcome / Reports from the packages / Library overview                    |   |   |
 | 10:00 | steffen   | Project pitches & Model speeddating |   |   |
-| 12:00 | ?         | **lunchtime**                       |   |   |
+| 12:00 | **all**   | **lunchtime**                       |   |   |
 | 13:00 | fwitte    | *Tutorial(s)*                       |   |   |
 | 15:00 | jokochems | oemof.solph tutorial - Demand Response in oemof.solph      |   |   |
 | 16:00 | ?         | Feature requests - dev speeddating  |   |   |
@@ -31,7 +30,7 @@ Meeting room: https://bbb.offis.de/b/weh-ghe-ezu-jja
 |-------|-----------|-----------------------------------------------------|----------|-------------------------------------|
 | 09:00 | bachibouzouk         |open_plan: GUI for oemof (feedback wanted)           | p-snft   | Rename Master to stable & Location of the examples & Move all oemof packages to oemof-community  |
 | 10:30 | joroeder & jnnr| DHNx / District heating systems (oriented to heat losses)  |  steffen, uwe, lennart, jonas, tim        | Model coupling - open discussion    |
-| 12:00 | ?         | **lunchtime**                                       |          | **lunchtime**                       |
+| 12:00 | **all**   | **lunchtime**                                       |          | **lunchtime**                       |
 | 13:30 | ?         | Implementation of a user forum                      | jokochems| Multiperiod modeling in oemof.solph |
 | 15:00 | ?         | Future strategy                                     |          | *open slot*                         |
 | 16:00 | ?         | User Feedback                                       |          | *open slot*                         |
@@ -43,7 +42,7 @@ Meeting room: https://bbb.offis.de/b/weh-ghe-ezu-jja
 | Time  | Chair 1     | Topic 1                                     |  Chair 2 | Topic 2                                    |
 |-------|-------------|---------------------------------------------|----------|--------------------------------------------|
 | 09:00 | p-snft & joroeder| oemof association                      |          |                                            |
-| 10:00 | caro        | General website orga (e.g. emails)          |          |                                            |
+| 10:00 | caro        | General website orga (e.g. emails)          | fwitte   | TESPy tutorial continuation                |
 | 11:00 | steffen     | oemof e-learning material                   |          |                                            |
 | 12:00 |             | Feedback & Closing                          |          |                                            |
 
