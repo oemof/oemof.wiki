@@ -31,9 +31,10 @@ Meeting room: https://bbb.offis.de/b/weh-ghe-ezu-jja
 | 09:00 | bachibouzouk         |open_plan: GUI for oemof (feedback wanted)           | p-snft   | Rename Master to stable & Location of the examples & Move all oemof packages to oemof-community  |
 | 10:30 | joroeder & jnnr| DHNx / District heating systems (oriented to heat losses)  |  steffen, uwe, lennart, jonas, tim        | Model coupling - open discussion    |
 | 12:00 | **all**   | **lunchtime**                                       |          | **lunchtime**                       |
-| 13:30 | ?         | Implementation of a user forum                      | jokochems| Multiperiod modeling in oemof.solph |
+| 13:30 | ?         | Implementation of a user forum                      |          | *open slot*                         |
 | 15:00 | ?         | Future strategy                                     |          | *open slot*                         |
 | 16:00 | ?         | User Feedback                                       |          | *open slot*                         |
+| 16:30 | jokochems | Multiperiod modeling in oemof.solph                 |          | *open slot*                         |
 | 19:30 | ?         | Virtual social event                                |          | Virtual social event                |
 
 
