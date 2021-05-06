@@ -43,7 +43,7 @@ Meeting room: https://bbb.offis.de/b/weh-ghe-ezu-jja
 | Time  | Chair 1     | Topic 1                                     |  Chair 2 | Topic 2                                    |
 |-------|-------------|---------------------------------------------|----------|--------------------------------------------|
 | 09:00 | p-snft & joroeder| oemof association                      |          |                                            |
-| 10:00 | caro        | General website orga (e.g. emails)          | fwitte   | TESPy tutorial continuation                |
+| 10:00 | caro        | General website orga (e.g. emails)          |          |                                            |
 | 11:00 | steffen     | oemof e-learning material                   |          |                                            |
 | 12:00 |             | Feedback & Closing                          |          |                                            |
 
