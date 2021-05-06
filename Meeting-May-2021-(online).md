@@ -20,7 +20,7 @@ Meeting room: https://bbb.offis.de/b/weh-ghe-ezu-jja
 | 09:00 | steffen   | Welcome / Reports from the packages / Library overview                    |   |   |
 | 10:00 | steffen   | Project pitches & Model speeddating |   |   |
 | 12:00 | **all**   | **lunchtime**                       |   |   |
-| 13:00 | fwitte    | *Tutorial(s)*                       |   |   |
+| 13:00 | fwitte    | *Tutorial(s)*                       | for continuation of TESPy tutorial please contact me, plan is next week or week after |   |
 | 15:00 | jokochems | oemof.solph tutorial - Demand Response in oemof.solph      |   |   |
 | 16:00 | ?         | Feature requests - dev speeddating  |   |   |
 
