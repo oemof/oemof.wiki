@@ -17,24 +17,24 @@ Meeting room: https://bbb.offis.de/b/weh-ghe-ezu-jja
 
 | Time  | Chair     | Topic                               |   |   |
 |-------|-----------|-------------------------------------|---|---|
-| 09:00 | steffen   | Welcome / Reports from the packages / Library overview                    |   |   |
-| 10:00 | steffen   | Project pitches & Model speeddating |   |   |
+| 09:00 | [steffen](https://github.com/busiing)   | Welcome / Reports from the packages / Library overview                    |   |   |
+| 10:00 | [steffen](https://github.com/busiing)  | Project pitches & Model speeddating |   |   |
 | 12:00 | **all**   | **lunchtime**                       |   |   |
-| 13:00 | fwitte    | *Tutorial(s)*                       | for continuation of TESPy tutorial please contact me, plan is next week or week after |   |
-| 15:00 | jokochems | oemof.solph tutorial - Demand Response in oemof.solph      |   |   |
+| 13:00 | [fwitte](https://github.com/fwitte)    | *Tutorial(s)*                       | for continuation of TESPy tutorial please contact me, plan is next week or week after |   |
+| 15:00 | [jokchems](https://github.com/jokochems) | oemof.solph tutorial - Demand Response in oemof.solph      |   |   |
 | 16:00 | ?         | Feature requests - dev speeddating  |   |   |
 
 #### Thursday, 06.05.2021 USER & DEVELOPER
 
 | Time  | Chair 1   | Topic 1                                             |  Chair 2 | Topic 2                             |
 |-------|-----------|-----------------------------------------------------|----------|-------------------------------------|
-| 09:00 | bachibouzouk         |open_plan: GUI for oemof (feedback wanted)           | p-snft   | Rename Master to stable & Location of the examples & Move all oemof packages to oemof-community  |
-| 11:00 | joroeder & jnnr| DHNx / District heating systems (oriented to heat losses)  |  steffen, uwe, lennart, jonas, tim        | Model coupling - open discussion    |
+| 09:00 | [Bachibouzouk](https://github.com/Bachibouzouk)        |open_plan: GUI for oemof (feedback wanted)           | [p-snft](https://github.com/p-snft)   | Rename Master to stable & Location of the examples & Move all oemof packages to oemof-community  |
+| 11:00 | [joroeder](https://github.com/joroeder) & jnnr| DHNx / District heating systems (oriented to heat losses)  |  [steffen](https://github.com/busiing), [uvchic](https://github.com/uvchic), lennart, jonas, tim        | Model coupling - open discussion    |
 | 12:00 | **all**   | **lunchtime**                                       |          | **lunchtime**                       |
 | 13:30 | ?         | Implementation of a user forum                      |          | *open slot*                         |
 | 15:00 | ?         | Future strategy                                     |          | *open slot*                         |
 | 16:00 | ?         | User Feedback                                       |          | *open slot*                         |
-| 16:30 | jokochems | Multiperiod modeling in oemof.solph                 |          | *open slot*                         |
+| 16:30 | [jokchems](https://github.com/jokochems)| Multiperiod modeling in oemof.solph                 |          | *open slot*                         |
 | 19:30 | ?         | Virtual social event                                |          | Virtual social event                |
 
 
@@ -42,9 +42,9 @@ Meeting room: https://bbb.offis.de/b/weh-ghe-ezu-jja
  
 | Time  | Chair 1     | Topic 1                                     |  Chair 2 | Topic 2                                    |
 |-------|-------------|---------------------------------------------|----------|--------------------------------------------|
-| 09:00 | p-snft & joroeder| oemof association                      |          |                                            |
-| 10:00 | caro        | General website orga (e.g. emails)          |          |                                            |
-| 11:00 | steffen     | oemof e-learning material                   |          |                                            |
+| 09:00 | [p-snft](https://github.com/p-snft) & [joroeder](https://github.com/joroeder)| oemof association                      |          |                                            |
+| 10:00 | [caro](https://github.com/c-,oeller)        | General website orga (e.g. emails)          |          |                                            |
+| 11:00 | [steffen](https://github.com/busiing)     | oemof e-learning material                   |          |                                            |
 | 12:00 |             | Feedback & Closing                          |          |                                            |
 
 
@@ -111,18 +111,18 @@ Meeting room: https://bbb.offis.de/b/weh-ghe-ezu-jja
 
 # Wednesday
 ## 9:30 library overview 
-* TESPy (@fwitte)
-* oemof.solph (@p-snft)
+* TESPy ([Francesco Witte](https://github.com/fwitte))
+* oemof.solph ([p-snft](https://github.com/p-snft))
 * oemof and solph have been unbundled
 * onging updates on generic storage are one example for working on better code maintainability
-* oemof.thermal (@p-snft)
-* DHNx (@joroeder)
-* Windpowerlib (@uvchik)
-* feedinlib (@uvchik)
+* oemof.thermal ([p-snft](https://github.com/p-snft))
+* DHNx ([joroeder](https://github.com/joroeder))
+* Windpowerlib ([Uwe Krien](https://github.com/uvchik))
+* feedinlib ([Uwe Krien](https://github.com/uvchik))
 
 ## 10:00 project pitches
 Presentations:
-* @fwitte TESPy: Generic exergy analysis, example: solar thermal power plant
+* [Francesco Witte](https://github.com/fwitte) TESPy: Generic exergy analysis, example: solar thermal power plant
 motivation: none of the existing tools for this is open source -> implemented it
 Restrictions: not yet: chemical, but only physical exergy and no exergo-economical methods
 Feature facilitates the exergy analysis by far:
@@ -131,19 +131,19 @@ create and ExergyAnalysis object
 Call method analyse on ExergyAnalysis object
 publication is work in progress
 Results are (very nice!) Grassmann exergy flow diagrams -> allow for determining exergy losses and to analyze possible optimizations
-* @fwitte TESPy: Thermodynamic optimization of a organic rankine cycle using geothermal sources
+* [Francesco Witte](https://github.com/fwitte) TESPy: Thermodynamic optimization of a organic rankine cycle using geothermal sources
 Geothermal ORC optimization
 two-phase geothermal source (steam + liquid water)
 built topology to make use of separated energy sources
 re-injecting the geo-brine has a minimum allowed temperature (to prevent residualas of silica)
 analyzed for 9 different working fluids
 code will be published together with papers
-* @JulianBarinton: OWEEF - the open water, energy, eco-, food system framework
+* [JulianBarinton](https://github.com/JulianBarinton): OWEEF - the open water, energy, eco-, food system framework
 Examples which framework should cover: agricultural photovoltaics, rainwater harvesting, ...
 Aim model the interdependencies between different media and technical solutions
 Scheme for water and electricity cogeneration (reverse osmosis)
 challenges: fitting into the oemof structure, abstraction of non-linear relations
-* @jfreissmann solph/TESPy: High-temperature heat pumps in district heating systems
+* [jfreissmann](https://github.com/jfreissmann) solph/TESPy: High-temperature heat pumps in district heating systems
 objective: assessment of heat pump technologies in district heating networks
 UC assessment
 investment consideration
@@ -162,21 +162,21 @@ Optimization of the system without flexibility
 Derive a dynamic price from the system
 Idea is to have a loop back with the dynamic price into the system optimization
 Idea to move to kind of an integrated optimization
-* @p-snft solph: MTRESS (model template for residential energy supply systems)
+* [p-snft](https://github.com/p-snft) solph: MTRESS (model template for residential energy supply systems)
 Idea: just feed in parameters for energy supply systems
 model generation and solving is pretty straightforward
 different technologies, such as RES, CHP, boiler, geothermal, solar, domestic heat water, space heating, batteries, heat pumps, ...
 multi-layer concept: start with resources and technologies; provide layer inputs, pay attention to different heat layers and temperature levels, fulfil demands and take storage into account
-* @Fernando3161  ZLE :)
+* [Fernando](https://github.com/Fernando316) ZLE :)
 analysis of real districts in Northern Germany
 investigation of the effects of delays and failures in communication on the energy supply
 submodels for energy system components
 also integrate the components into an energy system
-* @jokochems solph: Short update on POMMES status and plans (no slides)
+* [jokchems](https://github.com/jokochems) solph: Short update on POMMES status and plans (no slides)
 POMMES is a fundamental power market model
 using open data, mostly OPSD
 Planning to publish soon (repo is being tidied up for publication ;-))
-@uvchik: deflex
+[Uwe Krien](https://github.com/uvchik): deflex
 Open model of Germany
 Create cost and emissions time series
 21 region model; regional size is flexible
@@ -187,7 +187,7 @@ Evaluate Emissions (on average vs. marginal power plant) & costs
 Emissions and costs can be used as input for regional models
 Working on future models for 2040 and 2050
 DEFlex can be run in a zonal (DE as a whole) or regional configuration
-@busiing solph: Local market of decentral energy systems (districts)
+[steffen](https://github.com/busiing) solph: Local market of decentral energy systems (districts)
 district energy system (not yet implemented)
 model for project ENaQ is there
 exchange between districts may be sensible
@@ -198,6 +198,7 @@ assume that the districts are neighbours (though they aren't in reality)
 
 ## 13:00 tutorials
 ### TESPy
+[fwitte](https://github.com/fwitte)
 Tutorial files are available at: https://github.com/fwitte/tespy_tutorial_usermeeting_2021
 Feedback for TESPy: Post feature requests, bugs and improvement suggestions for documentation as issue in the github repository! :)
  
@@ -215,16 +216,16 @@ Tutorial files are available at: https://github.com/jokochems/DR_modeling_tutori
 
 ## 16:00 feature requests
 The resulting issues have been added:
-ADD HERE @p-snft
+ADD HERE [p-snft](https://github.com/p-snft)
 
 # Thursday
 ## 09:00 decision time!
-* rename master to stable/ main/ release
+### rename master to stable/ main/ release
 * move to abandon the word master
 * ' rename it to main
 * agreement on that
 voted and main won
-* location of the examples
+### location of the examples
 * status quo: inconsistency
 * repository for oemof-examples holds examples for solph, TESPy, windpowerlib
 * other repos such as oemof-thermal have the examples inside
@@ -240,17 +241,17 @@ voted and main won
 * maintain examples with package they are for (7 in favour)
 * maintain examples centrally
 * no vote / "Enthaltung" (7 in favour)
-* move all oemof packages to oemof-community
+### move all oemof packages to oemof-community
 * if the developer considers it an oemof repo, it should be move
 * storing in another group is sometimes kind of a historic relict
 * agreement on moving that
 * status quo: windpowerlib and hydropowerlib are not under oemof although there are considered as oemof packages
 
 ## 09:00 open_plan
-@caro ask
+[caro](https://github.com/c-moeller) ask
 
 ## 10:30 A DHnx / District heating systems
-Johannes
+[joroeder](https://github.com/joroeder)
 
 ## 10:30B Model coupling  
 
@@ -270,7 +271,7 @@ Foundation Verweis!!!!!!!1
 
 
 ## 16:00 User feedback 
-Chair: p-snft, busiing
+Chair: [p-snft](https://github.com/p-snft), [steffen](https://github.com/busiing)
     
 * project pitches are useful
 * Publish agenda earlier, define who hosts sessions
@@ -283,7 +284,7 @@ Chair: p-snft, busiing
 
 ## 16:30 Multiperioid modeling in oemof.solph B Model coupling
 * Presentation on changes PR #750 addresses
-* Presentation has been updated and will be uploaded on @jokochems GitHub account
+* Presentation has been updated and will be uploaded on [jokchems](https://github.com/jokochems) GitHub account
 ABSPECKEN
 
 open points:
