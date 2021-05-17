@@ -251,8 +251,6 @@ voted and main won
 [caro](https://github.com/c-moeller) ask
 
 ## 10:30 A DHnx / District heating systems
-Participate: @JuneCienfuegos, @mathias-ke, @c-moeller, @Bachibouzouk
-Agenda:
 Experiences with different open source DHS modelling tools
 * https://www.pandapipes.org/
 * https://github.com/ZigaGazvoda/Python_district_heating_calculation
