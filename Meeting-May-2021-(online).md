@@ -251,7 +251,14 @@ voted and main won
 [caro](https://github.com/c-moeller) ask
 
 ## 10:30 A DHnx / District heating systems
-[joroeder](https://github.com/joroeder)
+Participate: @JuneCienfuegos, @mathias-ke, @c-moeller, @Bachibouzouk
+Agenda:
+Experiences with different open source DHS modelling tools
+* https://www.pandapipes.org/
+* https://github.com/ZigaGazvoda/Python_district_heating_calculation
+* https://github.com/oemof/DHNx
+* https://github.com/lvorspel/DiGriPy
+Current status and further development of DHNx
 
 ## 10:30B Model coupling  
 
@@ -285,23 +292,16 @@ Chair: [p-snft](https://github.com/p-snft), [steffen](https://github.com/busiing
 ## 16:30 Multiperioid modeling in oemof.solph B Model coupling
 * Presentation on changes PR #750 addresses
 * Presentation has been updated and will be uploaded on [jokchems](https://github.com/jokochems) GitHub account
-ABSPECKEN
 
 open points:
      missing multi-period implementation of components and custom components
      mussing tests
      minor documentation update
      toy model will be removed
-     
- should be finalized by May/June
- 
- how one can help: 
-     *code review and hint
-     * developping CHP components and custom components
-     
+        
 Could  the normal component be multi period with only one period?
  * will it harm other parts of the code (time costs)?
- If yes then maybe a fork or // package called "solph_multi" (because right now the MultiPeriod is already close to a copy paste of oemof.solph anyway). It stays possible to merge them later if someone is there to tackle this.
+If yes then maybe a fork or // package called "solph_multi" (because right now the MultiPeriod is already close to a copy paste of oemof.solph anyway). It stays possible to merge them later if someone is there to tackle this.
  
 Feedback from users: multiperiod should be the standard
     
