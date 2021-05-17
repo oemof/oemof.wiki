@@ -306,16 +306,20 @@ Feedback from users: multiperiod should be the standard
 cons of // packages is that if improvements are made in one package, then someone need to implement them in the other package as well.
 
 Q: Is it possible to leave the annuity calculation outside the model (and to leave it as a precalculation everybody can do as he/she likes)?
-A: easier to take care of the discounting in the model itself / if it is correct in the model, errors might occur more likely if the user is doing the precalculation.
+> A: easier to take care of the discounting in the model itself / if it is correct in the model, errors might occur more likely if the user is doing the precalculation.
+
 
 Q: interest rate is same for each component?
-A: interest rate is component-specific and discount rate is global
+> A: interest rate is component-specific and discount rate is global
+
 
 Q: can interest rate and discount rate be defined for each period?
-A: not possible to do this as it is a scalar, it could be a sequence though, need to check
+> A: not possible to do this as it is a scalar, it could be a sequence though, need to check
+
 
 Q: for storages, doesn't it make it more difficult?
-A: depends on your model size (if large model, probably need to aggregate time), maybe not able to model dispatch in high detail at shorter timescales
+> A: depends on your model size (if large model, probably need to aggregate time), maybe not able to model dispatch in high detail at shorter timescales
+
 
 7 people mentioned that this feature would be useful for them
 
