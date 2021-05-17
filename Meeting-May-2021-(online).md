@@ -73,10 +73,7 @@ Meeting room: https://bbb.offis.de/b/weh-ghe-ezu-jja
 1. [Catharina Köhl](https://github.com/c-koehl)
 1. [Malte Fritz](https://github.com/maltefritz)
 1. [Njeri Hackenberg](https://github.com/nhacki)
-
 1. [Pedro Duran](https://github.com/pedroduranhermosilla)
-1. [](https://github.com/)
-
 1. [PhilippJa](https://github.com/PhilippJa)
 1. [Martha](https://github.com/smartie2076)
 1. [pranaykasturi](https://github.com/pranaykasturi)
