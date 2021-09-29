@@ -8,6 +8,9 @@ This is a first draft. Feel free to improve this draft.
 - [ ] Decide on date
 - [ ] Announce date and location in new Issue, that addresses the organisation of the next meeting
 
+**3-6 Months before**
+- [ ] Look for sufficient rooms in your Institutue / University / City / Elsewhere
+
 **2-3 Months before**
 - [ ] Ask for sessions in October 1 / 2
 - [ ] Ask chairs for each session how long it might take --> Agenda input 3
