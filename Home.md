@@ -22,6 +22,7 @@ The documentation of the oemof-oemof meta package contains many important inform
 ### Guides
 
 * [[How to release]]
+* [[How to organize an oemof meeting]]
 
 ### Listings
 * [[Existing models]] (german)
