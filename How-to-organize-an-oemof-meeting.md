@@ -3,7 +3,7 @@ How-to-organize an oemof meeting
 
 This is a first draft. Feel free to improve this draft.
 
-** Previous meeting (half a year in advance) **
+**Previous meeting (half a year in advance)**
 - [ ] Decide on location
 - [ ] Decide on date
 - [ ] Announce date and location in new Issue, that addresses the organisation of the next meeting
