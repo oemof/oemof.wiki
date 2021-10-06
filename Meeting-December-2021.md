@@ -4,4 +4,57 @@ from December 1st to December 3rd, 2021
 
 ## Agenda
 
-Coming soon ...
+**First rough draft**
+
+### Timetable
+
+**P**: Presentation/Input
+
+**Do**: Do-a-thon/Hands-On-Session
+
+**Talk**: Discussion
+
+#### Wednesday, 1.12.
+
+ Time | Topic | Chair | Type  
+------|-------|-------|------
+13:00   |Arrival and Welcome |   | P
+.  |Presentation of the agenda |  | P
+.  |Report from the packages|    | P
+14:00   |Overview Issues/PRs |      | P/Talk
+15:00   | Discussion / Decision making / Prioritising issues |      |Talk
+_15:30_ |_Coffee Break_| -     | -
+16:00   |Foundation meeting|    | P/Talk
+_18:00_ |  | -     | -
+18:30     |Transfer to Dinner (possible Hotel check-in)|  | 
+19:30     |Dinner| |
+
+#### Thursday, 2.12.
+
+ Time   | Topic | Chair | Type  
+------  |-------|-------|------
+09:00   |Morning Briefing  |     | P
+09:10   |Parallel Hands-on Sessions I |     | Do
+10:20   |Status of the Sessions|   | P
+_10:30_ |_Coffee Break_| -     | -
+11:00   |Parallel Hands-on Sessions II |   |Do 
+12:20   |Report from the Sessions|     | P
+_12:30_ |_Lunch_| -     | 
+13:45   |Plenary - Discussion and Decision making |     | Talk
+14:30   |Parallel Hands-on Sessions III |    | Do
+15:20   |Report from the Sessions|     | P
+_15:30_ |_Coffee Break_| -     | -
+16:00   |Parallel Hands-on Sessions IV |  | Do  
+17:45   |Report and Summary, collecting open issues Plan for the next day|   | Talk 
+_18:30_ |Transfer to _Dinner_ |     | Food
+
+#### Friday, 3.12.
+
+ Time   | Topic | Chair | Type  
+------  |-------|-------|------
+09:00   |Morning Briefing  |      | P
+09:05   |Parallel Sessions |      |
+_10:30_ |_Coffee Break_|     | 
+09:05   |Parallel Sessions |      |
+11:30   |Recap, Feedback and Lessons Learned|       | Talk
+_12:30_  |_End of Dev Meeting_|      |
