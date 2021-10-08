@@ -33,16 +33,13 @@ _18:00_ |  | -     | -
 
  Time   | Topic | Chair | Type  
 ------  |-------|-------|------
-09:00   |Morning Briefing  |     | P
+09:00   |Morning Briefing, Overview of groups  |     | P
 09:10   |Parallel Hands-on Sessions I |     | Do
-10:20   |Status of the Sessions|   | P
 _10:30_ |_Coffee Break_| -     | -
 11:00   |Parallel Hands-on Sessions II |   |Do 
-12:20   |Report from the Sessions|     | P
 _12:30_ |_Lunch_| -     | 
-13:45   |Plenary - Discussion and Decision making |     | Talk
-14:30   |Parallel Hands-on Sessions III |    | Do
-15:20   |Report from the Sessions|     | P
+13:45   |Plenary - Report and Status of the Sessions; optional: Discussion and Decision making |     | Talk
+14:00 (14:30)   |Parallel Hands-on Sessions III |    | Do
 _15:30_ |_Coffee Break_| -     | -
 16:00   |Parallel Hands-on Sessions IV |  | Do  
 17:45   |Report and Summary, collecting open issues Plan for the next day|   | Talk 
