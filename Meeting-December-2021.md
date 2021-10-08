@@ -38,7 +38,7 @@ _18:00_ |  | -     | -
 _10:30_ |_Coffee Break_| -     | -
 11:00   |Parallel Hands-on Sessions II |   |Do 
 _12:30_ |_Lunch_| -     | 
-13:45   |Plenary - Report and Status of the Sessions; optional: Discussion and Decision making |     | Talk
+13:45   |Plenary - Report and Status of the Sessions; optional: Discussion and Decision making |     | P,Talk
 14:00 (14:30)   |Parallel Hands-on Sessions III |    | Do
 _15:30_ |_Coffee Break_| -     | -
 16:00   |Parallel Hands-on Sessions IV |  | Do  
