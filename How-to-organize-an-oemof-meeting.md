@@ -20,6 +20,9 @@ This is a first draft. Feel free to improve this draft.
 - [ ] Promote the meeting via our channels 1st of November
 - [ ] Publish agenda draft mid of November
 
+**1-2 Weeks before**
+- [ ] Send material to participants, if needed (e.g. a short intro for setting-up your fork etc. for hands-on sessions on dev meetings)
+
 **Actual meeting**
 - [ ] Meet
 - [ ] Add streams to physical meetings / broadcasting the sessions!
