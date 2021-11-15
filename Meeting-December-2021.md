@@ -4,6 +4,10 @@ from December 1st to December 3rd, 2021
 
 Registration: https://oemof.org/registration-to-the-15th-oemof-developer-meeting-in-bremen-1-3-december-2021/
 
+Location:
+
+BIAS – Bremer Institut für angewandte Strahltechnik GmbH Klagenfurter Straße 5 28359 Bremen 
+
 ## Agenda
 
 **First rough draft**
