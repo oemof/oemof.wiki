@@ -6,7 +6,7 @@ Registration: https://oemof.org/registration-to-the-15th-oemof-developer-meeting
 
 Location:
 
-BIAS – Bremer Institut für angewandte Strahltechnik GmbH Klagenfurter Straße 5 28359 Bremen 
+BIAS – Bremer Institut für angewandte Strahltechnik GmbH, Klagenfurter Straße 5, 28359 Bremen 
 
 ## Agenda
 
