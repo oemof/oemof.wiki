@@ -17,7 +17,7 @@ The documentation of the oemof-oemof meta package contains many important inform
 * [[Meeting May 2020 (online)]]
 * [[Meeting-December-2020-(online)]]
 * [[Meeting May 2021 (online)]]
-* [[Meeting December 2021]]
+* [[Meeting December 2021 (hybrid)]]
 
 ### Guides
 
