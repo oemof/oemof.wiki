@@ -8,6 +8,12 @@ Location:
 
 BIAS – Bremer Institut für angewandte Strahltechnik GmbH, Klagenfurter Straße 5, 28359 Bremen 
 
+## Meeting notes
+
+**Etherpad** (for minutes and notes)
+
+[https://yopad.et/p/oemof_dev_2021-365days](https://yopad.et/p/oemof_dev_2021-365days)
+
 ## Agenda
 
 **First rough draft**
