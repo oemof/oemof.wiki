@@ -12,7 +12,7 @@ BIAS – Bremer Institut für angewandte Strahltechnik GmbH, Klagenfurter Straß
 
 **Etherpad** (for minutes and notes)
 
-[https://yopad.et/p/oemof_dev_2021-365days](https://yopad.et/p/oemof_dev_2021-365days)
+[https://yopad.eu/p/oemof_dev_2021-365days](https://yopad.eu/p/oemof_dev_2021-365days)
 
 ## Agenda
 
