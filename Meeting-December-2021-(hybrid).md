@@ -8,7 +8,10 @@ Location:
 
 BIAS – Bremer Institut für angewandte Strahltechnik GmbH, Klagenfurter Straße 5, 28359 Bremen 
 
-## Meeting notes
+## Meeting information
+
+**Conference call**
+[https://bbb.zfn.uni-bremen.de/b/uwe-cgt-coo-yn2](https://bbb.zfn.uni-bremen.de/b/uwe-cgt-coo-yn2)
 
 **Etherpad** (for minutes and notes)
 
