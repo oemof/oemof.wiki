@@ -1,3 +1,6 @@
+
+
+
 This is a first draft of this *how-to-organize an oemof meeting*. Feel free to improve this draft.
 
 **Previous meeting (half a year in advance)**
