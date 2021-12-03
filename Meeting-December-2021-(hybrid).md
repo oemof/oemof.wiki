@@ -69,4 +69,5 @@ _18:30_ |Transfer to _Dinner_ |     | Food
 _10:30_ |_Coffee Break_|     | 
 09:05   |Parallel Sessions |      |
 11:30   |Recap, Feedback and Lessons Learned|       | Talk
+12:00   |Bremer Group Photo!!!|Someone with a camera| Modeling 😉
 _12:30_  |_End of Dev Meeting_|      |
