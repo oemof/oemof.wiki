@@ -8,15 +8,6 @@
 
 ## Agenda 
 
-Please add your session ideas here: 
-
-* Presentation of New Version / New and planned Features 
-* SEMSG Tool 
-* Stochastic Programming with oemof @smn 
-* User Presentations  
-* 
-
-
 ### Wednesday 18.05
 
 
@@ -26,4 +17,16 @@ Please add your session ideas here:
 ### Friday 20.05 (Dev meeting)
 
 
+## Attendees 
 
+* [smn](https://github.com/simnh)
+
+## List of Topics
+
+Please add your session ideas here: 
+
+* Presentation of New Version, New and planned Features 
+* SEMSG Tool?
+* Stochastic Programming with oemof @smn 
+* User Presentations  
+* 
