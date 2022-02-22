@@ -19,6 +19,7 @@
 ## Attendees 
 
 * [smn](https://github.com/simnh)
+* [Patrik](https://github.com/p-snft)
 
 ## List of Topics
 
@@ -28,4 +29,5 @@ Please add your session ideas here:
 * SEMSG Tool?
 * Stochastic Programming with oemof @smn 
 * User Presentations  
-* 
+* Speed poster session
+
