@@ -12,13 +12,13 @@ This is a first draft of this *how-to-organize an oemof meeting*. Feel free to i
 - [ ] Look for sufficient rooms in your Institutue / University / City / Elsewhere
 
 **2-3 Months before**
-- [ ] Ask for sessions in October 1 / 2
+- [ ] Ask for sessions
 - [ ] Ask chairs for each session how long it might take --> Agenda input 3
 - [ ] Announce that everybody can have a slot on demand 4
 
 **1-2 Months before**
-- [ ] Promote the meeting via our channels 1st of November
-- [ ] Publish agenda draft mid of November
+- [ ] Promote the meeting via our channels 
+- [ ] Publish agenda draft
 
 **1-2 Weeks before**
 - [ ] Send material to participants, if needed (e.g. a short intro for setting-up your fork etc. for hands-on sessions on dev meetings)
