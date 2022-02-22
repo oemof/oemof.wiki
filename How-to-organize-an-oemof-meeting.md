@@ -13,8 +13,8 @@ This is a first draft of this *how-to-organize an oemof meeting*. Feel free to i
 
 **2-3 Months before**
 - [ ] Ask for sessions
-- [ ] Ask chairs for each session how long it might take --> Agenda input 3
-- [ ] Announce that everybody can have a slot on demand 4
+- [ ] Ask chairs for each session how long it might take --> Agenda input
+- [ ] Announce that everybody can have a slot on demand
 
 **1-2 Months before**
 - [ ] Promote the meeting via our channels 
