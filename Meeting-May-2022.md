@@ -30,6 +30,6 @@ Please add your session ideas here:
 * SEMSG Tool?
 * Stochastic Programming with oemof @smn 
 * User Presentations
-* open_plan tool
+* open-plan-tool
 * Speed poster session
 
