@@ -20,6 +20,7 @@
 
 * [smn](https://github.com/simnh)
 * [Patrik](https://github.com/p-snft)
+* [c-moeller](https://github.com/c-moeller)
 
 ## List of Topics
 
@@ -28,6 +29,7 @@ Please add your session ideas here:
 * Presentation of New Version, New and planned Features 
 * SEMSG Tool?
 * Stochastic Programming with oemof @smn 
-* User Presentations  
+* User Presentations
+* open_plan tool
 * Speed poster session
 
