@@ -9,12 +9,18 @@
 
 ### Wednesday 18.05
 
+**Start:** 13:00 
+
+**End:** 18:00 
+
+**Dinner** 19:00
 
 ### Thursday 19.05 
 
 
 ### Friday 20.05 (Dev meeting)
 
+* Focus on Dev (open for interested users) 
 
 ## Attendees 
 
@@ -26,10 +32,14 @@
 
 Please add your session ideas here: 
 
-* Presentation of New Version, New and planned Features 
-* SEMSG Tool?
-* Stochastic Programming with oemof @smn 
-* User Presentations
-* open-plan-tool
+* Presentation of New Version, New and planned Features (Report from packages)
+* Association Info etc.
+* User Presentations 
 * Speed poster session
+* Stochastic Programming with oemof @smn 
+* open-plan-tool (RLI)
+* SEMSG Tool (cklemm)
 
+## Open questions
+* Streaming of certain sessions 
+* 
