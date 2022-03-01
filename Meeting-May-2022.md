@@ -32,7 +32,16 @@
 
 Please add your session ideas here: 
 
-* Presentation of New Version, New and planned Features (Report from packages)
+* Presentation of New Version, New and planned Features
+* **Report from packages** [Please write down if you can prepare and share a short report]
+  * Solph
+  * Network
+  * DHNx 
+  * Thermal
+  * Tabular 
+  * Demandlib 
+  * Feedinlib
+  * TesPy
 * Association Info etc.
 * User Presentations 
 * Speed poster session
