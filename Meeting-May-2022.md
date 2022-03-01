@@ -39,6 +39,7 @@ Please add your session ideas here:
 * Stochastic Programming with oemof @smn 
 * open-plan-tool (RLI)
 * SEMSG Tool (cklemm)
+* Hands on sessions (maybe for new users and /or expierenced users)
 
 ## Open questions
 * Streaming of certain sessions 
