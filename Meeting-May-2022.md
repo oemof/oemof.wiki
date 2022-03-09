@@ -27,6 +27,7 @@
 * [smn](https://github.com/simnh)
 * [Patrik](https://github.com/p-snft)
 * [c-moeller](https://github.com/c-moeller)
+* [jokochems](https://github.com/jokochems)
 
 ## List of Topics
 
@@ -44,8 +45,10 @@ Please add your session ideas here:
   * TesPy
 * Association Info etc.
 * User Presentations 
+  * The `pommes` model cosmos: `pommesdata`, `pommesdispatch` and `pommesinvest` @jokochems
 * Speed poster session
-* Stochastic Programming with oemof @smn 
+* Stochastic Programming with oemof @smn
+* Multi-Period Programming with oemof @jokochems
 * open-plan-tool (RLI)
 * SEMSG Tool (cklemm)
 * Hands on sessions (maybe for new users and /or expierenced users)
