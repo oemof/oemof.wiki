@@ -51,6 +51,7 @@ Please add your session ideas here:
 * Multi-Period Programming with oemof @jokochems
 * open-plan-tool (RLI)
 * SEMSG Tool (cklemm)
+* Concept for series of tutorials/ lesson script
 * Hands on sessions (maybe for new users and /or expierenced users)
 
 ## Open questions
