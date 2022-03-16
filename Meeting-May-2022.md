@@ -47,11 +47,11 @@ Please add your session ideas here:
 * Association Info etc.
 * User Presentations 
   * The `pommes` model cosmos: `pommesdata`, `pommesdispatch` and `pommesinvest` @jokochems
+  * SEMSG Tool (cklemm)
+  * open-plan-tool (RLI)
 * Speed poster session
 * Stochastic Programming with oemof @smn
 * Multi-Period Programming with oemof @jokochems
-* open-plan-tool (RLI)
-* SEMSG Tool (cklemm)
 * Concept for series of tutorials/ lesson script
 * Hands on sessions (maybe for new users and /or expierenced users)
 
