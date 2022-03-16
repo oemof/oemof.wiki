@@ -38,14 +38,14 @@ Please add your session ideas here:
 * Presentation of New Version, New and planned Features
 * **Report from packages** [Please write down if you can prepare and share a short report]
   * Solph
-  * Network
+  * Network @p-snft
   * DHNx 
   * Thermal
   * Tabular 
   * Demandlib 
   * Feedinlib
   * TesPy
-* Association Info etc.
+* Status of the oemof association
 * User Presentations 
   * The `pommes` model cosmos: `pommesdata`, `pommesdispatch` and `pommesinvest` @jokochems
   * SEMSG Tool (cklemm)
@@ -56,6 +56,7 @@ Please add your session ideas here:
 * Multi-Period Programming with oemof @jokochems
 * Concept for series of tutorials/ lesson script
 * Hands on sessions (maybe for new users and /or expierenced users)
+  * Using Nametuples (tags) in solph models @p-snft
 
 ## Open questions
 * Streaming of certain sessions 
