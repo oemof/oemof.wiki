@@ -28,6 +28,7 @@
 * [Patrik](https://github.com/p-snft)
 * [c-moeller](https://github.com/c-moeller)
 * [jokochems](https://github.com/jokochems)
+* cklemm + 2 colleages
 
 ## List of Topics
 
