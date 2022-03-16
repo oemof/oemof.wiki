@@ -29,6 +29,7 @@
 * [c-moeller](https://github.com/c-moeller)
 * [jokochems](https://github.com/jokochems)
 * cklemm + 2 colleages
+* [jnnr](https://github.com/jnnr)
 
 ## List of Topics
 
@@ -49,6 +50,7 @@ Please add your session ideas here:
   * The `pommes` model cosmos: `pommesdata`, `pommesdispatch` and `pommesinvest` @jokochems
   * SEMSG Tool (cklemm)
   * open-plan-tool (RLI)
+  * oemof-B3: A sector-integrated energy model for Brandenburg and Berlin
 * Speed poster session
 * Stochastic Programming with oemof @smn
 * Multi-Period Programming with oemof @jokochems
