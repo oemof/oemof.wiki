@@ -46,7 +46,7 @@ Please add your session ideas here:
   * Demandlib 
   * Feedinlib
   * TesPy
-* Status of the oemof association
+* Status of the oemof association (@p-snft @c-moeller @joroeder)
 * User Presentations 
   * The `pommes` model cosmos: `pommesdata`, `pommesdispatch` and `pommesinvest` @jokochems
   * SEMSG Tool (cklemm)
