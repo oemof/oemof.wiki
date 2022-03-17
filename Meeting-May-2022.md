@@ -40,7 +40,7 @@ Please add your session ideas here:
 * **Report from packages** [Please write down if you can prepare and share a short report]
   * Solph
   * Network @p-snft
-  * DHNx 
+  * DHNx @joroeder
   * Thermal
   * Tabular 
   * Demandlib 
