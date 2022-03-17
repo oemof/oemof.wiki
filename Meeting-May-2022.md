@@ -46,6 +46,7 @@ Please add your session ideas here:
   * Demandlib 
   * Feedinlib
   * TesPy
+  * Marketlib (new lib)
 * Status of the oemof association (@p-snft @c-moeller @joroeder)
 * User Presentations 
   * The `pommes` model cosmos: `pommesdata`, `pommesdispatch` and `pommesinvest` @jokochems
@@ -56,6 +57,7 @@ Please add your session ideas here:
 * Stochastic Programming with oemof @smn
 * Multi-Period Programming with oemof @jokochems
 * Concept for series of tutorials/ lesson script
+* initial presentation of the new marketlib @busiing
 * Hands on sessions (maybe for new users and /or expierenced users)
   * Using Nametuples (tags) in solph models @p-snft
 
