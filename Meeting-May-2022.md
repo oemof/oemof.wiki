@@ -29,9 +29,10 @@
 **Session 1** [9:00-10:30] 
 User Presentation 2
 
-*Session 2**
+**Session 2** [11:00-12:30] 
 Parallel Hands on session 
 
+*Lunch* [12:30-14:00] 
 
 
 ### Friday 20.05 (Dev meeting)
