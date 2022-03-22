@@ -37,6 +37,10 @@ Parallel Hands on session
 **Session 3** [14:00-15:30]
 Open Space I 
 
+**Session 4** [16:00-17:30] 
+Open Space II 
+
+**DINNER** 19:00 
 
 ### Friday 20.05 (Dev meeting)
 
