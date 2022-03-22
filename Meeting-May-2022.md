@@ -13,11 +13,11 @@
 
 * Welcome, Agenda presentation, Get to know each other. 
 
-**Session 2** [14:15-15:30] 
+**Session 2** [14:15-15:45] 
 
 * Update from packages, What's new!
 
-*Coffee Break* [15:30 - 16:00]
+*Coffee Break* [15:45 - 16:15]
 
 **Session 3** [16:00-17:45] 
 * User Presentations I 
