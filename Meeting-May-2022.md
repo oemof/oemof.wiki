@@ -22,7 +22,7 @@
 **Session 3** [16:00-17:45] 
 * User Presentations I 
 
-**Dinner** 19:00 
+**DINNER** 19:00 
 
 ### Thursday 19.05 
 
@@ -35,10 +35,10 @@ Parallel Hands on session
 *Lunch* [12:30-14:00] 
 
 **Session 3** [14:00-15:30]
-Open Space I 
+Open Space I (Possible User and/or Dev Focus)
 
 **Session 4** [16:00-17:30] 
-Open Space II 
+Open Space II (Possible User and/or Dev Focus)
 
 **DINNER** 19:00 
 
