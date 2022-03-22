@@ -9,13 +9,29 @@
 
 ### Wednesday 18.05
 
-**Start:** 13:00 
+**Session 1** [13:00-14:00] 
 
-**End:** 18:00 
+* Welcome, Agenda presentation, Get to know each other. 
 
-**Dinner** 19:00
+**Session 2** [14:15-15:30] 
+
+* Update from packages, What's new!
+
+*Coffee Break* [15:30 - 16:00]
+
+**Session 3** [16:00-17:45] 
+* User Presentations I 
+
+**Dinner** 19:00 
 
 ### Thursday 19.05 
+
+**Session 1** [9:00-10:30] 
+User Presentation 2
+
+*Session 2**
+Parallel Hands on session 
+
 
 
 ### Friday 20.05 (Dev meeting)
