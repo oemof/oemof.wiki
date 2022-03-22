@@ -95,3 +95,8 @@ Please add your session ideas here:
 ## Open questions
 * Streaming of certain sessions 
 * 
+
+## Announcment 
+* 30.03. Invitation mail / News
+    * Request Feedback for session, topic requests etc. unitl 20.04 
+* Reminder 23.04 with preliminary final program
