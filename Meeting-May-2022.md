@@ -9,24 +9,24 @@
 
 ### Wednesday 18.05
 
-**Session 1** [13:00-14:00] 
+#### Session 1  [13:00-14:00] 
 
 * Welcome, Agenda presentation, Get to know each other. 
 
-**Session 2** [14:15-15:45] 
+#### Session 2 [14:15-15:45] 
 
 * Update from packages, What's new!
 
 *Coffee Break* [15:45 - 16:15]
 
-**Session 3** [16:00-17:45] 
+#### Session 3 [16:00-17:45] 
 * User Presentations I 
 
 **DINNER** 19:00 
 
 ### Thursday 19.05 
 
-**Session 1** [9:00-10:30] 
+#### Session 1 [9:00-10:30] 
 
 * User Presentation 2
 
@@ -36,11 +36,11 @@
 
 *Lunch* [12:30-14:00] 
 
-**Session 3** [14:00-15:30]
+#### Session 3 [14:00-15:30]
 
 * Open Space I (Possible User and/or Dev Focus)
 
-**Session 4** [16:00-17:30] 
+#### Session 4 [16:00-17:30] 
 
 * Open Space II (Possible User and/or Dev Focus)
 
