@@ -62,6 +62,8 @@
 * [gnn](https://github.com/gnn) ?
 * cklemm + 2 colleages
 * luisac
+* [Steffen](https://github.com/busiing)
+* [Fernando](https://github.com/Fernando3161)
 
 ## List of Topics
 
