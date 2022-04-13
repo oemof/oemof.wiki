@@ -53,7 +53,7 @@
 ## Attendees 
 
 * [smn](https://github.com/simnh)
-* [Patrik](https://github.com/p-snft)
+* [Patrik](https://github.com/p-snft) + 2 colleagues
 * [c-moeller](https://github.com/c-moeller)
 * [jokochems](https://github.com/jokochems)
 * [jnnr](https://github.com/jnnr)
