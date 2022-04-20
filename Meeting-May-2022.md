@@ -90,6 +90,7 @@ Please add your session ideas here:
 * Stochastic Programming with oemof @smn
 * Multi-Period Programming with oemof @jokochems
 * Concept for series of tutorials/ lesson script
+* Data visualisation
 * initial presentation of the new marketlib @busiing
 * Hands on sessions (maybe for new users and /or expierenced users)
   * Using Nametuples (tags) in solph models @p-snft
