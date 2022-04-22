@@ -38,17 +38,17 @@
 
 #### Session 3 [14:00-15:30]
 
-* Open Space I (Possible User and/or Dev Focus)
+* [General assembly of the oemof association](https://oemof.org/2022/04/20/oemof-general-assembly-2022-04/)
 
 #### Session 4 [16:00-17:30] 
 
-* Open Space II (Possible User and/or Dev Focus)
+* Open Space (Possible User and/or Dev Focus)
 
 **DINNER** 19:00 
 
 ### Friday 20.05 (Dev meeting)
 
-* Focus on Dev (open for interested users) 
+* Focus on Dev (open for interested users) [09:00-13:00]
 
 ## Attendees 
 
