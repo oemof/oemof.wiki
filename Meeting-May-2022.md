@@ -94,6 +94,7 @@ Please add your session ideas here:
 * initial presentation of the new marketlib @busiing
 * Hands on sessions (maybe for new users and /or expierenced users)
   * Using Nametuples (tags) in solph models @p-snft
+* Multi objective optimization for a cellular approach with oemof-solph (@Minhki95)
 
 ## Open questions
 * Streaming of certain sessions 
