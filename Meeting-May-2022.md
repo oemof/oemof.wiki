@@ -15,7 +15,7 @@
 
  * Janik Budde (FH Münster): Spreadsheet Energy System Model Generator" (SESMG) - a spreadsheet-based interface to oemof with self-developed complementary functions
 
- * Johannes Kochems (DLR, Stuttgart): The POMMES Modle cosmos for Mulit-Period Expansion Modelling
+ * Johannes Kochems (DLR, Stuttgart): The POMMES Model cosmos: pommesdata, pommesdispatch & pommesinvest
 
  * Uwe Krien (Uni Bremen): deflex - spreadsheet based modelling toolbox for energy system optimization
 
@@ -47,7 +47,7 @@
 
  * Gregor Becker (FH Münster): A comparative study of open-source district heating modeling tools.  
 
- * Luisa Cordroch (EUF, Flensburg: Open source building stock model for sufficiency scenarios.  
+ * Luisa Cordroch (EUF, Flensburg): Open source building stock model for sufficiency scenarios.  
 
  * Elif Turhan (DLR, Oldenburg): Presentation of planned project using oemof
 
