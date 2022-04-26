@@ -21,7 +21,7 @@
 
  * Johannes Röder (Uni Bremen): DHNx - Concept Development for Designing District Heating using the oemof-DHNx Package 
 
- * Christoph Schmidhamer (Consolinno Energy):. Design of Energsystem Districts with oemof-solph
+ * Christoph Schmidhamer (Consolinno Energy): Design of Energsystem Districts with oemof-solph
 
  * Caroline Möller (RLI, Berlin): Modelling with Stakeholders - the oemof-based open-plan-tool
  
