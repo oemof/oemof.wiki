@@ -78,11 +78,11 @@
 
 ***
 
-**16:15-18 Uhr Dev-Session1**
+**16:15 - 16:45** Overview: Open Issues/PRs
+**16:45 - 18:15** Parallel Hands-on Session: Issue/PR-Booster
+**18:15 - 18:30** Adjusting plan for Friday sessions.
 
 **\~19:00** Dinner
-
-**DINNER** 19:00 
 
 ### Friday 20.05 (Dev meeting)
 
