@@ -23,7 +23,7 @@
 
  * Caroline Möller (RLI, Berlin): Modelling with Stakeholders - oemof-based Tool: OpenPlan 
  
-**15:30 - 16:00** Pause 
+**15:30 - 16:00** Coffee Break 
 
 **16:00 - 17:00**  User Presentations II: Optimization and Modelling 
 
