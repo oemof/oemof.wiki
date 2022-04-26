@@ -61,76 +61,26 @@
 
 **9:00 - 10:30** Plenary session
 
- * Report from the oemof packages (solph, demandlib, feedinlib, windpowerlib, DHNx,  
+ * Report from the oemof packages (solph, TESPy, demandlib, feedinlib, windpowerlib, DHNx, thermal, tabular)
  * Organization of break out sessions
 
-11:00-12:00 
-·	Break-out sessions 1
-12:15-13:15 Lunch 
-13:15-14:15 Breakout Sessions 2
-14:15-15:45 
-·	Report from Breakout groups 
-·	Final Wrap Up
+**11:00 - 12:00** Break-out sessions 1
+**12:15 - 13:15** Lunch 
+**13:15 - 14:15** Breakout Sessions 2
+**14:15 - 15:30** Report from Breakout groups
+**15:30 - 15:45** Final Wrap Up
 
+***
 
-16:15-18 Uhr Dev-Session1 
+**16:15-18 Uhr Dev-Session1**
 
-
-#### Session 1  [13:00-14:00] 
-
-* Welcome, Agenda presentation, Get to know each other. 
-
-#### Session 2 [14:15-15:45] 
-
-* Update from packages, What's new!
-
-*Coffee Break* [15:45 - 16:15]
-
-#### Session 3 [16:00-17:45] 
-* User Presentations I 
-
-**DINNER** 19:00 
-
-### Thursday 19.05 
-
-#### Session 1 [9:00-10:30] 
-
-* User Presentation 2
-
-#### Session 2 [11:00-12:30] 
-
-* Parallel Hands on session 
-
-*Lunch* [12:30-14:00] 
-
-#### Session 3 [14:00-15:30]
-
-* [General assembly of the oemof association](https://oemof.org/2022/04/20/oemof-general-assembly-2022-04/)
-
-#### Session 4 [16:00-17:30] 
-
-* Open Space (Possible User and/or Dev Focus)
+**\~19:00** Dinner
 
 **DINNER** 19:00 
 
 ### Friday 20.05 (Dev meeting)
 
-* Focus on Dev (open for interested users) [09:00-13:00]
-
-## Attendees 
-
-* [smn](https://github.com/simnh)
-* [Patrik](https://github.com/p-snft) + 2 colleagues
-* [c-moeller](https://github.com/c-moeller)
-* [jokochems](https://github.com/jokochems)
-* [jnnr](https://github.com/jnnr)
-* [joroeder](https://github.com/joroeder)
-* [uvchik](https://github.com/uvchik)
-* [gnn](https://github.com/gnn) ?
-* cklemm + 2 colleages
-* luisac
-* [Steffen](https://github.com/busiing)
-* [Fernando](https://github.com/Fernando3161)
+**9:00 - 13:00** Focus on Dev (open for interested users) [09:00-13:00]
 
 ## List of Topics
 
@@ -148,11 +98,6 @@ Please add your session ideas here:
   * TesPy
   * Marketlib (new lib)
 * Status of the oemof association (@p-snft @c-moeller @joroeder)
-* User Presentations 
-  * The `pommes` model cosmos: `pommesdata`, `pommesdispatch` and `pommesinvest` @jokochems
-  * SEMSG Tool (cklemm)
-  * open-plan-tool (RLI)
-  * oemof-B3: A sector-integrated energy model for Brandenburg and Berlin
 * Speed poster session
 * Stochastic Programming with oemof @smn
 * Multi-Period Programming with oemof @jokochems
@@ -164,8 +109,7 @@ Please add your session ideas here:
 * Multi objective optimization for a cellular approach with oemof-solph (@Minhki95)
 
 ## Open questions
-* Streaming of certain sessions 
-* 
+* Streaming of certain sessions: Who? What? 
 
 ## Announcment 
 * 30.03. Invitation mail / News
