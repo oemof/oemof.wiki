@@ -7,7 +7,7 @@
 
 ### Wednesday 18.05
 
-**NOTE: Wednesday meeting will take place at the Aktivitetshuset the City Center Norderstraße 49, 24939 Flensburg.**
+**NOTE: Wednesday meeting will take place at the Aktivitetshuset in the city center: Norderstraße 49, 24939 Flensburg.**
 
 **13:30 - 14:15** Welcome, Presentation of Agenda, Orga, short introduction round
 
