@@ -25,7 +25,7 @@
  
 **15:30 - 16:00** Pause 
 
-**16:00 - 17:00**  User Presentations II: „Optimization and Modelling“ 
+**16:00 - 17:00**  User Presentations II: Optimization and Modelling 
 
  * Christian Klemm (FH Münster): Model-based run-time and memory optimization for a mixed-used multi-energy system model with high spatial resolution
 
