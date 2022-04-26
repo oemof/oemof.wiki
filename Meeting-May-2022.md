@@ -1,13 +1,80 @@
 ## Place, Date, How to get there
 
 * Place: Europa Universität Flensburg, Auf dem Campus 1, Building VIL1 and VIL2 24943 Flensburg
-* Date: 18.05-20.05.22 
-
-**Note** Due to the semester we are kind of restricted with large rooms for longer periods of time without moving.   
+* Date: 18.05-20.05.22   
 
 ## Agenda 
 
 ### Wednesday 18.05
+
+**13:30 - 14:15** Welcome, Presentation of Agenda, Orga, short introduction round
+
+**14:15 - 15:30** User Presentation I: Applications 
+
+ * Janik Budde (FH Münster): Spreadsheet Energy System Model Generator" (SESMG) - a spreadsheet-based interface to oemof with self-developed complementary functions
+
+ * Johannes Kochems (DLR, Stuttgart): The POMMES Modle cosmos for Mulit-Period Expansion Modelling
+
+ * Uwe Krien (Uni Bremen): deflex - spreadsheet based modelling toolbox for energy system optimization
+
+ * Johannes Röder (Uni Bremen): DHNx - Concept Development for Designing District Heating using the oemof-DHNx Package 
+
+ * Christoph Schmidhamer (Consolinno Energy):. Design of Energsystem Districts with oemof-solph
+
+ * Caroline Möller (RLI, Berlin): Modelling with Stakeholders - oemof-based Tool: OpenPlan 
+ 
+**15:30 - 16:00** Pause 
+
+**16:00 - 17:00**  User Presentations II: „Optimization and Modelling“ 
+
+ * Christian Klemm (FH Münster): Model-based run-time and memory optimization for a mixed-used multi-energy system model with high spatial resolution
+
+ * Antonella Giannitelli (Consolinno Energy): Run-time optimization with oemof solph 
+
+ * Cord Kaldemeyer (ANE / ArgeNetz Energy): 
+
+ * Ekaterina Zolotarevskaia (PIK, Postdam) Stochastic Programming for Energy Grids
+
+ * Neha Dimri (SPF, Rapperswil) An oemof-solph based optimization framework  for multi-objective analysis and optimization of the synergies between energy needs, decentralized energy production and electricity grid
+
+ * Steffen Wehkamp (DLR, Oldenburg): The oemof Marketlib.
+
+**17:00 17:15** Break 
+
+**17:15 - 18:15** User Presentations 3: Ideas and Planned Projects
+
+ * Gregor Becker (FH Münster): A comparative study of open-source district heating modeling tools.  
+
+ * Luisa Cordroch (EUF, Flensburg: Open source building stock model for sufficiency scenarios.  
+
+ * Elif Turhan (DLR, Oldenburg): Presentation of planned project using oemof
+
+ * Sarah Berendes (RLI Berlin): The SEDOS project and planned developments in oemof.  
+
+**18:15 - 18:30** Wrap up 
+
+**~ 19:00** Dinner
+
+***
+
+Donnerstag 19.05
+
+9:00 - 10:30 Plenary session
+
+·	Rerport from the Packages
+·	Organization of break out sessions
+
+11:00-12:00 
+·	Break-out sessions 1
+12:15-13:15 Lunch 
+13:15-14:15 Breakout Sessions 2
+14:15-15:45 
+·	Report from Breakout groups 
+·	Final Wrap Up
+
+
+16:15-18 Uhr Dev-Session1 
+
 
 #### Session 1  [13:00-14:00] 
 
