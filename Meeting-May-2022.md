@@ -53,11 +53,11 @@
 
 **18:15 - 18:30** Wrap up 
 
-**~ 19:00** Dinner
+**\~19:00** Dinner
 
 ***
 
-Donnerstag 19.05
+### Donnerstag 19.05
 
 **9:00 - 10:30** Plenary session
 
