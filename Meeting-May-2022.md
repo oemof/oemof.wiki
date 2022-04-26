@@ -84,7 +84,7 @@
 
 ### Friday 20.05 (Dev meeting)
 
-**9:00 - 13:00** Focus on Dev (open for interested users) [09:00-13:00]
+**9:00 - 13:00** Focus on Dev (open for interested users)
 
 ## List of Topics
 
