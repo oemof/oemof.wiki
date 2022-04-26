@@ -23,7 +23,7 @@
 
  * Christoph Schmidhamer (Consolinno Energy):. Design of Energsystem Districts with oemof-solph
 
- * Caroline Möller (RLI, Berlin): Modelling with Stakeholders - oemof-based Tool: OpenPlan 
+ * Caroline Möller (RLI, Berlin): Modelling with Stakeholders - the oemof-based open-plan-tool
  
 **15:30 - 16:00** Coffee Break 
 
