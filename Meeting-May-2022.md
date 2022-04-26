@@ -79,7 +79,9 @@
 ***
 
 **16:15 - 16:45** Overview: Open Issues/PRs
+
 **16:45 - 18:15** Parallel Hands-on Session: Issue/PR-Booster
+
 **18:15 - 18:30** Adjusting plan for Friday sessions.
 
 **\~19:00** Dinner
@@ -88,12 +90,12 @@
 
 **9:00 - 13:00** Focus on Dev (open for interested users)
 
-## List of Topics
+ * Open sessions see list below
 
-Please add your session ideas here: 
+## Package report
 
-* Presentation of New Version, New and planned Features
-* **Report from packages** [Please write down if you can prepare and share a short report]
+Please write down if you can prepare and share a short report
+
   * Solph
   * Network @p-snft
   * DHNx @joroeder
@@ -103,6 +105,13 @@ Please add your session ideas here:
   * Feedinlib
   * TesPy
   * Marketlib (new lib)
+
+
+## List of Topics
+
+Please add your session ideas here: 
+
+* Presentation of New Version, New and planned Features
 * Status of the oemof association (@p-snft @c-moeller @joroeder)
 * Speed poster session
 * Stochastic Programming with oemof @smn
