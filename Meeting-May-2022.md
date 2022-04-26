@@ -23,9 +23,9 @@
 
  * Caroline Möller (RLI, Berlin): Modelling with Stakeholders - oemof-based Tool: OpenPlan 
  
-**15:30 - 16:00** Coffee Break 
+**15:30 - 16:00** Pause 
 
-**16:00 - 17:00**  User Presentations II: Optimization and Modelling 
+**16:00 - 17:00**  User Presentations II: „Optimization and Modelling“ 
 
  * Christian Klemm (FH Münster): Model-based run-time and memory optimization for a mixed-used multi-energy system model with high spatial resolution
 
@@ -59,10 +59,10 @@
 
 Donnerstag 19.05
 
-9:00 - 10:30 Plenary session
+**9:00 - 10:30** Plenary session
 
-·	Rerport from the Packages
-·	Organization of break out sessions
+ * Report from the oemof packages (solph, demandlib, feedinlib, windpowerlib, DHNx,  
+ * Organization of break out sessions
 
 11:00-12:00 
 ·	Break-out sessions 1
