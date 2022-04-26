@@ -90,7 +90,7 @@
 
 **9:00 - 13:00** Focus on Dev (open for interested users)
 
- * Open sessions see list below
+ * Open sessions (see list below)
 
 ## Package report
 
