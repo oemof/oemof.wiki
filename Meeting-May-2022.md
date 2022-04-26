@@ -1,11 +1,13 @@
 ## Place, Date, How to get there
 
-* Place: Europa Universität Flensburg, Auf dem Campus 1, Building VIL1 and VIL2 24943 Flensburg
+* Place: Aktivitets Huset Flensburg & Europa Universität Flensburg, Auf dem Campus 1, Building VIL1 and VIL2 24943 Flensburg
 * Date: 18.05-20.05.22   
 
 ## Agenda 
 
 ### Wednesday 18.05
+
+**NOTE: Wednesday meeting will take place at the Aktivitetshuset the City Center Norderstraße 49, 24939 Flensburg.**
 
 **13:30 - 14:15** Welcome, Presentation of Agenda, Orga, short introduction round
 
