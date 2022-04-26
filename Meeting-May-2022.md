@@ -57,7 +57,7 @@
 
 ***
 
-### Donnerstag 19.05
+### Thursday 19.05
 
 **9:00 - 10:30** Plenary session
 
@@ -65,9 +65,13 @@
  * Organization of break out sessions
 
 **11:00 - 12:00** Break-out sessions 1
+
 **12:15 - 13:15** Lunch 
+
 **13:15 - 14:15** Breakout Sessions 2
+
 **14:15 - 15:30** Report from Breakout groups
+
 **15:30 - 15:45** Final Wrap Up
 
 ***
