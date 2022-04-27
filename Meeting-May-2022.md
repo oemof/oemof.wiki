@@ -3,11 +3,13 @@
 * Place: Aktivitets Huset Flensburg & Europa Universität Flensburg, Auf dem Campus 1, Building VIL1 and VIL2 24943 Flensburg
 * Date: 18.05-20.05.22   
 
+Wednesday meeting will take place at the Aktivitetshuset in the city center: Norderstraße 49, 24939 Flensburg.
+Thurday/Friday will take place on the campus of the EUF.
+
+
 ## Agenda 
 
 ### Wednesday 18.05
-
-**NOTE: Wednesday meeting will take place at the Aktivitetshuset in the city center: Norderstraße 49, 24939 Flensburg.**
 
 **13:30 - 14:15** Welcome, Presentation of Agenda, Orga, short introduction round
 
