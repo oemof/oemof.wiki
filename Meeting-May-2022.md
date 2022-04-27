@@ -52,7 +52,7 @@ Thurday/Friday will take place on the campus of the EUF.
 
  * Luisa Cordroch (EUF, Flensburg): Open source building stock model for sufficiency scenarios.  
 
- * Elif Turhan (DLR, Oldenburg): Presentation of planned project using oemof
+ * Elif Turhan (DLR, Oldenburg): Need for rapid results; ideas for speedy optimisation
 
  * Sarah Berendes (RLI Berlin): The SEDOS project and planned developments in oemof.  
 
