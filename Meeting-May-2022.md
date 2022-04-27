@@ -18,8 +18,6 @@ Thurday/Friday will take place on the campus of the EUF.
 
  * Janik Budde (FH Münster): Spreadsheet Energy System Model Generator" (SESMG) - a spreadsheet-based interface to oemof with self-developed complementary functions
 
- * Johannes Kochems (DLR, Stuttgart): The POMMES Model cosmos: pommesdata, pommesdispatch & pommesinvest
-
  * Uwe Krien (Uni Bremen): deflex - spreadsheet based modelling toolbox for energy system optimization
 
  * Johannes Röder (Uni Bremen): DHNx - Concept Development for Designing District Heating using the oemof-DHNx Package 
@@ -36,13 +34,13 @@ Thurday/Friday will take place on the campus of the EUF.
 
  * Antonella Giannitelli (Consolinno Energy): Run-time optimization with oemof solph 
 
- * Cord Kaldemeyer (ANE / ArgeNetz Energy): Deploying oemof apps with Docker and visualizing results with streamlit.io (There will be a detailed hands on session on Thursday)
-
  * Ekaterina Zolotarevskaia (PIK, Postdam) Stochastic Programming for Energy Grids
 
  * Neha Dimri (SPF, Rapperswil) An oemof-solph based optimization framework  for multi-objective analysis and optimization of the synergies between energy needs, decentralized energy production and electricity grid
 
  * Steffen Wehkamp (DLR, Oldenburg): The oemof Marketlib.
+
+ * Johannes Kochems (DLR, Stuttgart): The POMMES Model cosmos: pommesdata, pommesdispatch & pommesinvest
 
 **17:00 17:15** Break 
 
@@ -70,6 +68,8 @@ Thurday/Friday will take place on the campus of the EUF.
  * Organization of break out sessions
 
 **11:00 - 12:00** Break-out sessions 1
+
+ * Input and Hands-on with Dr. Cord Kaldemeyer (ANE / ArgeNetz Energy): Deploying oemof apps with Docker and visualizing results with streamlit.io
 
 **12:15 - 13:15** Lunch 
 
