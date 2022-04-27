@@ -36,7 +36,7 @@ Thurday/Friday will take place on the campus of the EUF.
 
  * Antonella Giannitelli (Consolinno Energy): Run-time optimization with oemof solph 
 
- * Cord Kaldemeyer (ANE / ArgeNetz Energy): 
+ * Cord Kaldemeyer (ANE / ArgeNetz Energy): Deploying oemof apps with Docker and visualizing results with streamlit.io (There will be a detailed hands on session on Thursday)
 
  * Ekaterina Zolotarevskaia (PIK, Postdam) Stochastic Programming for Energy Grids
 
