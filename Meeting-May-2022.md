@@ -4,6 +4,7 @@
 * Date: 18.05-20.05.22   
 
 Wednesday meeting will take place at the Aktivitetshuset in the city center: Norderstraße 49, 24939 Flensburg.
+
 Thurday/Friday will take place on the campus of the EUF.
 
 
