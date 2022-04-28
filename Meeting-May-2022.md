@@ -69,7 +69,7 @@ Thurday/Friday will take place on the campus of the EUF.
 
 **11:00 - 12:00** Break-out sessions 1
 
- * Input and Hands-on with Dr. Cord Kaldemeyer (ANE / ArgeNetz Energy): Deploying oemof apps with Docker and visualizing results with streamlit.io
+ * Input and Hands-on with Cord Kaldemeyer (ARGE Netz / ane.energy): Application development and result visualization with streamlit and docker
 
 **12:15 - 13:15** Lunch 
 
