@@ -126,6 +126,8 @@ Please add your session ideas here:
   * Using Nametuples (tags) in solph models @p-snft
 * Multi objective optimization for a cellular approach with oemof-solph (@Minhki95)
 * Hands on session open-plan-tool (@c-moeller)
+* Hands on / Introduction of using DHNx for district heating network design (@joroeder)
+* Workshop: collecting tools for district energy planning (@joroeder)
 
 ## Open questions
 * Streaming of certain sessions: Who? What? 
