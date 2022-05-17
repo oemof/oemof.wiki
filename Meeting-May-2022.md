@@ -106,6 +106,7 @@ Please write down if you can prepare and share a short report
   * Tabular   
   * Demandlib @uvchik 
   * Feedinlib @uvchik
+  * Windpowerlib @uvchik
   * TesPy @francesco
   * Marketlib (new lib)
 
