@@ -99,14 +99,14 @@ Thurday/Friday will take place on the campus of the EUF.
 
 Please write down if you can prepare and share a short report
 
-  * Solph
+  * Solph @p-snft
   * Network @p-snft
   * DHNx @joroeder
   * Thermal
-  * Tabular 
-  * Demandlib 
-  * Feedinlib
-  * TesPy
+  * Tabular   
+  * Demandlib @uvchik 
+  * Feedinlib @uvchik
+  * TesPy @francesco
   * Marketlib (new lib)
 
 
