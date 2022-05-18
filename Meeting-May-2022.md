@@ -62,6 +62,8 @@ Thurday/Friday will take place on the campus of the EUF.
 
 ### Thursday 19.05
 
+Place *Auf dem Campus 1, 24941, Flensburg, Buildung: HEL Room: 165*
+
 **9:00 - 10:30** Plenary session
 
  * Report from the oemof packages (solph, TESPy, demandlib, feedinlib, windpowerlib, DHNx, thermal, tabular)
@@ -73,6 +75,7 @@ Thurday/Friday will take place on the campus of the EUF.
 
 **12:15 - 13:15** Lunch 
 
+Place: *Auf dem Campus 1, 24941, Building VIL1 and VIL2*
 **13:15 - 14:15** Breakout Sessions 2
 
 **14:15 - 15:30** Report from Breakout groups
