@@ -111,18 +111,16 @@ Please write down if you can prepare and share a short report
   * Marketlib (new lib)
 
 
-## List of Topics
+## List of further Topics
 
 Please add your session ideas here: 
 
-* Presentation of New Version, New and planned Features
 * Status of the oemof association (@p-snft @c-moeller @joroeder)
-* Speed poster session
 * Stochastic Programming with oemof @smn
 * Multi-Period Programming with oemof @jokochems
-* Concept for series of tutorials/ lesson script
+* Concept for series of tutorials / lesson script
 * Data visualisation
-* initial presentation of the new marketlib @busiing
+* Initial presentation of the new marketlib @busiing
 * Hands on sessions (maybe for new users and /or expierenced users)
   * Using Nametuples (tags) in solph models @p-snft
 * Multi objective optimization for a cellular approach with oemof-solph (@Minhki95)
@@ -130,10 +128,3 @@ Please add your session ideas here:
 * Hands on / Introduction of using DHNx for district heating network design (user) (@joroeder)
 * Workshop: collecting tools for district energy planning (user) (@joroeder)
 
-## Open questions
-* Streaming of certain sessions: Who? What? 
-
-## Announcment 
-* 30.03. Invitation mail / News
-    * Request Feedback for session, topic requests etc. unitl 20.04 
-* Reminder 23.04 with preliminary final program
