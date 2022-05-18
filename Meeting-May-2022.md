@@ -38,7 +38,7 @@ Thurday/Friday will take place on the campus of the EUF.
 
  * Neha Dimri (SPF, Rapperswil) An oemof-solph based optimization framework  for multi-objective analysis and optimization of the synergies between energy needs, decentralized energy production and electricity grid
 
- * Steffen Wehkamp (DLR, Oldenburg): The oemof Marketlib.
+ * Steffen Wehkamp (OFFIS, Oldenburg): The oemof Marketlib.
 
  * Johannes Kochems (DLR, Stuttgart): The POMMES Model cosmos: pommesdata, pommesdispatch & pommesinvest
 
