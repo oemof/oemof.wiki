@@ -102,8 +102,8 @@ Please write down if you can prepare and share a short report
   * Solph @p-snft
   * Network @p-snft
   * DHNx @joroeder
-  * Thermal
-  * Tabular   
+  * Thermal @c-moeller
+  * Tabular @srhbrnds
   * Demandlib @uvchik 
   * Feedinlib @uvchik
   * Windpowerlib @uvchik
