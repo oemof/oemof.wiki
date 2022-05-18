@@ -76,6 +76,7 @@ Place *Auf dem Campus 1, 24941, Flensburg, Buildung: HEL Room: 165*
 **12:15 - 13:15** Lunch 
 
 Place: *Auf dem Campus 1, 24941, Building VIL1 and VIL2*
+
 **13:15 - 14:15** Breakout Sessions 2
 
 **14:15 - 15:30** Report from Breakout groups
