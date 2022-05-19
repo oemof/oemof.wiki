@@ -7,6 +7,8 @@ Wednesday meeting will take place at the Aktivitetshuset in the city center: Nor
 
 Thurday/Friday will take place on the campus of the EUF.
 
+Protocol: https://yopad.eu/p/oemof-user-meeting-may-22
+
 
 ## Agenda 
 
