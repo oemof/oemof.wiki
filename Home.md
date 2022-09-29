@@ -7,18 +7,19 @@ The documentation of the oemof-oemof meta package contains many important inform
 
 ### Meetings 
 
-* [[Meeting April 2016]]
-* [[Meeting May 2017]]
-* [[Meeting December 2017]]
-* [[Meeting May 2018]], ([[User Meeting|oemof-user-meeting, May 2018]])
-* [[Meeting November 2018]]
-* [[Meeting May 2019]]
-* [[Meeting December 2019]]
-* [[Meeting May 2020 (online)]]
-* [[Meeting-December-2020-(online)]]
-* [[Meeting May 2021 (online)]]
-* [[Meeting December 2021 (hybrid)]]
-* [[Meeting May 2022]]
+* [[Meeting 2016.04]]
+* [[Meeting 2017.05]]
+* [[Meeting 2017.12]]
+* [[Meeting 2018.05 (dev part)]], ([[user part|Meeting 2018.05 (user part)]])
+* [[Meeting 2018.11]]
+* [[Meeting 2019.05]]
+* [[Meeting 2019.12]]
+* [[Meeting 2020.05 (online)]]
+* [[Meeting 2020.12 (online)]]
+* [[Meeting 2021.05 (online)]]
+* [[Meeting 2021.12 (hybrid)]]
+* [[Meeting 2022.05]]
+* [[Meeting 2022.11]]
 
 ### Guides
 
