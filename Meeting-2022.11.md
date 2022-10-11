@@ -4,5 +4,18 @@
 
 # Agenda
 ## Wednesday November, 09
+
+**13:00 - 18:00** 
+
 ## Thursday November, 10
-## Wednesday November, 11
+
+**09:00 Start Thursday
+
+**13:30 - 14:00** oemof foundation meeting
+
+**18:00** Ende
+
+## Friday November, 11
+
+**09:00 - 12:30** 
+
