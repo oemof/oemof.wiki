@@ -11,7 +11,7 @@
 
 **09:00** Start Thursday
 
-**13:30 - 14:00** oemof foundation meeting
+**13:30 - 14:00** general assembly of the oemof association
 
 **18:00** Ende
 
