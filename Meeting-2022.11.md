@@ -9,7 +9,7 @@
 
 ## Thursday November, 10
 
-**09:00 Start Thursday
+**09:00** Start Thursday
 
 **13:30 - 14:00** oemof foundation meeting
 
