@@ -6,6 +6,7 @@
 
 * Patrik Schönfeldt
 * Johannes Kochems (@jokochems); most likely from Thursday on
+* Johannes Röder (@joroeder)
 
 
 # Agenda
