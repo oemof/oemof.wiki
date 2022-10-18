@@ -5,17 +5,24 @@
 # Agenda
 ## Wednesday November, 09
 
-**13:00 - 18:00** 
+* **13:00** Welcome
+* **14:00** Status of solph v0.5
+* **15:00** Tutored hackathlon
+* **18:00** Leaving for dinner (self-paid)
 
 ## Thursday November, 10
 
-**09:00** Start Thursday
-
-**13:30 - 14:30** general assembly of the oemof association
-
-**18:00** Ende
+* **09:00** Recap of Wednesday
+* **09:30** Tutored hackathlon pt. 2
+* **12:00** Lunch break (self-paid)
+* **13:30** general assembly of the oemof association
+* **15:00** Status of the packages
+* **17:00** Decision making for of solph v0.5
+* **18:00** Leaving for dinner (self-paid)
 
 ## Friday November, 11
 
-**09:00 - 12:30** 
+* **09:00** Recap of Thursday
+* **09:30** Tutored hackathlon pt. 3
+* **11:30** Summary
 
