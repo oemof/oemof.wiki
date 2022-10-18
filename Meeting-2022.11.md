@@ -4,7 +4,7 @@
 
 # List of Participants
 
-* Patrik Schönfeldt
+* Patrik Schönfeldt (@p-snft)
 * Johannes Kochems (@jokochems); most likely from Thursday on
 * Johannes Röder (@joroeder)
 
