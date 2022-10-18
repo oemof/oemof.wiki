@@ -2,6 +2,11 @@
 * Location: Magdeburg
 * GitHub issue: https://github.com/oemof/oemof/issues/100
 
+# List of Participants
+
+* Patrik Schönfeldt
+
+
 # Agenda
 ## Wednesday November, 09
 
