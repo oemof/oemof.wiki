@@ -33,3 +33,6 @@
 * **09:30** Tutored hackathlon pt. 3
 * **11:30** Summary
 
+# Topics
+
+ * Integration of the multi-period feature to solph [oemof/oemof-solph#828](https://github.com/oemof/oemof-solph/pull/828); @jokochems
