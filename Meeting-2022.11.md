@@ -5,6 +5,7 @@
 # List of Participants
 
 * Patrik Schönfeldt
+* Johannes Kochems (@jokochems); most likely from Thursday on
 
 
 # Agenda
