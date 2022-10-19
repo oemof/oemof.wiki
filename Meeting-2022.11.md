@@ -35,5 +35,6 @@
 
 # Topics
  
- * Release v0.5
- * Integration of the multi-period feature to solph [oemof/oemof-solph#828](https://github.com/oemof/oemof-solph/pull/828); @jokochems
+* Release solph v0.5.
+* Integration of the multi-period feature to solph [oemof/oemof-solph#828](https://github.com/oemof/oemof-solph/pull/828); @jokochems
+* The package "oemof" keept breaking solph installations: Make it a meta-package or create tombstone release.
