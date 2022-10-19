@@ -35,7 +35,7 @@
 
 # Topics
  
-* Release solph v0.5.
+* Release solph v0.5 (see https://github.com/oemof/oemof-solph/milestone/25)
 * Create script for teaching solph from examples and tutorials
 * Integration of the multi-period feature to solph [oemof/oemof-solph#828](https://github.com/oemof/oemof-solph/pull/828); @jokochems
 * The package "oemof" keept breaking solph installations: Make it a meta-package or create tombstone release.
