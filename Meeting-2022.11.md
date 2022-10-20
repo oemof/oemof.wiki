@@ -7,7 +7,7 @@
 * Patrik Schönfeldt (@p-snft)
 * Johannes Kochems (@jokochems); most likely from Thursday on
 * Johannes Röder (@joroeder)
-
+* (@Lensum)
 
 # Agenda
 ## Wednesday November, 09
