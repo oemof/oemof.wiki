@@ -8,7 +8,7 @@
 * Johannes Kochems (@jokochems); most likely from Thursday on
 * Johannes Röder (@joroeder)
 * Jann Launer; arriving Wednesday evening, fully there on Thursday
-* (@Lensum)
+* Lennart Schürmann (@Lensum)
 
 # Agenda
 ## Wednesday November, 09
