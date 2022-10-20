@@ -40,3 +40,4 @@
 * Create script for teaching solph from examples and tutorials
 * Integration of the multi-period feature to solph [oemof/oemof-solph#828](https://github.com/oemof/oemof-solph/pull/828); @jokochems
 * The package "oemof" keept breaking solph installations: Make it a meta-package or create tombstone release.
+* Maintenance and developments in oemof.tabular @jnnr
