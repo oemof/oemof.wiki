@@ -11,6 +11,7 @@
 * Lennart Schürmann (@Lensum)
 * Caroline Möller; only on Thursday
 * Pierre-Francois Duc (@Bachibouzouk), cannot travel because of kids, I will edit more later
+* Sarah Berendes (@srhbrnds), arriving on Thursday due to FNE conference
 
 # Agenda
 ## Wednesday November, 09
