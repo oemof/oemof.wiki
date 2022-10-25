@@ -10,6 +10,7 @@
 * Jann Launer; arriving Wednesday evening, fully there on Thursday
 * Lennart Schürmann (@Lensum)
 * Caroline Möller; only on Thursday
+* Pierre-Francois Duc (@Bachibouzouk), cannot travel because of kids, I will edit more later
 
 # Agenda
 ## Wednesday November, 09
