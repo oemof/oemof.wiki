@@ -9,7 +9,7 @@
 * Johannes Röder (@joroeder)
 * Jann Launer; arriving Wednesday evening, fully there on Thursday
 * Lennart Schürmann (@Lensum)
-* Caroline Möller; arriving Thursday morning
+* Caroline Möller; only on Thursday
 
 # Agenda
 ## Wednesday November, 09
