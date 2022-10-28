@@ -1,5 +1,8 @@
 * Date: 09.-11.11.2022
-* Location: Magdeburg
+* Location: Magdeburg, Gustav-Adolf-Straße 15, 39106 Magdeburg, Building No. 29 on page 3 of this plan: [Campusplan+Uni+Magdeburg.pdf](https://www.ovgu.de/unimagdeburg_media/Universit%C3%A4t/Dokumente+und+Formulare/Campusplan+Uni+Magdeburg.pdf)
+  * Wednesday: Raum 018
+  * Thursday: Raum 301
+  * Friday: Raum 301
 * GitHub issue: https://github.com/oemof/oemof/issues/100
 
 # List of Participants
