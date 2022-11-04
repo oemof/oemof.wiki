@@ -16,6 +16,7 @@
 * Uwe Krien; until Thursday evening
 * Pierre-Francois Duc (@Bachibouzouk), cannot travel because of kids, I will edit more later
 * Sarah Berendes (@srhbrnds), arriving on Thursday due to FNE conference
+* Ekaterina Zolotarevskaia (@e-zolotarevskaya), Wednesday-Thursday
 
 # Agenda
 ## Wednesday November, 09
