@@ -10,7 +10,7 @@
 * Patrik Schönfeldt (@p-snft)
 * Johannes Kochems (@jokochems); most likely from Thursday on
 * Johannes Röder (@joroeder)
-* Jann Launer; arriving Wednesday evening, fully there on Thursday
+* Jann Launer; arriving on Thursday morning
 * Lennart Schürmann (@Lensum)
 * Caroline Möller; Thursday-Friday
 * Uwe Krien; until Thursday evening
