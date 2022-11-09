@@ -23,7 +23,7 @@
 ## Wednesday November, 09
 
 * **13:00** Welcome
-* **14:00** Status of solph v0.5
+* **14:00** Status of [solph v0.5](https://github.com/oemof/oemof-solph/milestone/25)
 * **15:00** Tutored hackathlon
 * **18:00** Leaving for dinner (self-paid)
 
