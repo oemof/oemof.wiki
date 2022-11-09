@@ -8,7 +8,7 @@
 # List of Participants
 
 * Patrik Schönfeldt (@p-snft)
-* Johannes Kochems (@jokochems); most likely from Thursday on
+* Johannes Kochems (@jokochems); arriving on Thursday morning
 * Johannes Röder (@joroeder)
 * Jann Launer; arriving on Thursday morning
 * Lennart Schürmann (@Lensum)
@@ -34,7 +34,7 @@
 * **12:00** Lunch break (self-paid)
 * **13:30** general assembly of the oemof association
 * **15:00** Status of the packages
-* **17:00** Decision making for of solph v0.5
+* **17:00** Decision making for oemof.solph v0.5
 * **18:00** Leaving for dinner (self-paid)
 
 ## Friday November, 11
