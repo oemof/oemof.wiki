@@ -33,7 +33,7 @@
 * **09:30** Tutored hackathlon pt. 2
 * **12:00** Lunch break (self-paid)
 * **13:00** Tutored hackathlon pt. 2 (cont.)
-* **15:00** general assembly of the oemof association
+* **14:30** general assembly of the oemof association
 * **16:00** Status of the packages
 * **17:00** Decision making for oemof.solph v0.5
 * **18:00** Leaving for dinner (self-paid)
