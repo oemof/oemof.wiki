@@ -54,12 +54,12 @@
 
 # Decisions/Take-Aways
 
-* next User-Meeting in spring will be hosted by DLR either Stuttgart or Oldenburg (@p-snft @jokochems)
+* next User-Meeting in spring will be hosted by DLR either Stuttgart or Oldenburg (@p-snft @jokochems, agenda/content: @srhbrnds)
 
 ## Meeting Feedback 
 
 **What we liked about the meeting** 
-* productive and well organized meeting; lots of hands-on; steep learning curve for new devs (tests, git workflow); joint reviews; round table was great to clarify questions directly; face-to-face meeting was great
+* productive and well organized meeting; very motivating; lots of hands-on; steep learning curve for new devs (tests, git workflow); joint reviews; round table was great to clarify questions directly; face-to-face meeting was great
 
 **What we can improve**
 * no news before meeting to announce it  & blogposts currently broken - next time again; sense of security with open wifi; participatory organization (rooms + content) quite good, but better arrangements; pick up new devs can be better organized (eg wiki page, or doc for new devs)
