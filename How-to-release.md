@@ -26,7 +26,7 @@ Leave this issue open until the release is done and close it with a comment to i
     - Run Twine to upload all of the archives under dist to TestPyPI (you need to register at TestPyPI first) ```twine upload --repository-url https://test.pypi.org/legacy/ dist/*```
     - Before uploading to PyPI you can now test the uploaded package by installing it from TestPyPI and check if everything works correctly (e.g. run an example): ```pip install --index-url https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple oemof-solph```
 
-* Upload the package as release candidate (rc) to test the correct installation by changing the version number e.g. to v0.0.1rc1 (optional)
+* Upload the package as release candidate (rc) to test the correct installation by changing the version number e.g. to v0.0.1rc1 (optional. See e.g. https://the-hitchhikers-guide-to-packaging.readthedocs.io/en/latest/specification.html#pre-releases for hints on how pre-releases can be organized.)
 * If everything works as expected you can now upload the package version to PyPI: ```twine upload dist/*```
 * Merge the release branch into the dev branch. (--no-ff)
 * Remove the obsolete release branch.
