@@ -20,6 +20,7 @@ The documentation of the oemof-oemof meta package contains many important inform
 * [[Meeting 2021.12 (hybrid)]]
 * [[Meeting 2022.05]]
 * [[Meeting 2022.11]]
+* [[Meeting 2023.05]]
 
 ### Guides
 
