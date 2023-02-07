@@ -3,44 +3,78 @@
 * Place: Stuttgart, Germany; detailed venues and rooms to follow
 * Date: 24.05-26.05.23   
 
-Wednesday meeting will take place at ...
+* Wednesday meeting will take place at Pfaffenwaldring 38-40, 70569 Stuttgart.
 
-Thurday/Friday will take place on ...
+* Thurday/Friday will take place on Curiestraße 4, 70563 Stuttgart.
 
 Protocol: https://yopad.eu/p/oemof-user-meeting-may-23
 
 
 ## Agenda (Draft - Agenda to be announced)
 
-### Wednesday 24.05 (User)
+### Wednesday 24.05 (User focus; plenary only)
 
-Place *tba*
+Place: Pfaffenwaldring 38-40, 70569 Stuttgart
+Plenary Room: DLR Hörsaal
 
-* Begin at around 13:00
-* End at around 18:30
+(optional joint lunch beforehand at around 12:30)
 
-User presentations and poster session
+**14:00 - 14:30** &nbsp; Welcome, presentation of the agenda, introduction round
 
-**\~19:00** Dinner
+**14:30 - 15:40** &nbsp; User presentations 1 & poster teasers
+
+**15:40 - 16:00** &nbsp; Coffee break + poster session 1
+
+**16:00 - 17:10** &nbsp; User presentations 2
+
+**17:10 - 17:30** &nbsp; Coffee break + poster session 2
+
+**17:30 - 18:30** &nbsp; User presentations 3
+
+**\~18:30 - 18:40** &nbsp; Wrap-Up and leaving for dinner
+
+**\~19:00** Dinner (self-paid)
 
 ***
 
 ### Thursday 25.05 (User & Dev)
 
-Place *tba*
+Place: STEP 4 Curiestraße 4, 70563 Stuttgart
+Plenary Room: large meeting room, 3rd Floor
 
-* Begin at around 09:00
-* End at around 18:30
+**09:00 - 10:00** &nbsp; Welcome and report from the packages
 
-**15:00 - 16:00** General assembly of the oemof association
+**10:00 - 12:00** &nbsp; Breakout groups: Parallel sessions 1 (focus: user tutorials)
 
-**\~19:00** Dinner
+**12:00 - 13:00** &nbsp; Lunch (self-paid)
+
+**13:00 - 14:00** &nbsp; Plenary: general assembly of the oemof association
+
+**14:00 - 15:00** &nbsp; oemof strategy meeting
+
+**15:00 - 16:00** &nbsp; Plenary: enabling new devs
+
+**16:00 - 18:00** &nbsp; Breakout groups: Parallel sessions 2 (focus: mixed: user tutorials & dev)
+
+**18:00 - 18:30** &nbsp; Plenary: recap from parallel sessions
+
+**\~18:30 - 18:40** &nbsp; Wrap-Up and leaving for dinner
+
+**\~19:00** Dinner (self-paid)
 
 ***
 
 ### Friday 26.05 (Dev meeting)
 
 **9:00 - 13:00** Focus on Dev (open for interested users)
+
+**09:00 - 10:00** &nbsp; Scanning of open issues + discussion
+
+**10:00 - 12:00** &nbsp; Hackathon: parallel development
+
+**12:00 - 12:30** &nbsp; Wrap Up & Feedback session
+
+(optional joint lunch afterwards at around 12:30)
 
  * Open sessions (see list below)
 
@@ -64,7 +98,9 @@ Please write down if you can prepare and share a short report
 
 Please add your session ideas here: 
 
-* Multi-Period Programming with oemof @jokochems
+Types: user tutorial, dev, presentation, discussion
+
+* Multi-Period Programming with oemof @jokochems (user tutorial)
 * Hands on sessions (maybe for new users and /or expierenced users)
 
 ### Participants
