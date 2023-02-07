@@ -102,5 +102,7 @@ Types: user tutorial, dev, presentation, discussion
 
 * Multi-Period Programming with oemof @jokochems (user tutorial)
 * Hands on sessions (maybe for new users and /or expierenced users)
+* Presentation/Discussion: Modelling of cellular energy systems (@lensum)
 
 ### Participants
+* Lennart Schürmann, Fraunhofer UMSICHT (@lensum)
