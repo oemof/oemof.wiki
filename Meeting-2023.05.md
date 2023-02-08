@@ -1,11 +1,13 @@
 ## Place, Date, How to get there
 
-* Place: Stuttgart, Germany; detailed venues and rooms to follow
+* Place: Stuttgart, Germany; see below for detailed venues and rooms
 * Date: 24.05-26.05.23   
 
 * Wednesday meeting will take place at Pfaffenwaldring 38-40, 70569 Stuttgart.
-
 * Thurday/Friday will take place on Curiestraße 4, 70563 Stuttgart.
+
+
+To register, you can write an email to [meetings@oemof.org](mailto:meetings@oemof.org). Please tell your name and (if applicable) your institution, your GitHub user name, and if you want to present something. Note that meals are self-paid as there is no conference fee.
 
 Protocol: https://yopad.eu/p/oemof-user-meeting-may-23
 
