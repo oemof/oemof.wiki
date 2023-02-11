@@ -108,3 +108,4 @@ Types: user tutorial, dev, presentation, discussion
 
 ### Participants
 * Lennart Schürmann, Fraunhofer UMSICHT (@lensum)
+* Patrik Schönfeldt, DLR (@p-snft)
