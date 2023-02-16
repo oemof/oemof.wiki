@@ -9,7 +9,7 @@ Leave this issue open until the release is done and close it with a comment to i
 ### Day of release
 * Close "forgotten" issues with a recapitulatory comment or set them to a later release if they are still important.
 * Optional: Open a release branch to avoid conflicts with other uses while the release progress.
-* Run examples and tests check the Travis-CI results
+* Run examples and tests, check that all the checks at github actions pass
 * If you have failing test fix them or postpone the release.
 * Check the whatsnew-file and create a new one for the next release in the [whatsnew-folder](../tree/dev/docs/whatsnew).
 * Check if the *latest* documentation looks right at [readthedocs](http://oemof.readthedocs.org).
