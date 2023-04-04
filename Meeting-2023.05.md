@@ -108,5 +108,9 @@ Types: user tutorial, dev, presentation, discussion
 * Flow-centric design (discussion after short presentation of usecase, @p-snft)
 
 ### Participants
-* Lennart Schürmann, Fraunhofer UMSICHT (@lensum)
 * Patrik Schönfeldt, DLR (@p-snft)
+* Lena Rosin, Fraunhofer UMSICHT (@leroum)
+* Pierre Krisam, Fraunhofer UMSICHT (@krpium)
+* Lennart Schürmann, Fraunhofer UMSICHT (@lensum)
+
+
