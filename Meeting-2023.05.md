@@ -7,7 +7,7 @@
 * Thurday/Friday will take place on Curiestraße 4, 70563 Stuttgart.
 
 
-To register, you can write an email to [meetings@oemof.org](mailto:meetings@oemof.org). Please tell your name and (if applicable) your institution, your GitHub user name, and if you want to present something. Note that meals are self-paid as there is no conference fee.
+To register, you can write an email to [meetings@oemof.org](mailto:meetings@oemof.org). Please tell your name and (if applicable) your institution, your nationality, your GitHub user name, and if you want to present something. Note that meals are self-paid as there is no conference fee.
 
 Protocol: https://yopad.eu/p/oemof-user-meeting-may-23
 
@@ -108,6 +108,7 @@ Types: user tutorial, dev, presentation, discussion
 * Flow-centric design (discussion after short presentation of usecase, @p-snft)
 
 ### Participants
+* Johannes Kochems, DLR (@jokochems)
 * Patrik Schönfeldt, DLR (@p-snft)
 * Lena Rosin, Fraunhofer UMSICHT (@leroum)
 * Pierre Krisam, Fraunhofer UMSICHT (@krpium)
