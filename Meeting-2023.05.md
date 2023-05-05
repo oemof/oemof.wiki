@@ -11,13 +11,12 @@ To register, you can write an email to [meetings@oemof.org](mailto:meetings@oemo
 
 Protocol: https://yopad.eu/p/oemof-user-meeting-may-23
 
-
-## Agenda (Draft - Agenda to be announced)
+## Agenda (Final Agenda to be announced)
 
 ### Wednesday 24.05 (User focus; plenary only)
 
-Place: Pfaffenwaldring 38-40, 70569 Stuttgart
-Plenary Room: DLR Hörsaal
+**Place: Pfaffenwaldring 38-40, 70569 Stuttgart**
+**Plenary Room: DLR Hörsaal**
 
 (optional joint lunch beforehand at around 12:30)
 
@@ -42,7 +41,7 @@ Plenary Room: DLR Hörsaal
 ### Thursday 25.05 (User & Dev)
 
 Place: STEP 4 Curiestraße 4, 70563 Stuttgart
-Plenary Room: large meeting room, 3rd Floor
+Plenary Room: large meeting room "Sol/Ventus", 3rd Floor
 
 **09:00 - 10:00** &nbsp; Welcome and report from the packages
 
@@ -67,6 +66,9 @@ Plenary Room: large meeting room, 3rd Floor
 ***
 
 ### Friday 26.05 (Dev meeting)
+
+Place: STEP 4 Curiestraße 4, 70563 Stuttgart
+Plenary Room: large meeting room "Sol/Ventus", 3rd Floor
 
 **9:00 - 13:00** Focus on Dev (open for interested users)
 
