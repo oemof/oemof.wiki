@@ -110,6 +110,8 @@ Types: user tutorial, dev, presentation, discussion
 * Flow-centric design (discussion after short presentation of usecase, @p-snft)
 
 ### Participants
+(Incomplete list, please register using email.)
+
 * Johannes Kochems, DLR (@jokochems)
 * Patrik Schönfeldt, DLR (@p-snft)
 * Lena Rosin, Fraunhofer UMSICHT (@leroum)
