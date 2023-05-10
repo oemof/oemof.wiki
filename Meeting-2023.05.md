@@ -4,14 +4,17 @@
 * Date: 24.05-26.05.23   
 
 * Wednesday meeting will take place at Pfaffenwaldring 38-40, 70569 Stuttgart.
-* Thurday/Friday will take place on Curiestraße 4, 70563 Stuttgart.
+* Thurday/Friday will take place at Curiestraße 4, 70563 Stuttgart.
 
 
-To register, you can write an email to [meetings@oemof.org](mailto:meetings@oemof.org). Please tell your name and (if applicable) your institution, your nationality, your GitHub user name, and if you want to present something. Note that meals are self-paid as there is no conference fee.
+To register, you can write an email to [meetings@oemof.org](mailto:meetings@oemof.org). Please tell your name and (if applicable) your institution, your nationality, your GitHub user name, and if you want to present something. 
+
+* **Deadline for registrations: May, 14th 2023**
+* *Note that meals are self-paid as there is no conference fee.*
 
 Protocol: https://yopad.eu/p/oemof-user-meeting-may-23
 
-## Agenda (Final Agenda to be announced)
+## Agenda
 
 ### Wednesday 24.05 (User focus; plenary only)
 
@@ -24,13 +27,24 @@ Protocol: https://yopad.eu/p/oemof-user-meeting-may-23
 
 **14:30 - 15:40** &nbsp; User presentations 1 & poster teasers
 
+* Rohith Bala Krishnan, Hochschule Nordhausen: "What we have done with oemof-solph at HS Nordhausen"
+* Jacob Fengler, Green Wind Innovation: "Analysing renewable energy usage and waste heat of an electrolyser with oemof"
+* Poster teasers: 2-3 min each
+
 **15:40 - 16:00** &nbsp; Coffee break + poster session 1
 
 **16:00 - 17:10** &nbsp; User presentations 2
 
+* Fuqiang Zhuang, SPIE Industrie: "Off-grid with solar prediction"
+* Lennart Schürmann, Fraunhofer UMSICHT: "An approach to cellular modelling with oemof-solph"
+* Heidi Hottenroth, Hochschule Pforzheim: “Multi-Objective Investment Optimization of Energy Systems Considering Life-cycle Environmental Impacts”
+
 **17:10 - 17:30** &nbsp; Coffee break + poster session 2
 
 **17:30 - 18:30** &nbsp; User presentations 3
+
+* Johannes Kochems, DLR / TU Berlin: "pommesdata & pommesinvest. Data processing and multi-period investment optimization modelling using oemof-solph"
+* Matteo Catania, Politecnico di Milano, "Experiences using the oemof.solph multi-period feature"
 
 **\~18:30 - 18:40** &nbsp; Wrap-Up and leaving for dinner
 
@@ -97,15 +111,15 @@ Plenary Room: large meeting room "Sol/Ventus", 3rd Floor
 
 Please write down if you can prepare and share a short report
 
-  * Solph 
-  * Network 
-  * DHNx 
-  * Thermal 
-  * Tabular 
-  * Demandlib 
-  * Feedinlib 
-  * Windpowerlib 
-  * TesPy 
+  * Solph (@p-snft or @jokochems)
+  * Network (@p-snft)
+  * DHNx (?)
+  * Thermal (?)
+  * Tabular (?)
+  * Demandlib (?)
+  * Feedinlib (?)
+  * Windpowerlib (?)
+  * TesPy (@fwitte remote?)
   * Marketlib (new lib)
 
 
@@ -116,17 +130,28 @@ Please add your session ideas here:
 Types: user tutorial, dev, presentation, discussion
 
 * Multi-Period Programming with oemof @jokochems (user tutorial)
-* Hands on sessions (maybe for new users and /or expierenced users)
 * Presentation/Discussion: Modelling of cellular energy systems (@lensum)
 * Flow-centric design (discussion after short presentation of usecase, @p-snft)
+* Hands on sessions (maybe for new users and /or expierenced users)
 
 ### Participants
-(Incomplete list, please register using email.)
+(Incomplete list, please register using email. Feel free to add your name if you have registered.)
 
-* Johannes Kochems, DLR (@jokochems)
+* Johannes Kochems, DLR / TU Berlin (@jokochems)
 * Patrik Schönfeldt, DLR (@p-snft)
 * Lena Rosin, Fraunhofer UMSICHT (@leroum)
 * Pierre Krisam, Fraunhofer UMSICHT (@krpium)
 * Lennart Schürmann, Fraunhofer UMSICHT (@lensum)
+* Max Brahms, HTW Berlin (@Hempel-x)
+* Heidi Hottenroth, Hochschule Pforzheim (@hehott)
+* Matteo Catania, Politecnico di Milano (@catania-matteo)
+* Diana Maldonado, DLR (@juncienf)
+* Funquiang Zhuang, SPIE Industrie (@FUFUzzzzz)
+* Rohith Bala Krishnan, Hochschule Nordhausen
+* Theresa Reinhardt, Hochschule Nordhausen
+* Maximilien Hillen, DLR
+* Carlos Munoz Robinson, DLR
+* Jacob Fengler, Green Wind Innovation
+* Etienne Ott, siz energieplus
 
 
