@@ -153,5 +153,7 @@ Types: user tutorial, dev, presentation, discussion
 * Carlos Munoz Robinson, DLR
 * Jacob Fengler, Green Wind Innovation
 * Etienne Ott, siz energieplus
+* Christoph Schmidhamer, Consolinno Energy GmbH
+* Antonella Giannitelli, Consolinno Energy GmbH
 
 
