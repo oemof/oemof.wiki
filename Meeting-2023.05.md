@@ -34,20 +34,28 @@ Protocol: https://yopad.eu/p/oemof-user-meeting-may-23
 
 **\~18:30 - 18:40** &nbsp; Wrap-Up and leaving for dinner
 
-**\~19:00** Dinner (self-paid)
+**\~19:15** Dinner (self-paid)
+
+Dinner venue: Wirtshaus Lautenschlager, 
+Lautenschlagerstraße 24, 70173 Stuttgart,<br>Website: https://www.wirtshaus-lautenschlager.de/
+
 
 ***
 
 ### Thursday 25.05 (User & Dev)
 
-Place: STEP 4 Curiestraße 4, 70563 Stuttgart
-Plenary Room: large meeting room "Sol/Ventus", 3rd Floor
+**Place: STEP 4 Curiestraße 4, 70563 Stuttgart**
+
+* Plenary Room: large meeting room "Sol/Ventus", 3rd Floor
+* Breakout Groups: smaller meeting rooms / offices, mostly 2nd Floor
 
 **09:00 - 10:00** &nbsp; Welcome and report from the packages
 
 **10:00 - 12:00** &nbsp; Breakout groups: Parallel sessions 1 (focus: user tutorials)
 
 **12:00 - 13:00** &nbsp; Lunch (self-paid)
+
+Lunch venue: Timeout, Wankelstraße 12, 70563 Stuttgart,<br>Website: https://timeout.center/
 
 **13:00 - 14:00** &nbsp; Plenary: general assembly of the oemof association
 
@@ -61,7 +69,10 @@ Plenary Room: large meeting room "Sol/Ventus", 3rd Floor
 
 **\~18:30 - 18:40** &nbsp; Wrap-Up and leaving for dinner
 
-**\~19:00** Dinner (self-paid)
+**\~19:15** Dinner (self-paid)
+
+Dinner venue: Brauhaus Schönbuch, 
+Bolzstraße 10, 70173 Stuttgart,<br>Website: https://www.brauhaus-schoenbuch.de/stuttgart
 
 ***
 
