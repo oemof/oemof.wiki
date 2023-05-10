@@ -28,14 +28,13 @@ Protocol: https://yopad.eu/p/oemof-user-meeting-may-23
 **14:30 - 15:40** &nbsp; User presentations 1 & poster teasers
 
 * Rohith Bala Krishnan, Hochschule Nordhausen: "What we have done with oemof-solph at HS Nordhausen"
-* Jacob Fengler, Green Wind Innovation: "Analysing renewable energy usage and waste heat of an electrolyser with oemof"
+* Fuqiang Zhuang, SPIE Industrie: "Off-grid with solar prediction"
 * Poster teasers: 2-3 min each
 
 **15:40 - 16:00** &nbsp; Coffee break + poster session 1
 
 **16:00 - 17:10** &nbsp; User presentations 2
 
-* Fuqiang Zhuang, SPIE Industrie: "Off-grid with solar prediction"
 * Lennart Schürmann, Fraunhofer UMSICHT: "An approach to cellular modelling with oemof-solph"
 * Heidi Hottenroth, Hochschule Pforzheim: “Multi-Objective Investment Optimization of Energy Systems Considering Life-cycle Environmental Impacts”
 
