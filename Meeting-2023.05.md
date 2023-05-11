@@ -129,9 +129,14 @@ Please add your session ideas here:
 Types: user tutorial, dev, presentation, discussion
 
 * Multi-Period Programming with oemof @jokochems (user tutorial)
+* Elaborated modelling of heat pumps in solph @p-snft (user tutorial)
 * Presentation/Discussion: Modelling of cellular energy systems (@lensum)
-* Flow-centric design (discussion after short presentation of usecase, @p-snft)
+* Flow-centric design (discussion after short presentation of use case, @p-snft)
 * Hands on sessions (maybe for new users and /or expierenced users)
+* Discussion of short topics:
+  * Units in oemof.thermal (documentation says MW but we mostly focus on single buildings)
+
+
 
 ### Participants
 (Incomplete list, please register using email. Feel free to add your name if you have registered.)
