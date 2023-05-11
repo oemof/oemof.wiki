@@ -28,15 +28,18 @@ Protocol: https://yopad.eu/p/oemof-user-meeting-may-23
 **14:30 - 15:40** &nbsp; User presentations 1 & poster teasers
 
 * Rohith Bala Krishnan, Hochschule Nordhausen: "What we have done with oemof-solph at HS Nordhausen"
-* Fuqiang Zhuang, SPIE Industrie: "Off-grid with solar prediction"
-* Poster teasers: 2-3 min each
+* Heidi Hottenroth, Hochschule Pforzheim: “Multi-Objective Investment Optimization of Energy Systems Considering Life-cycle Environmental Impacts”
+* Julian Fleischmann, RLI: "OWEFE - open modeling framework for integrated water, energy, food, and environment systems"
+* Poster teasers: 2 min each
 
 **15:40 - 16:00** &nbsp; Coffee break + poster session 1
 
 **16:00 - 17:10** &nbsp; User presentations 2
 
 * Lennart Schürmann, Fraunhofer UMSICHT: "An approach to cellular modelling with oemof-solph"
-* Heidi Hottenroth, Hochschule Pforzheim: “Multi-Objective Investment Optimization of Energy Systems Considering Life-cycle Environmental Impacts”
+* Fuqiang Zhuang, SPIE Industrie: "Off-grid with solar prediction"
+* Carlos Munoz Robinson, DLR: "Using TESPy and oemof.solph: TESPy part"
+* Nachiket, Gaikwad, DLR: "Using TESPy and oemof.solph: oemof.solph part"
 
 **17:10 - 17:30** &nbsp; Coffee break + poster session 2
 
@@ -62,9 +65,17 @@ Lautenschlagerstraße 24, 70173 Stuttgart,<br>Website: https://www.wirtshaus-lau
 * Plenary Room: large meeting room "Sol/Ventus", 3rd Floor
 * Breakout Groups: smaller meeting rooms / offices, mostly 2nd Floor
 
-**09:00 - 10:00** &nbsp; Welcome and report from the packages
+**09:00 - 09:45** &nbsp; Welcome and report from the packages
 
-**10:00 - 12:00** &nbsp; Breakout groups: Parallel sessions 1 (focus: user tutorials)
+**09:45 - 10:15** Remote contributions
+
+* Marie Gering, RLI: "Facades in oemof"
+* TBA
+
+**10:15 - 12:00** &nbsp; Breakout groups: Parallel sessions 1 (focus: user tutorials)
+
+* Tutorial 1: Elaborated modelling of heat pumps in solph @p-snft
+* Tutorial 2: Multi-Period Programming with oemof.solph @jokochems
 
 **12:00 - 13:00** &nbsp; Lunch (self-paid)
 
@@ -76,7 +87,17 @@ Lunch venue: Timeout, Wankelstraße 12, 70563 Stuttgart,<br>Website: https://tim
 
 **15:00 - 16:00** &nbsp; Plenary: enabling new devs
 
+* Brief intro
+  * Forking & cloning oemof.solph
+  * Installing the dev version and necessary dependencies
+  * Overview on contribution guidelines
+* Individual troubleshooting
+* Collection of feeback: What do you miss in the docs?
+
 **16:00 - 18:00** &nbsp; Breakout groups: Parallel sessions 2 (focus: mixed: user tutorials & dev)
+
+* Presentation/Discussion: Modelling of cellular energy systems (@lensum)
+* Transition to dev part: Open sessions (see list below)
 
 **18:00 - 18:30** &nbsp; Plenary: recap from parallel sessions
 
@@ -104,13 +125,13 @@ Plenary Room: large meeting room "Sol/Ventus", 3rd Floor
 
 (optional joint lunch afterwards at around 12:30)
 
- * Open sessions (see list below)
+* Open sessions (see list below)
 
 ## Package report
 
 Please write down if you can prepare and share a short report
 
-  * Solph (@p-snft or @jokochems)
+  * Solph (@p-snft and @jokochems)
   * Network (@p-snft)
   * DHNx (?)
   * Thermal (?)
@@ -118,7 +139,7 @@ Please write down if you can prepare and share a short report
   * Demandlib (?)
   * Feedinlib (?)
   * Windpowerlib (?)
-  * TesPy (@fwitte remote?)
+  * TesPy (input prepared by @fwitte)
   * Marketlib (new lib)
 
 
@@ -128,7 +149,7 @@ Please add your session ideas here:
 
 Types: user tutorial, dev, presentation, discussion
 
-* Multi-Period Programming with oemof @jokochems (user tutorial)
+* Multi-Period Programming with oemof.solph @jokochems (user tutorial)
 * Elaborated modelling of heat pumps in solph @p-snft (user tutorial)
 * Presentation/Discussion: Modelling of cellular energy systems (@lensum)
 * Hands on sessions (maybe for new users and /or expierenced users)
@@ -136,7 +157,6 @@ Types: user tutorial, dev, presentation, discussion
   * Units in oemof.thermal (documentation says MW but we mostly focus on single buildings, @p-snft)
   * Add flows between two existing Nodes (discussion after short presentation of use case, @p-snft)
   * Investment API (https://github.com/oemof/oemof-solph/pull/917)
-
 
 
 ### Participants
@@ -161,4 +181,5 @@ Types: user tutorial, dev, presentation, discussion
 * Christoph Schmidhamer, Consolinno Energy GmbH
 * Antonella Giannitelli, Consolinno Energy GmbH
 
-
+Remote:
+* Marie-Claire Gering, RLI (@MaGering)
