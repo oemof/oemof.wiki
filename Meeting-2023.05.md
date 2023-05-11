@@ -135,6 +135,7 @@ Types: user tutorial, dev, presentation, discussion
 * Discussion of short topics:
   * Units in oemof.thermal (documentation says MW but we mostly focus on single buildings, @p-snft)
   * Add flows between two existing Nodes (discussion after short presentation of use case, @p-snft)
+  * Investment API (https://github.com/oemof/oemof-solph/pull/917)
 
 
 
