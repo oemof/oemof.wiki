@@ -131,10 +131,10 @@ Types: user tutorial, dev, presentation, discussion
 * Multi-Period Programming with oemof @jokochems (user tutorial)
 * Elaborated modelling of heat pumps in solph @p-snft (user tutorial)
 * Presentation/Discussion: Modelling of cellular energy systems (@lensum)
-* Flow-centric design (discussion after short presentation of use case, @p-snft)
 * Hands on sessions (maybe for new users and /or expierenced users)
 * Discussion of short topics:
-  * Units in oemof.thermal (documentation says MW but we mostly focus on single buildings)
+  * Units in oemof.thermal (documentation says MW but we mostly focus on single buildings, @p-snft)
+  * Add flows between two existing Nodes (discussion after short presentation of use case, @p-snft)
 
 
 
