@@ -38,8 +38,8 @@ Protocol: https://yopad.eu/p/oemof-user-meeting-may-23
 
 * Lennart Schürmann, Fraunhofer UMSICHT: "An approach to cellular modelling with oemof-solph"
 * Fuqiang Zhuang, SPIE Industrie: "Off-grid with solar prediction"
-* Carlos Munoz Robinson, DLR: "Using TESPy and oemof.solph: TESPy part"
-* Nachiket, Gaikwad, DLR: "Using TESPy and oemof.solph: oemof.solph part"
+* Carlos Munoz Robinson, DLR: "Using TESPy and oemof.solph: oemof.solph part"
+* Nachiket, Gaikwad, DLR: "Using TESPy and oemof.solph: TESPy part"
 
 **17:10 - 17:30** &nbsp; Coffee break + poster session 2
 
