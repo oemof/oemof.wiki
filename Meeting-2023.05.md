@@ -9,10 +9,12 @@
 
 To register, you can write an email to [meetings@oemof.org](mailto:meetings@oemof.org). Please tell your name and (if applicable) your institution, your nationality, your GitHub user name, and if you want to present something. 
 
-* **Deadline for registrations: May, 14th 2023**
+* **Deadline for registrations has passed.**
 * *Note that meals are self-paid as there is no conference fee.*
 
 Protocol: https://yopad.eu/p/oemof-user-meeting-may-23
+
+Online participation for registered users only.
 
 ## Agenda
 
@@ -65,27 +67,27 @@ Lautenschlagerstraße 24, 70173 Stuttgart,<br>Website: https://www.wirtshaus-lau
 * Plenary Room: large meeting room "Sol/Ventus", 3rd Floor
 * Breakout Groups: smaller meeting rooms / offices, mostly 2nd Floor
 
-**09:00 - 09:45** &nbsp; Welcome and report from the packages
+**09:00 - 09:45** &nbsp; Welcome and report from the packages (remote participants: Plenary)
 
-**09:45 - 10:15** Remote contributions
+**09:45 - 10:15** Remote contributions (remote participants: Plenary)
 
 * Marie Gering, RLI: "Facades in oemof"
 * TBA
 
 **10:15 - 12:00** &nbsp; Breakout groups: Parallel sessions 1 (focus: user tutorials)
 
-* Tutorial 1: Elaborated modelling of heat pumps in solph @p-snft
-* Tutorial 2: Multi-Period Programming with oemof.solph @jokochems
+* Tutorial 1: Elaborated modelling of heat pumps in solph @p-snft (remote participants: BREAKOUT 1)
+* Tutorial 2: Multi-Period Programming with oemof.solph @jokochems (remote participants: BREAKOUT 2)
 
 **12:00 - 13:00** &nbsp; Lunch (self-paid)
 
 Lunch venue: Timeout, Wankelstraße 12, 70563 Stuttgart,<br>Website: https://timeout.center/
 
-**13:00 - 14:00** &nbsp; Plenary: general assembly of the oemof association
+**13:00 - 14:00** &nbsp; Plenary: general assembly of the oemof association (remote participants: Plenary)
 
-**14:00 - 15:00** &nbsp; oemof strategy meeting
+**14:00 - 15:00** &nbsp; oemof strategy meeting (remote participants: Plenary)
 
-**15:00 - 16:00** &nbsp; Plenary: enabling new devs
+**15:00 - 16:00** &nbsp; Plenary: enabling new devs (remote participants: Plenary)
 
 * Brief intro
   * Forking & cloning oemof.solph
