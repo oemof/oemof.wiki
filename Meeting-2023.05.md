@@ -77,7 +77,7 @@ Lautenschlagerstraße 24, 70173 Stuttgart,<br>Website: https://www.wirtshaus-lau
 **10:15 - 12:00** &nbsp; Breakout groups: Parallel sessions 1 (focus: user tutorials)
 
 * Tutorial 1: Elaborated modelling of heat pumps in solph @p-snft (remote participants: BREAKOUT 1)
-* Tutorial 2: Multi-Period Programming with oemof.solph @jokochems (remote participants: BREAKOUT 2)
+* Tutorial 2: Multi-Period Programming with oemof.solph @jokochems (remote participants: BREAKOUT 2) [instructions](https://github.com/jokochems/multiperiod_tutorial)
 
 **12:00 - 13:00** &nbsp; Lunch (self-paid)
 
