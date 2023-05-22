@@ -167,7 +167,6 @@ Types: user tutorial, dev, presentation, discussion
 
 * Johannes Kochems, DLR / TU Berlin (@jokochems)
 * Patrik Schönfeldt, DLR (@p-snft)
-* Lena Rosin, Fraunhofer UMSICHT (@leroum)
 * Pierre Krisam, Fraunhofer UMSICHT (@krpium)
 * Lennart Schürmann, Fraunhofer UMSICHT (@lensum)
 * Max Brahms, HTW Berlin (@Hempel-x)
