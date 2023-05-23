@@ -49,7 +49,7 @@ Online participation for registered users only.
 
 * Uwe Krien, Fraunhofer IFAM: "Combination of DHNx (with solph) and pandapipes to design heating networks"
 * Johannes Kochems, DLR / TU Berlin: "pommesdata & pommesinvest. Data processing and multi-period investment optimization modelling using oemof-solph"
-* Matteo Catania, Politecnico di Milano, "Experiences using the oemof.solph multi-period feature"
+* Matteo Catania, Politecnico di Milano, "Experiences in Oemof multi-period and snapshot analyses"
 
 **\~18:30 - 18:40** &nbsp; Wrap-Up and leaving for dinner
 
