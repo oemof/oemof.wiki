@@ -29,7 +29,7 @@ Online participation for registered users only.
 
 **14:30 - 15:40** &nbsp; User presentations 1 & poster teasers
 
-* Rohith Bala Krishnan, Hochschule Nordhausen: "What we have done with oemof-solph at HS Nordhausen"
+* Rohith Bala Krishnan, Hochschule Nordhausen: "Projects with oemof-solph at HS Nordhausen"
 * Heidi Hottenroth, Hochschule Pforzheim: “Multi-Objective Investment Optimization of Energy Systems Considering Life-cycle Environmental Impacts”
 * Julian Fleischmann, RLI: "OWEFE - open modeling framework for integrated water, energy, food, and environment systems"
 * Poster teasers: 2 min each
