@@ -33,6 +33,10 @@ Online participation for registered users only.
 * Heidi Hottenroth, Hochschule Pforzheim: “Multi-Objective Investment Optimization of Energy Systems Considering Life-cycle Environmental Impacts”
 * Julian Fleischmann, RLI: "OWEFE - open modeling framework for integrated water, energy, food, and environment systems"
 * Poster teasers: 2 min each
+  * Nachiket, Gaikwad, DLR: "Transition from high to low temperature district heating"
+  * Max Hillen, DLR: "Integration of a 5RC thermal building model from ISO 13790 with an interface to the tabula building data bank"
+  * Johannes Kochems, DLR / TU Berlin: "Modelling aspects of pommesdata and pommesinvest"
+  * ...
 
 **15:40 - 16:00** &nbsp; Coffee break + poster session 1
 
@@ -41,7 +45,6 @@ Online participation for registered users only.
 * Lennart Schürmann, Fraunhofer UMSICHT: "An approach to cellular modelling with oemof-solph"
 * Fuqiang Zhuang, SPIE Industrie: "Off-grid with solar prediction"
 * Carlos Munoz, DLR: "Development paths for decentralized energy systems in the residential sector"
-* Nachiket, Gaikwad, DLR: "Transition from high to low temperature district heating" (poster teaser)
 
 **17:10 - 17:30** &nbsp; Coffee break + poster session 2
 
