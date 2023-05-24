@@ -40,8 +40,8 @@ Online participation for registered users only.
 
 * Lennart Schürmann, Fraunhofer UMSICHT: "An approach to cellular modelling with oemof-solph"
 * Fuqiang Zhuang, SPIE Industrie: "Off-grid with solar prediction"
-* Carlos Munoz, DLR: "Using TESPy and oemof.solph: oemof.solph part"
-* Nachiket, Gaikwad, DLR: "Using TESPy and oemof.solph: TESPy part"
+* Carlos Munoz, DLR: "Development paths for decentralized energy systems in the residential sector"
+* Nachiket, Gaikwad, DLR: "Transition from high to low temperature district heating" (poster teaser)
 
 **17:10 - 17:30** &nbsp; Coffee break + poster session 2
 
