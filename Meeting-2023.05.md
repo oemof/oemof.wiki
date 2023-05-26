@@ -186,6 +186,3 @@ Types: user tutorial, dev, presentation, discussion
 * Christoph Schmidhamer, Consolinno Energy GmbH
 * Antonella Giannitelli, Consolinno Energy GmbH
 * Elif Turhan, DLR
-
-Remote:
-* Marie-Claire Gering, RLI (@MaGering)
