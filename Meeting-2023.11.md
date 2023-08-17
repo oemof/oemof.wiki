@@ -23,7 +23,7 @@ Please write your name in the paranthesis if you can prepare and share a short r
 - demandlib (?)
 - feedinlib (?)
 - windpowerlib (?)
-- TesPy (?)
+- TESPy (@fwitte)
 - marketlib (?)
 
 ## List of further topics
