@@ -5,7 +5,7 @@ The documentation of the oemof-oemof meta package contains many important inform
 [oemof meta-documentation](https://oemof.readthedocs.io/en/latest/)
 
 
-### Planned Future Meetings 
+### Planned Meetings 
 
 * [[Meeting 2024.02]]
 * [[Meeting 2023.11]]
