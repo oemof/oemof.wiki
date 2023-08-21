@@ -14,7 +14,7 @@ To register, you can write an email to [meetings@oemof.org](mailto:meetings@oemo
 ## Wednesday November, 09
 
 * **13:00** Welcome
-* **14:00** Build test systems of the oemof packages
+* **14:00** Build and test systems (of the oemof packages)
 * **15:00** Tutored hackathlon
 * **17:00** Issue auction
 * **18:00** Leaving for dinner (self-paid)
