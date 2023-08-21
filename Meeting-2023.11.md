@@ -28,7 +28,11 @@ Please write your name in the paranthesis if you can prepare and share a short r
 
 ## List of further topics
 
-Please add topics below:
+### user focus
+
+### dev focus
+
+- Upgrade/update all build and test systems of the oemof packages
 
 ## Participants
 - Lennart Schprmann, Fraunhofer UMSICHT (@lensum)
