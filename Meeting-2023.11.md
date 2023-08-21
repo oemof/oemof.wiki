@@ -28,10 +28,6 @@ Please write your name in the paranthesis if you can prepare and share a short r
 
 ## List of further topics
 
-### user focus
-
-### dev focus
-
 - Upgrade/update all build and test systems of the oemof packages
 
 ## Participants
