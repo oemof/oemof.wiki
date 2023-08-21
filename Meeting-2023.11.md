@@ -11,7 +11,9 @@ To register, you can write an email to [meetings@oemof.org](mailto:meetings@oemo
 
 tbd.
 
-## Package report
+## Suggested topics
+
+### Package report
 
 Please write your name in the paranthesis if you can prepare and share a short report
 
@@ -26,9 +28,11 @@ Please write your name in the paranthesis if you can prepare and share a short r
 - TESPy (@fwitte)
 - marketlib (?)
 
-## List of further topics
+### List of further topics
 
 - Upgrade/update all build and test systems of the oemof packages
+- Advancement of the multi-period feature
+- custom_attributes in oemof.network
 
 ## Participants
 - Lennart Schprmann, Fraunhofer UMSICHT (@lensum)
