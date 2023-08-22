@@ -56,6 +56,7 @@ Please write your name in the paranthesis if you can prepare and share a short r
 - Upgrade/update all build and test systems of the oemof packages
 - Advancement of the multi-period feature
 - custom_attributes in oemof.network
+- Align documentation layout/style of all oemof packages
 
 # Participants
 - Lennart Schprmann, Fraunhofer UMSICHT (@lensum)
