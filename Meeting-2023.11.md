@@ -11,7 +11,7 @@ To register, you can write an email to [meetings@oemof.org](mailto:meetings@oemo
 
 (The current agenda lists a lot of "tutored hackathlon", just meaning that we will have hands-on sessions where we can help each other.)
 
-## Wednesday November, 09
+## Wednesday November, 22
 
 * **13:00** Welcome
 * **14:00** Build and test systems (of the oemof packages)
@@ -19,7 +19,7 @@ To register, you can write an email to [meetings@oemof.org](mailto:meetings@oemo
 * **17:00** Issue auction
 * **18:00** Leaving for dinner (self-paid)
 
-## Thursday November, 10
+## Thursday November, 23
 
 * **09:00** Recap of Wednesday
 * **09:30** Tutored hackathlon pt. 2
@@ -28,7 +28,7 @@ To register, you can write an email to [meetings@oemof.org](mailto:meetings@oemo
 * **16:00** Status of the packages
 * **18:00** Leaving for dinner (self-paid)
 
-## Friday November, 11
+## Friday November, 24
 
 * **09:00** Recap of Thursday
 * **09:30** Tutored hackathlon pt. 3
