@@ -15,7 +15,7 @@ To register, you can write an email to [meetings@oemof.org](mailto:meetings@oemo
 
 * **13:00** Welcome
 * **14:00** Build and test systems (of the oemof packages)
-* **15:00** Tutored hackathlon
+* **15:00** Tutored hackathon
 * **17:00** Issue auction
 * **18:00** Leaving for dinner (self-paid)
 
@@ -24,14 +24,14 @@ To register, you can write an email to [meetings@oemof.org](mailto:meetings@oemo
 * **09:00** Recap of Wednesday
 * **09:30** Tutored hackathlon pt. 2
 * **12:00** Lunch break (self-paid)
-* **13:00** Tutored hackathlon pt. 2 (cont.)
+* **13:00** Tutored hackathon pt. 2 (cont.)
 * **16:00** Status of the packages
 * **18:00** Leaving for dinner (self-paid)
 
 ## Friday, 24th of November
 
 * **09:00** Recap of Thursday
-* **09:30** Tutored hackathlon pt. 3
+* **09:30** Tutored hackathon pt. 3
 * **11:30** Summary
 
 # Suggested topics
@@ -59,4 +59,4 @@ Please write your name in the paranthesis if you can prepare and share a short r
 - Align documentation layout/style of all oemof packages
 
 # Participants
-- Lennart Schprmann, Fraunhofer UMSICHT (@lensum)
+- Lennart Schürmann, Fraunhofer UMSICHT (@lensum)
