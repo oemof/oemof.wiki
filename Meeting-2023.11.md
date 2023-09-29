@@ -41,7 +41,7 @@ To register, you can write an email to [meetings@oemof.org](mailto:meetings@oemo
 Please write your name in the paranthesis if you can prepare and share a short report
 
 - solph (?)
-- network (?)
+- network (@p-snft)
 - DHNx (?)
 - thermal (?)
 - tabular (?)
@@ -51,12 +51,20 @@ Please write your name in the paranthesis if you can prepare and share a short r
 - TESPy (@fwitte)
 - marketlib (?)
 
-## List of further topics
+
+## Suggested topics for deeper discussion
 
 - Upgrade/update all build and test systems of the oemof packages
-- Advancement of the multi-period feature
-- custom_attributes in oemof.network
+  - Switch to pyproject.toml?
+- Solph
+  - Advancement of the multi-period feature
+- oemof.network
+  - Implementation of [custom_attributes](https://github.com/oemof/oemof-network/issues/22) and possible explicit arguments [cell_list](https://github.com/oemof/oemof-network/pull/18), [position](https://github.com/oemof/oemof-network/pull/19)
+  - Remove possiby unused code ([sub-classes to Node](https://github.com/oemof/oemof-network/issues/29), [Blinker](https://github.com/oemof/oemof-network/pull/27))
+  - Adding edges to existing nodes (https://github.com/oemof/oemof-network/pull/28)
 - Align documentation layout/style of all oemof packages
+
 
 # Participants
 - Lennart Schürmann, Fraunhofer UMSICHT (@lensum)
+- Patrik Schönfeldt, DLR (@p-snft)
