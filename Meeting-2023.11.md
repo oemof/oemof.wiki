@@ -54,8 +54,9 @@ Please write your name in the paranthesis if you can prepare and share a short r
 
 ## Suggested topics for deeper discussion
 
-- Upgrade/update all build and test systems of the oemof packages
-  - Switch to pyproject.toml?
+- Harmonising packages
+  - Upgrade/update all build and test systems of the oemof packages (e.g. pyproject.toml)?
+  - Explicit kwargs instead of `(*args, **kwargs)` fetch-alls
 - Solph
   - Advancement of the multi-period feature
 - oemof.network
