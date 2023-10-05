@@ -69,3 +69,4 @@ Please write your name in the paranthesis if you can prepare and share a short r
 # Participants
 - Lennart Schürmann, Fraunhofer UMSICHT (@lensum)
 - Patrik Schönfeldt, DLR (@p-snft)
+- Maximilian Hillen, DLR (@Maxhi77)
