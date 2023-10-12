@@ -60,6 +60,8 @@ Please write your name in the paranthesis if you can prepare and share a short r
   - Version 1.0 (According to https://semver.org/, we should be beyond 1.0.)
 - Solph
   - Advancement of the multi-period feature
+  - Working with aggregated time-series
+  - ["nominal_value"](https://github.com/oemof/oemof-solph/issues/991)
 - oemof.network
   - Implementation of [custom_attributes](https://github.com/oemof/oemof-network/issues/22) and possible explicit arguments [cell_list](https://github.com/oemof/oemof-network/pull/18), [position](https://github.com/oemof/oemof-network/pull/19)
   - Remove possiby unused code ([sub-classes to Node](https://github.com/oemof/oemof-network/issues/29), [Blinker](https://github.com/oemof/oemof-network/pull/27))
