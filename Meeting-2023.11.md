@@ -68,10 +68,12 @@ Please write your name in the paranthesis if you can prepare and share a short r
   - Remove possiby unused code ([sub-classes to Node](https://github.com/oemof/oemof-network/issues/29), [Blinker](https://github.com/oemof/oemof-network/pull/27))
   - Adding edges to existing nodes (https://github.com/oemof/oemof-network/pull/28)
 - Align documentation layout/style of all oemof packages
+- Code "duplication" &rarr Can we encapsulate more overarching functionality?
 
 ## Suggested topics for hackathon
 
 - oemof.solph docs &rarr; bug fixing, checking equations / rendering, prettyfying
+- oemof.solph tests &rarr; clean up & re-structuring
 
 
 # Participants
