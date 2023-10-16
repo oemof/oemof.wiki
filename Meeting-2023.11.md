@@ -82,3 +82,4 @@ Please write your name in the paranthesis if you can prepare and share a short r
 - Maximilian Hillen, DLR (@Maxhi77)
 - Johannes Kochems, DLR (@jokochems) - yet tentative; maybe remote only
 - Antonella Giannitelli, Consolinno Energy (@AntonellaConsolinno)
+- Michael Braun, Uni Jena
