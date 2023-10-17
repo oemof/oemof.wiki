@@ -44,7 +44,7 @@ Please write your name in the paranthesis if you can prepare and share a short r
 - network (@p-snft)
 - DHNx (?)
 - thermal (?)
-- tabular (?)
+- tabular (@nailend)
 - demandlib (?)
 - feedinlib (?)
 - windpowerlib (?)
