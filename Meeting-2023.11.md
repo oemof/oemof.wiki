@@ -59,7 +59,7 @@ Please write your name in the paranthesis if you can prepare and share a short r
   - Explicit kwargs instead of `(*args, **kwargs)` fetch-alls
   - Version 1.0 (According to https://semver.org/, we should be beyond 1.0.)
 - Solph
-  - Advancement of the multi-period feature
+  - Advancement of the multi-period feature, e.g. [discounting](https://github.com/oemof/oemof-solph/pull/993)
   - Working with aggregated time-series
   - ["nominal_value"](https://github.com/oemof/oemof-solph/issues/991)
   - implementation of [facade classes](https://github.com/oemof/oemof-solph/issues/594)
