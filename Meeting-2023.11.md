@@ -75,7 +75,6 @@ Please write your name in the paranthesis if you can prepare and share a short r
 
 - oemof.solph docs &rarr; bug fixing, checking equations / rendering, prettyfying
 - oemof.solph tests &rarr; clean up & re-structuring
-- oemof.solph source-code &rarr; fix FutureWarnings (dual example)
 
 
 # Participants
