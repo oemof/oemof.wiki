@@ -57,11 +57,12 @@ Please write your name in the paranthesis if you can prepare and share a short r
 - Harmonising packages
   - Upgrade/update all build and test systems of the oemof packages (e.g. pyproject.toml)?
   - Explicit kwargs instead of `(*args, **kwargs)` fetch-alls
-  - Version 1.0 (According to https://semver.org/, we should be beyond 1.0.)
+  - Version 1.0 (According to https://semver.org/, we should be beyond 1.0 for many packages.)
 - Solph
   - Advancement of the multi-period feature, e.g. [discounting](https://github.com/oemof/oemof-solph/pull/993)
   - Working with aggregated time-series
   - ["nominal_value"](https://github.com/oemof/oemof-solph/issues/991)
+  - Inconsistencies in minimum uptime/ downtime (time steps are counted, disregarding their length)
   - implementation of [facade classes](https://github.com/oemof/oemof-solph/issues/594)
   - refactor/merge duplicated [investment functions](https://github.com/oemof/oemof-solph/issues/958)
   - Robust Optimization (@leroum)
