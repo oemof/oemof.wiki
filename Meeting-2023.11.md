@@ -90,3 +90,4 @@ Please write your name in the paranthesis if you can prepare and share a short r
 - Julian Endres, RLI (@nailend)
 - Hendrik Huyskens, RLI (@henhuy); remote if possible
 - Lena Rosin, Fraunhofer UMSICHT (@leroum)
+- Pierre Krisam, Fraunhofer UMSICHT (@krpium)
