@@ -72,6 +72,7 @@ Please write your name in the paranthesis if you can prepare and share a short r
   - Adding edges to existing nodes (https://github.com/oemof/oemof-network/pull/28)
 - Align documentation layout/style of all oemof packages
 - Code "duplication" &rarr Can we encapsulate more overarching functionality?
+- Code Review of thermal 5RC building model with side question--> What is the right place for this addon (solph, thermal..) (@Maxhi77)
 
 ## Suggested topics for hackathon
 
