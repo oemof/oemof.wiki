@@ -93,3 +93,4 @@ Please write your name in the paranthesis if you can prepare and share a short r
 - Lena Rosin, Fraunhofer UMSICHT (@leroum)
 - Pierre Krisam, Fraunhofer UMSICHT (@krpium)
 - Mohamed Eldakadosi, Fraunhofer UMSICHT (@eldmum)
+- Eva Schischke, Fraunhofer UMSICHT (@esske)
