@@ -73,6 +73,7 @@ Please write your name in the paranthesis if you can prepare and share a short r
 - Align documentation layout/style of all oemof packages
 - Code "duplication" &rarr Can we encapsulate more overarching functionality?
 - Code Review of thermal 5RC building model with side question--> What is the right place for this addon (solph, thermal..) (@Maxhi77)
+- Website (replace pages by posts with tags or categories?)
 
 ## Suggested topics for hackathon
 
