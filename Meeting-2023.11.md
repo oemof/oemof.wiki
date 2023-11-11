@@ -85,7 +85,7 @@ Please write your name in the paranthesis if you can prepare and share a short r
 - Lennart Schürmann, Fraunhofer UMSICHT (@lensum)
 - Patrik Schönfeldt, DLR (@p-snft)
 - Maximilian Hillen, DLR (@Maxhi77)
-- Johannes Kochems, DLR (@jokochems) - yet tentative; maybe remote only
+- Johannes Kochems, DLR (@jokochems)
 - Antonella Giannitelli, Consolinno Energy (@AntonellaConsolinno)
 - Michael Braun, Uni Jena
 - Abhay Bajaj, Hochschule Nordhausen
