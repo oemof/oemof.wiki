@@ -66,6 +66,11 @@ Please write your name in the paranthesis if you can prepare and share a short r
   - implementation of [facade classes](https://github.com/oemof/oemof-solph/issues/594)
   - refactor/merge duplicated [investment functions](https://github.com/oemof/oemof-solph/issues/958)
   - Robust Optimization (@leroum)
+  - Improved results processing (i.e. allow access using Nodes and their labels)
+  - Simplification and refactoring:
+     1) multi-period model with just one period
+     2) no investment is fixed investment
+     3) Cellular models using tuples
 - oemof.network
   - Implementation of [custom_attributes](https://github.com/oemof/oemof-network/issues/22) and possible explicit arguments [cell_list](https://github.com/oemof/oemof-network/pull/18), [position](https://github.com/oemof/oemof-network/pull/19)
   - Remove possiby unused code ([sub-classes to Node](https://github.com/oemof/oemof-network/issues/29), [Blinker](https://github.com/oemof/oemof-network/pull/27))
