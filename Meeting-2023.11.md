@@ -101,3 +101,4 @@ Please write your name in the paranthesis if you can prepare and share a short r
 - Mohamed Eldakadosi, Fraunhofer UMSICHT (@eldmum)
 - Eva Schischke, Fraunhofer UMSICHT (@esske)
 - Francesco Witte, DLR (@fwitte); remote and Thursday after 5pm only
+- Matteo Catania, Politecnico di Milano; remote only
