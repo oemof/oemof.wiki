@@ -78,6 +78,11 @@ Please write your name in the paranthesis if you can prepare and share a short r
 - Code "duplication" &rarr Can we encapsulate more overarching functionality?
 - Code Review of thermal 5RC building model with side question--> What is the right place for this addon (solph, thermal..) (@Maxhi77)
 - Website (replace pages by posts with tags or categories?)
+- oemof.tabular
+  - how to add specific additional constraints within a facade
+  - refactor reading.py? (less list comprehension?)
+  - when to have a major or minor release?
+  - split facade into separate "facades" repo?
 
 ## Suggested topics for hackathon
 
