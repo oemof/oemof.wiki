@@ -82,7 +82,7 @@ Please write your name in the paranthesis if you can prepare and share a short r
   - how to add specific additional constraints within a facade
   - refactor reading.py? (less list comprehension?)
   - when to have a major or minor release?
-  - split facades into separate "facades" repo? (connnected to "facades" in solph)
+  - split facades into separate "facades" repo? (similar to "facades" in solph)
 
 ## Suggested topics for hackathon
 
