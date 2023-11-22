@@ -1,6 +1,6 @@
 # Place, Date, How to get there
 
-- Place: Fraunhofer UMSICHT, Osterfelder Straße 3, 46047 Oberhausen; detailed infos on buildings and rooms will follow
+- Place: Fraunhofer UMSICHT, Osterfelder Straße 3, 46047 Oberhausen; Co-working Space in Building A
 - Date: 22.-24.11.2023
 
 To register, you can write an email to [meetings@oemof.org](mailto:meetings@oemof.org). Please tell your name and (if applicable) your institution, your nationality, your GitHub user name, and if you want to present something.
