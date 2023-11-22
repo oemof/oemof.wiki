@@ -26,7 +26,7 @@ Unfortunately, it will be deleted after 365 days of inactivity.
 
 ## Thursday, 23rd of November
 
-* **09:00** Recap of Wednesday
+* **09:00** Recap of Wednesday, Group picture
 * **09:30** Tutored hackathlon pt. 2
 * **12:00** Lunch break (self-paid)
 * **13:00** Tutored hackathon pt. 2 (cont.)
