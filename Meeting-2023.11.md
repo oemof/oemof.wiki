@@ -104,7 +104,7 @@ Please write your name in the paranthesis if you can prepare and share a short r
 - Maximilian Hillen, DLR (@Maxhi77)
 - Johannes Kochems, DLR (@jokochems); remote only
 - Antonella Giannitelli, Consolinno Energy (@AntonellaConsolinno)
-- Michel Braun, Uni Jena
+- Michel Braun, (@Siebenfurcht)
 - Abhay Bajaj, Hochschule Nordhausen
 - Julian Endres, RLI (@nailend)
 - Hendrik Huyskens, RLI (@henhuy); remote if possible
