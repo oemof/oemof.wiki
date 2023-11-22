@@ -61,6 +61,9 @@ Please write your name in the paranthesis if you can prepare and share a short r
 
 - Harmonising packages
   - Upgrade/update all build and test systems of the oemof packages (e.g. pyproject.toml)?
+     - https://ianhopkinson.org.uk/2022/02/understanding-setup-py-setup-cfg-and-pyproject-toml-in-python/
+     - https://venthur.de/2021-06-26-python-packaging.html
+     - https://github.com/carlosperate/awesome-pyproject
   - Explicit kwargs instead of `(*args, **kwargs)` fetch-alls
   - Version 1.0 (According to https://semver.org/, we should be beyond 1.0 for many packages.)
 - Solph
