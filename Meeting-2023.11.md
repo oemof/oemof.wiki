@@ -91,6 +91,7 @@ Please write your name in the paranthesis if you can prepare and share a short r
   - refactor reading.py? (less list comprehension?)
   - when to have a major or minor release?
   - split facades into separate "facades" repo? (similar to "facades" in solph)
+- Video tutorials for the most relevant examples for beginners (e.g. [here](https://studio.youtube.com/video/tQTspUZ-lVo/edit), it is pretty basic)
 
 ## Suggested topics for hackathon
 
