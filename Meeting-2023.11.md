@@ -69,7 +69,7 @@ Please write your name in the paranthesis if you can prepare and share a short r
   - Align documentation layout/style of all oemof packages
 - Solph
   - Advancement of the multi-period feature, e.g. [discounting](https://github.com/oemof/oemof-solph/pull/993)
-  - Working with aggregated time-series
+  - Working with aggregated time-series, e.g. using [TSAM](https://github.com/oemof/oemof-solph/pull/980)
   - ["nominal_value"](https://github.com/oemof/oemof-solph/issues/991)
   - Inconsistencies in minimum uptime/ downtime (time steps are counted, disregarding their length)
   - implementation of [facade classes](https://github.com/oemof/oemof-solph/issues/594)
