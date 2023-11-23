@@ -116,3 +116,4 @@ Please write your name in the paranthesis if you can prepare and share a short r
 - Francesco Witte, DLR (@fwitte); remote and Thursday after 5pm only
 - Matteo Catania, Politecnico di Milano; remote only
 - Stephan Günther, Uni Bremen (@gnn)
+- Daniel Niederhöfer, FH Münster (@Danielnied)
