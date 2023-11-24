@@ -7,14 +7,12 @@ To register, you can write an email to [meetings@oemof.org](mailto:meetings@oemo
 
 - *Note that meals are self-paid as there is no conference fee*
 
-# Documentation
+# Live Documentation
 
 The Etherpad for this meeting is available under this link: https://yopad.eu/p/oemof-dev-meeting-11_2023-365days
 Unfortunately, it will be deleted after 365 days of inactivity.
 
 # Agenda
-
-(The current agenda lists a lot of "tutored hackathlon", just meaning that we will have hands-on sessions where we can help each other.)
 
 ## Wednesday, 22nd of November
 
@@ -236,7 +234,7 @@ Price for the person with the most issues!
 
 
 ### Minimum up/downtime
-### Multi-Period Q&A + bugs
+* Working on https://github.com/oemof/oemof-solph/issues/1017
 
 
 ### TSAM Integration
