@@ -37,7 +37,7 @@ Unfortunately, it will be deleted after 365 days of inactivity.
 
 * **09:00** Recap of Thursday
 * **09:30** Tutored hackathon pt. 3
-* **11:30** Summary
+* **11:30** Summary and lessons learned
 
 # Suggested topics
 
