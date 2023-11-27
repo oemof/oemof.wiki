@@ -180,13 +180,13 @@ Price for the person with the most issues!
 
 ### Documentation Improvement
 * Typos, unrendered equations
-*Participants: Abhay, Max, Daniel
+* Participants: Abhay, Max, Daniel
 
 
 ### Result handling
 * Costs time series per flow
-* Still post-processing or
-* Cost flows
+  * Still post-processing or
+  * Cost flows
 * Simple flow labels; manually given, not only (from_label, to_label)
 * Label with from/to or use multi-index DF
 * Filter for entries with specific entry in a tuple (e.g. results[(("Cell2",None,None), ("Cell1",None,None))] would give all flows from cell2 to cell1)
