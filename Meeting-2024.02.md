@@ -3,11 +3,14 @@
 * Date: **07.-09.02.2024**
 * Additional info: Parallel sessions will be planned for oemof user meeting/workshops along with the [7th Regenerative Energy Technology Conference](https://www.hs-nordhausen.de/forschung/inret/ret-con/) on 08.-09.02.2024 at Hochschule Nordhausen.
 
-To register, you can write an email to [usermeeting@oemof.org](mailto:usermeeting@oemof.org). Please tell your name and (if applicable) your institution, your GitHub user name, and if you want to present something.
+To register, you can write an email to [usermeeting@oemof.org](mailto:usermeeting@oemof.org). Please tell your name and (if applicable) your institution, your GitHub user name, and if you want to present something. (Note that until the end of January, you can but do not need to register for the parallel RET.Con, which costs 150 € if you did not hand in a contribution. We will release more information about this option before the deadline ends.)
 
-* Note that meals are self-paid as there is no conference fee.
+* Note that there is no conference fee for the oemof user meeting, so meals have to be self-paid.
+
 
 ## Agenda (tentative)
+
+Some aspects of this agenda are already announced at the agenda of the RET.Con. These will remain unchanged. 
 
 ### Wednesday, 7th of February (dev focus)
 
@@ -20,12 +23,12 @@ To register, you can write an email to [usermeeting@oemof.org](mailto:usermeetin
 
 Seminar room 31
 
-* 09:00 - 11:00 Tutored hackathlon (Parallel: Opening of RET.Con)
+* 09:00 - 11:00 Tutored hackathlon (Parallel: Opening talks of RET.Con)
 * 11:00 - 11:30 Coffee break
 * 11:30 - 12:30 Session energy system modelling (on RET.Con agenda)
 * 12:30 - 13:30 Lunch break
 * 13:30 - 15:00 Session energy system modelling (on RET.Con agenda)
-* 15:00 - 17:00 User presentations (not on RET.Con agenda)
+* 15:00 - 17:00 User presentations
 
 
 ### Friday, 9th of February (user focus, parallel to RET.Con)
