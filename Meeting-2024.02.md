@@ -8,9 +8,9 @@ To register, you can write an email to [usermeeting@oemof.org](mailto:usermeetin
 * Note that there is no conference fee for the oemof user meeting, so meals have to be self-paid.
 
 
-## Agenda (tentative)
+## Agenda
 
-Some aspects of this agenda are already announced at the agenda of the RET.Con. These will remain unchanged. 
+Some aspects of this agenda are already announced at the agenda of the RET.Con. These will remain unchanged. The rest is still tentative.
 
 ### Wednesday, 7th of February (dev focus)
 
