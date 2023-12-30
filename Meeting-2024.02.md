@@ -3,7 +3,7 @@
 * Date: **07.-09.02.2024**
 * Additional info: Parallel sessions are planned for oemof user meeting/workshops along with the [7th Regenerative Energy Technology Conference](https://www.hs-nordhausen.de/forschung/inret/ret-con/) on 08.-09.02.2024 at Hochschule Nordhausen.
 
-To register, you can write an email to [usermeeting@oemof.org](mailto:usermeeting@oemof.org). Please tell your name and (if applicable) your institution, your GitHub user name, and if you want to present something. (Note that you do not need to register for the parallel RET.Con.)
+To register, you can write an email to [usermeeting@oemof.org](mailto:usermeeting@oemof.org). Please tell your name and (if applicable) your institution, and if you want to present something. (Note that you do not need to register for the parallel RET.Con.) If you are an active contributor, it helps if you also tell your GitHub user name.
 
 * Note that there is no conference fee for the oemof user meeting, so meals have to be self-paid.
 
