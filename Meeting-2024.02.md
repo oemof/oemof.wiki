@@ -37,3 +37,8 @@ Some aspects of this agenda are already announced at the agenda of the RET.Con. 
 * 11:30 - 12:30 User meeting retrospective, closing of user meeting
 * 12:30 - 13:00 Lunch break
 * 13:00 - 18:00 (RET.Con will continue)
+
+
+## Participants
+
+* Patrik Schönfeldt, DLR, @p-snft
