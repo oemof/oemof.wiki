@@ -42,3 +42,4 @@ Some aspects of this agenda are already announced at the agenda of the RET.Con. 
 ## Participants
 
 * Patrik Schönfeldt, DLR, @p-snft
+* Gokarna Dhungel, Hochschule Nordhausen, @dhungelgd
