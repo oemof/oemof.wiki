@@ -48,3 +48,5 @@ Some aspects of this agenda are already announced at the agenda of the RET.Con. 
 * Lennart Schürmann, Fraunhofer UMSICHT
 * Mohamed Amin, HS Stralsund
 * Pierre Krisam, Franhofer UMSICHT
+* Rohith B. Krishnan, HS Nordhausen
+* Theresa Reinhardt, HS Nordhausen
