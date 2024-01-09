@@ -43,3 +43,8 @@ Some aspects of this agenda are already announced at the agenda of the RET.Con. 
 
 * Patrik Schönfeldt, DLR, @p-snft
 * Gokarna Dhungel, Hochschule Nordhausen, @dhungelgd
+* Lena Rosin, Fraunhofer UMSICHT
+* Max Brahms, HTW Berlin
+* Lennart Schürmann, Fraunhofer UMSICHT
+* Mohamed Amin, HS Stralsund
+* Pierre Krisam, Franhofer UMSICHT
