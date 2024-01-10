@@ -50,3 +50,5 @@ Some aspects of this agenda are already announced at the agenda of the RET.Con. 
 * Pierre Krisam, Franhofer UMSICHT
 * Rohith B. Krishnan, HS Nordhausen
 * Theresa Reinhardt, HS Nordhausen
+* Christoph Schmidhamer, Consolinno Energy GmbH
+* Antonella Giannitelli, Consolinno Energy GmbH, @AntonellaConsolinno 
