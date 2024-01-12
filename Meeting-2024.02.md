@@ -52,3 +52,4 @@ Some aspects of this agenda are already announced at the agenda of the RET.Con. 
 * Theresa Reinhardt, HS Nordhausen
 * Christoph Schmidhamer, Consolinno Energy GmbH
 * Antonella Giannitelli, Consolinno Energy GmbH, @AntonellaConsolinno 
+* Marwa Mekky, Ostbayerische TH Amberg-Weiden
