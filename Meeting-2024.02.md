@@ -41,7 +41,7 @@ Some aspects of this agenda are already announced at the agenda of the RET.Con. 
 
 ## Participants
 
-* Patrik Schönfeldt, DLR, @p-snft
+* Patrik Schönfeldt, DLR, [@p-snft](https://github.com/p-snft)
 * Gokarna Dhungel, Hochschule Nordhausen, @dhungelgd
 * Lena Rosin, Fraunhofer UMSICHT
 * Max Brahms, HTW Berlin
@@ -54,3 +54,4 @@ Some aspects of this agenda are already announced at the agenda of the RET.Con. 
 * Antonella Giannitelli, Consolinno Energy GmbH, @AntonellaConsolinno 
 * Marwa Mekky, Ostbayerische TH Amberg-Weiden
 * Uwe Krien, Fraunhofer IFAM, Bremen [@uvchik](https://github.com/uvchik)
+* Tim Kaasjager, TU Delft
