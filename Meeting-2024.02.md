@@ -55,3 +55,4 @@ Some aspects of this agenda are already announced at the agenda of the RET.Con. 
 * Marwa Mekky, Ostbayerische TH Amberg-Weiden
 * Uwe Krien, Fraunhofer IFAM, Bremen [@uvchik](https://github.com/uvchik)
 * Tim Kaasjager, TU Delft
+* Caroline Möller, Reiner Lemoine Institut
