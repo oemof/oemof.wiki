@@ -16,7 +16,7 @@ Some aspects of this agenda are already announced at the agenda of the RET.Con. 
 
 * 14:00 - 14:30 Welcome, presentation of the agenda, introduction round
 * 14:30 - 15:30 Status of the packages
-* 15:30 - 16:30 oemof roadmap (e.g. timeline for next releases)
+* 15:30 - 16:30 oemof roadmap (e.g. to-do for next releases, see https://cloud.oemof.org/s/aDZ5W8E925sipWC)
 * 16:30 - 17:30 general assembly of the oemof association
 
 
