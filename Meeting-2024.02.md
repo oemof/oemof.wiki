@@ -56,3 +56,5 @@ Some aspects of this agenda are already announced at the agenda of the RET.Con. 
 * Uwe Krien, Fraunhofer IFAM, Bremen [@uvchik](https://github.com/uvchik)
 * Tim Kaasjager, TU Delft
 * Caroline Möller, Reiner Lemoine Institut
+* Jonas Freißmann, HS Flensburg [@jfreissmann](https://github.com/jfreissmann)
+* Malte Fritz, HS Flensburg [@maltefritz](https://github.com/maltefritz)
