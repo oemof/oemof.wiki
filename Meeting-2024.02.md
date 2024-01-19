@@ -58,3 +58,4 @@ Some aspects of this agenda are already announced at the agenda of the RET.Con. 
 * Caroline Möller, Reiner Lemoine Institut
 * Jonas Freißmann, HS Flensburg [@jfreissmann](https://github.com/jfreissmann)
 * Malte Fritz, HS Flensburg [@maltefritz](https://github.com/maltefritz)
+* Max Hillen, DLR [@Maxhi77] (https://github.com/Maxhi77)
