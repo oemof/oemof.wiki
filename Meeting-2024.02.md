@@ -59,3 +59,7 @@ Some aspects of this agenda are already announced at the agenda of the RET.Con. 
 * Jonas Freißmann, HS Flensburg [@jfreissmann](https://github.com/jfreissmann)
 * Malte Fritz, HS Flensburg [@maltefritz](https://github.com/maltefritz)
 * Max Hillen, DLR (https://github.com/Maxhi77)
+* Sai Teja Nakka, HS Nordhausen
+* Koorosh Parvaz, HS Nordhausen
+* Christian Klemm, FH Münster
+* Jan Niklas Tockloth, FH Münster
