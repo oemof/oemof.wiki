@@ -16,19 +16,35 @@ Some aspects of this agenda are already announced at the agenda of the RET.Con. 
 
 * 14:00 - 14:30 Welcome, presentation of the agenda, introduction round
 * 14:30 - 15:30 Status of the packages
-* 15:30 - 16:30 oemof roadmap (e.g. to-do for next releases, see https://cloud.oemof.org/s/aDZ5W8E925sipWC)
-* 16:30 - 17:30 general assembly of the oemof association
-
+* 15:30 - 16:30 oemof roadmap (e.g. timeline for next releases, 10th Anniversary, see https://cloud.oemof.org/s/aDZ5W8E925sipWC)
+* 16:30 - 16:45 Break
+* 16:45 - 17:30 General assembly of the oemof association
+* 18:30         Dinner 
+  * **Charlie´s Restaurant**, Bahnhofstraße 12-13, 99734 Nordhausen (https://www.restaurant-charlies.de/de/kueche-und-karte.html) 
 
 ### Thursday, 8th of February (user focus, parallel to RET.Con)
 
-* 09:00 - 11:00 Tutored hackathlon (Parallel: Opening talks of RET.Con)
+* 09:00 - 11:00 Breakout sessions (Parallel: Opening talks of RET.Con)
 * 11:00 - 11:30 Coffee break
 * 11:30 - 12:30 Session energy system modelling (on RET.Con agenda)
+  * 11:30 - 12:00 **Ann-Kathrin Weidlich** (HS Osnabrück), Erneuerbare Energiesysteme in Industrie- und Gewerbegebieten: technologien und Modellierungsansatz
+  * 12:00 - 12:30 **Malte Fritz** (HS Flensburg), Integration von Großwärmepumpen in multivalenten Wärmeversorgungssystemen basierend auf Einsatzoptimierung
 * 12:30 - 13:30 Lunch break
 * 13:30 - 15:00 Session energy system modelling (on RET.Con agenda)
-* 15:00 - 17:00 User presentations
-
+  * 13:30 - 14:00 **Patrik Schönfeldt** (DLR Oldenburg), Abwärme mobiler Personengruppen in der Energiesystemoptimierung 
+  * 14:00 - 14:30 **Dominik Dörr** (HS Düsseldorf), Hochaufgelöste Langzeitprognose des dt. Stom-Importpotenzials mithilfe von Methode des Maschinellen Lernens
+  * 14:30 - 15:00 **Abhay Bajaj** (HS Nordhausen), Implementation and Evaluation of DSM unsing SinkDSM Module in oemof
+* 15:00 - 15:30 Coffee break
+* 15:30 - 17:00 User presentations
+  * 15:30 - 15:45 **Lena Rosin** (Fraunhofer UMSICHT), Robust optimization with OEMOF using RSOME framework  
+  * 15:45 - 16:00 **Lennart Schürmann** (Fraunhofer UMSCIHT), Optimizing the charging behaviour of electric vehicles using emobpy and oemof-solph 				      	
+  * 16:00 - 16:15 **Jan Niklas Tockloth** (FH Münster), Local energy markets 
+  * 16:15 - 16:30 **Christian Klemm** (FH Münster), Modelling urban energy systems 
+  * 16:30 - 16:45 **Caroline Moeller** (RLI), Open plan tool
+  * 16:45 - 17:00 **Theresa Reinhardt** (HS Nordhausen), How EnSys differ from Open plan tool 
+* 17:00 - 17:40 Hands-on problem solving
+* 18:00         Dinner
+  * **Kneiff-Garten**, Gerhart-Hauptmann-Straße 6, 99734 Nordhausen
 
 ### Friday, 9th of February (user focus, parallel to RET.Con)
 
@@ -36,7 +52,7 @@ Some aspects of this agenda are already announced at the agenda of the RET.Con. 
 * 11:00 - 11:30 Coffee break
 * 11:30 - 12:30 User meeting retrospective, closing of user meeting
 * 12:30 - 13:00 Lunch break
-* 13:00 - 18:00 (RET.Con will continue)
+* 13:00 - 16:00 (RET.Con will continue)
 
 
 ## Participants
@@ -63,3 +79,4 @@ Some aspects of this agenda are already announced at the agenda of the RET.Con. 
 * Koorosh Parvaz, HS Nordhausen
 * Christian Klemm, FH Münster
 * Jan Niklas Tockloth, FH Münster
+* Jaineel Desai, HS Nordhausen
