@@ -80,3 +80,5 @@ Some aspects of this agenda are already announced at the agenda of the RET.Con. 
 * Christian Klemm, FH Münster
 * Jan Niklas Tockloth, FH Münster
 * Jaineel Desai, HS Nordhausen
+* Haifeng Zhou, GET-Innovation
+* Parth Vachhani, HS Nordhausen
