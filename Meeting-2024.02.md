@@ -85,3 +85,4 @@ Some aspects of this agenda are already announced at the agenda of the RET.Con. 
 * Jaineel Desai, HS Nordhausen
 * Haifeng Zhou, GET-Innovation
 * Parth Vachhani, HS Nordhausen
+* Yannick Pohlmann, Lintas Green Energy GmbH
