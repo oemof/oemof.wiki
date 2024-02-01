@@ -51,7 +51,7 @@ Some aspects of this agenda are already announced at the agenda of the RET.Con. 
 
 ### Friday, 9th of February (user focus, parallel to RET.Con)
 
-* 09:00 - 11:00 Hands-on Tutorials 
+* 09:00 - 11:00 Hands-on Tutorials/ Hands-on problem solving
 * 11:00 - 11:30 Coffee break
 * 11:30 - 12:30 User meeting retrospective, closing of user meeting
 * 12:30 - 13:00 Lunch break
