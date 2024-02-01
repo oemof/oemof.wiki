@@ -35,14 +35,17 @@ Some aspects of this agenda are already announced at the agenda of the RET.Con. 
   * 14:00 - 14:30 **Dominik Dörr** (HS Düsseldorf), Hochaufgelöste Langzeitprognose des dt. Stom-Importpotenzials mithilfe von Methode des Maschinellen Lernens
   * 14:30 - 15:00 **Abhay Bajaj** (HS Nordhausen), Implementation and Evaluation of DSM unsing SinkDSM Module in oemof
 * 15:00 - 15:30 Coffee break
-* 15:30 - 17:00 User presentations
+* 15:30 - 17:40 User presentations
   * 15:30 - 15:45 **Lena Rosin** (Fraunhofer UMSICHT), Robust optimization with OEMOF using RSOME framework  
   * 15:45 - 16:00 **Lennart Schürmann** (Fraunhofer UMSCIHT), Optimizing the charging behaviour of electric vehicles using emobpy and oemof-solph 				      	
   * 16:00 - 16:15 **Jan Niklas Tockloth** (FH Münster), Local energy markets 
   * 16:15 - 16:30 **Christian Klemm** (FH Münster), Modelling urban energy systems 
-  * 16:30 - 16:45 **Caroline Moeller** (RLI), Open plan tool
-  * 16:45 - 17:00 **Theresa Reinhardt** (HS Nordhausen), How EnSys differ from Open plan tool 
-* 17:00 - 17:40 Hands-on problem solving
+  * 16:30 - 16:40 Short break
+  * 16:40 - 16:55 **Caroline Moeller** (RLI), Open plan tool
+  * 16:55 - 17:10 **Theresa Reinhardt** (HS Nordhausen), How EnSys differ from Open plan tool 
+  * 17:10 - 17:25 **Tim Kaasjager** (TU Delft), Co-Developing A Building Block Model for Energy Communities with Farms
+  * 17:25 - 17:40 **Uwe/Simon/Tino** , Near-Optimal-Solutions in oemof-solph	
+
 * 18:00         Dinner
   * **Kneiff-Garten**, Gerhart-Hauptmann-Straße 6, 99734 Nordhausen
 
