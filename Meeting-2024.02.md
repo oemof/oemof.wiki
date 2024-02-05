@@ -37,7 +37,7 @@ Some aspects of this agenda are already announced at the agenda of the RET.Con. 
 * 15:00 - 15:30 Coffee break
 * 15:30 - 17:40 User presentations
   * 15:30 - 15:45 **Lena Rosin** (Fraunhofer UMSICHT), Robust optimization with OEMOF using RSOME framework  
-  * 15:45 - 16:00 **Lennart Schürmann** (Fraunhofer UMSCIHT), Optimizing the charging behaviour of electric vehicles using emobpy and oemof-solph 				      	
+  * 15:45 - 16:00 **Lennart Schürmann** (Fraunhofer UMSICHT), Optimizing the charging behaviour of electric vehicles using emobpy and oemof-solph 				      	
   * 16:00 - 16:15 **Jan Niklas Tockloth** (FH Münster), Local energy markets 
   * 16:15 - 16:30 **Christian Klemm** (FH Münster), Modelling urban energy systems 
   * 16:30 - 16:40 Short break
