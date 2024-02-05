@@ -42,9 +42,8 @@ Some aspects of this agenda are already announced at the agenda of the RET.Con. 
   * 16:15 - 16:30 **Christian Klemm** (FH Münster), Modelling urban energy systems 
   * 16:30 - 16:40 Short break
   * 16:40 - 16:55 **Caroline Moeller** (RLI), Open plan tool
-  * 16:55 - 17:10 **Theresa Reinhardt** (HS Nordhausen), How EnSys differ from Open plan tool 
-  * 17:10 - 17:25 **Tim Kaasjager** (TU Delft), Co-Developing A Building Block Model for Energy Communities with Farms
-  * 17:25 - 17:40 **Uwe/Simon/Tino** , Near-Optimal-Solutions in oemof-solph	
+  * 16:55 - 17:10 **Tim Kaasjager** (TU Delft), Co-Developing A Building Block Model for Energy Communities with Farms
+  * 17:10 - 17:25 **Uwe/Simon/Tino** , Near-Optimal-Solutions in oemof-solph	
 
 * 18:00         Dinner
   * **Kneiff-Garten**, Gerhart-Hauptmann-Straße 6, 99734 Nordhausen
