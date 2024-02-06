@@ -87,3 +87,4 @@ Some aspects of this agenda are already announced at the agenda of the RET.Con. 
 * Yannick Pohlmann, Lintas Green Energy GmbH
 * Thomas Müller, Hamburg Institut Consulting GmbH
 * Abhay Bajaj, HS Nordhausen
+* Daniel Niederhöfer, FH Münster
