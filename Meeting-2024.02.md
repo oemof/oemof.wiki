@@ -28,7 +28,7 @@ Room: Forum I (Building 28, HS Nordhausen)
 
 Room: Seminar room 31 (Weinberghof 4)
 
-* 09:00 - 11:00 Breakout sessions (Parallel: Opening talks of RET.Con)
+* 10:00 - 11:00 Opening talks of RET.Con (Hörsaal 4)
 * 11:00 - 11:30 Coffee break
 * 11:30 - 12:30 Session energy system modelling (on RET.Con agenda)
   * 11:30 - 12:00 **Ann-Kathrin Weidlich** (HS Osnabrück), Erneuerbare Energiesysteme in Industrie- und Gewerbegebieten: technologien und Modellierungsansatz
