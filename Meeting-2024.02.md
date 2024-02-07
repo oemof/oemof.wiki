@@ -49,7 +49,7 @@ Room: Seminar room 31 (Weinberghof 4)
   * 16:55 - 17:10 **Tim Kaasjager** (TU Delft), Co-Developing A Building Block Model for Energy Communities with Farms
   * 17:10 - 17:25 **Uwe/Simon/Tino** , Near-Optimal-Solutions in oemof-solph	
 
-* 18:00         Dinner
+* 19:00         Dinner
   * **Kneiff-Garten**, Gerhart-Hauptmann-Straße 6, 99734 Nordhausen
 
 ### Friday, 9th of February (user focus, parallel to RET.Con)
