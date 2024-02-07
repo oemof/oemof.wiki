@@ -1,5 +1,5 @@
 ## Place, Date, How to get there
-* Location: Hochschule Nordhausen, Weinberghof 4, 99734 Nordhausen, Germany
+* Location: Hochschule Nordhausen, 99734 Nordhausen, Germany
 * Date: **07.-09.02.2024**
 * Additional info: Parallel sessions are planned for oemof user meeting/workshops along with the [7th Regenerative Energy Technology Conference](https://www.hs-nordhausen.de/forschung/inret/ret-con/) on 08.-09.02.2024 at Hochschule Nordhausen.
 
@@ -26,7 +26,7 @@ Room: Forum I (Building 28, HS Nordhausen)
 
 ### Thursday, 8th of February (user focus, parallel to RET.Con)
 
-Room: Seminar room 31
+Room: Seminar room 31 (Weinberghof 4)
 
 * 09:00 - 11:00 Breakout sessions (Parallel: Opening talks of RET.Con)
 * 11:00 - 11:30 Coffee break
@@ -54,7 +54,7 @@ Room: Seminar room 31
 
 ### Friday, 9th of February (user focus, parallel to RET.Con)
 
-Room: Seminar room 31
+Room: Seminar room 31 (Weinberghof 4)
 
 * 09:00 - 11:00 Hands-on Tutorials/ Hands-on problem solving
 * 11:00 - 11:30 Coffee break
