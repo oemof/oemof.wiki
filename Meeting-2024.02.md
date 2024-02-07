@@ -1,5 +1,5 @@
 ## Place, Date, How to get there
-* Location: Hochschule Nordhausen, Weinberghof 4, 99734 Nordhausen, Germany, Seminar room 31
+* Location: Hochschule Nordhausen, Weinberghof 4, 99734 Nordhausen, Germany
 * Date: **07.-09.02.2024**
 * Additional info: Parallel sessions are planned for oemof user meeting/workshops along with the [7th Regenerative Energy Technology Conference](https://www.hs-nordhausen.de/forschung/inret/ret-con/) on 08.-09.02.2024 at Hochschule Nordhausen.
 
@@ -14,6 +14,8 @@ Some aspects of this agenda are already announced at the agenda of the RET.Con. 
 
 ### Wednesday, 7th of February (dev focus)
 
+Room: Forum I (Building 28, HS Nordhausen)
+
 * 14:00 - 14:30 Welcome, presentation of the agenda, introduction round
 * 14:30 - 15:30 Status of the packages
 * 15:30 - 16:30 oemof roadmap (e.g. timeline for next releases, 10th Anniversary, see https://cloud.oemof.org/s/aDZ5W8E925sipWC)
@@ -23,6 +25,8 @@ Some aspects of this agenda are already announced at the agenda of the RET.Con. 
   * **Charlie´s Restaurant**, Bahnhofstraße 12-13, 99734 Nordhausen (https://www.restaurant-charlies.de/de/kueche-und-karte.html) 
 
 ### Thursday, 8th of February (user focus, parallel to RET.Con)
+
+Room: Seminar room 31
 
 * 09:00 - 11:00 Breakout sessions (Parallel: Opening talks of RET.Con)
 * 11:00 - 11:30 Coffee break
@@ -49,6 +53,8 @@ Some aspects of this agenda are already announced at the agenda of the RET.Con. 
   * **Kneiff-Garten**, Gerhart-Hauptmann-Straße 6, 99734 Nordhausen
 
 ### Friday, 9th of February (user focus, parallel to RET.Con)
+
+Room: Seminar room 31
 
 * 09:00 - 11:00 Hands-on Tutorials/ Hands-on problem solving
 * 11:00 - 11:30 Coffee break
