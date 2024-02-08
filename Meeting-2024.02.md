@@ -29,7 +29,7 @@ Room: Forum I (Building 28, HS Nordhausen)
 Room: Seminar room 31 (Weinberghof 4)
 
 * 10:00 - 11:00 Opening talks of RET.Con (Hörsaal 4)
-* 11:00 - 11:30 Coffee break
+* 11:15 - 11:30 Coffee break
 * 11:30 - 12:30 Session energy system modelling (on RET.Con agenda)
   * 11:30 - 12:00 **Ann-Kathrin Weidlich** (HS Osnabrück), Erneuerbare Energiesysteme in Industrie- und Gewerbegebieten: technologien und Modellierungsansatz
   * 12:00 - 12:30 **Malte Fritz** (HS Flensburg), Integration von Großwärmepumpen in multivalenten Wärmeversorgungssystemen basierend auf Einsatzoptimierung
