@@ -94,3 +94,4 @@ Room: Seminar room 31 (Weinberghof 4)
 * Thomas Müller, Hamburg Institut Consulting GmbH
 * Abhay Bajaj, HS Nordhausen
 * Daniel Niederhöfer, FH Münster
+* Philip Grant, aedifion GmbH
