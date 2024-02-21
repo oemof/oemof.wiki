@@ -4,10 +4,10 @@
 
 ## Agenda
 
-### Wednesday, 7th of February (dev focus)
+### Wednesday, 20th of November
 
-### Thursday, 8th of February (user focus, parallel to RET.Con)
+### Thursday, 21st of November
 
-### Friday, 9th of February (user focus, parallel to RET.Con)
+### Friday, 22nd of November
 
 ## Participants
