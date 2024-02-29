@@ -7,7 +7,7 @@ The documentation of the oemof-oemof meta package contains many important inform
 
 ### Planned Meetings 
 
-* [[Meeting 2024.11 - 10 years of oemof]]
+* [[Meeting 2024.11: 10 years of oemof]]
 
 ### Past Meetings
 
