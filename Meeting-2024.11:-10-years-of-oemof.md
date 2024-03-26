@@ -1,6 +1,6 @@
 ## Place, Date, How to get there
 * Date: **20.-22.11.2024**
-* Location (in 26121 Oldenburg, Germany)
+* Location (in Oldenburg, Germany)
   *   Wednesday: DLR Building A, E.01 (Carl-von-Ossietzky-Str. 15, next to University Campus Wechloy); directions: by Bus (Line 306 to University) or by local train RS3/RS30 (1 km from stop Oldenburg Wechloy)
   *   Thursday: DLR Building B, Forum (Markt 5, next to the old city hall, downtown); directions: by Bus (almost any line, exit at Staustraße, Schlossplatz, or Pulverturm; 1 km from central station)
   *   Friday: Mainframe Oldenburg (Bahnhofsplatz 10, next to central station)
