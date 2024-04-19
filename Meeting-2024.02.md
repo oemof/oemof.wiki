@@ -10,6 +10,8 @@ To register, you can write an email to [usermeeting@oemof.org](mailto:usermeetin
 
 ## Agenda
 
+Presntations are avialbale at https://cloud.oemof.org/s/kERHtwAs4LqXWbP?path=%2F2024.02_User-Meeting.
+
 Some aspects of this agenda are already announced at the agenda of the RET.Con. These will remain unchanged. The rest is still tentative.
 
 ### Wednesday, 7th of February (dev focus)
