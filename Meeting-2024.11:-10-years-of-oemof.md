@@ -35,6 +35,3 @@
 * 12:00 Wrap Up & Feedback session
 
 (The space will stay open. You can stay and code or discuss until your train departs.)
-
-
-## Participants
