@@ -17,6 +17,8 @@ To get to know each other, we agreed that everybody should be part of a contribu
 
 To register, please write an email to [meetings@oemof.org](mailto:meetings@oemof.org). Please tell your name, your institution, what kind of contribution you plan, and your nationality. (The latter is needed due to DLR regulations.)
 
+To keep the entry barrier low, we still have no conference fees. Note that this also means that all meals have to be self-paid.
+
 
 ## Agenda (preliminary)
 
