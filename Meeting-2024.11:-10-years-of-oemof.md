@@ -37,6 +37,8 @@ To keep the entry barrier low, we still have no conference fees. Note that this 
 
 * 9:00: recap of Wednesday
 * 9:30: work in parallel user sessions (e.g. work on common problems or tutorials)
+    * Tutorials and Teaching Material
+    * TBD
 * 12:30: lunch break (self-paid)
 * 13:30: implications of user problems for the development of oemof
 * 17:00: selection of topics for hands-on on Friday
