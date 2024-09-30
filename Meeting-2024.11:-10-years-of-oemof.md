@@ -16,9 +16,9 @@ To get to know each other, we agreed that everybody should be part of a contribu
 * Co-authorship (be named in a contribution of someone else)
 
 To register, please write an email to [meetings@oemof.org](mailto:meetings@oemof.org). Please tell your name, your institution, what kind of contribution 
-(including title) you plan, and your nationality. (The latter is needed due to DLR regulations.)
+(including title) you plan, and your nationality. (The latter is needed due to DLR regulations.) **The deadline for registrations is the 31st of October 2024.**
 
-To keep the entry barrier low, we still have no conference fees. Note that this also means that all meals have to be self-paid.
+To keep the entry barrier low, we have no conference fees. Note that this also means that all meals have to be self-paid.
 
 
 ## Agenda (preliminary)
