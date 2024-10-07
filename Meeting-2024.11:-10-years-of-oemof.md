@@ -25,7 +25,7 @@ To keep the entry barrier low, we have no conference fees. Note that this also m
 
 ### Wednesday, 20th of November
 
-* 13:00 arrival and registration
+* 12:00 arrival and registration
 * 14:00 welcome
 * 14:30 status of oemof, highlights of 10 years
 * 15:00 user presentations: poster teasers
