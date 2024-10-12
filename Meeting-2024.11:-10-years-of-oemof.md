@@ -40,6 +40,17 @@ To keep the entry barrier low, we have no conference fees. Note that this also m
 - Julius Ellermann
 - Diana Maldonado
 
+## Topics for the parallel sessions on Thursday
+
+- Tutorials and teaching material for oemof
+- Documentation
+  - Modern style and design
+  - Contents and structuring of the examples and tutorials (connected to first topic)
+  - Example projects showcase
+- Strategic development goals for the next 10 years
+- How we harmonized multi-period and upfront invest
+- Creating tespy models for workflow integration
+
 ## Agenda (preliminary)
 
 ### Wednesday, 20th of November
@@ -57,8 +68,6 @@ To keep the entry barrier low, we have no conference fees. Note that this also m
 
 * 9:00: recap of Wednesday
 * 9:30: work in parallel user sessions (e.g. work on common problems or tutorials)
-    * Tutorials and Teaching Material
-    * TBD
 * 12:30: lunch break (self-paid)
 * 13:30: implications of user problems for the development of oemof
 * 17:00: selection of topics for hands-on on Friday
