@@ -20,6 +20,25 @@ To register, please write an email to [meetings@oemof.org](mailto:meetings@oemof
 
 To keep the entry barrier low, we have no conference fees. Note that this also means that all meals have to be self-paid.
 
+## Registrations
+
+### Posters and Presentations
+
+- Francesco Witte: Modeling decarbonization of process heat using tespy and oemof-solph
+- Patrik Schönfeldt: Linearised formulations of quadratic problems
+- Marco Obermeier: Home Energy Management using oemof
+- Lena Rosin: Robust optimisation
+- Ajay Upadhaya: MTRESS
+- Niels Lindner: Robustness and warm-starting techniques for oemof, and energy transition paths for the Berlin-Brandenburg area
+- Johannes Kochems: Coupling POMMES and AMIRIS. Combining an oemof.solph-based multi-period investment model with an agent-based power market model.
+- Pierre-Francois Duc: Modelling of components for Water-Energy-Food nexus in OPTIMG project
+
+### Co-Authors or topic to be announced
+
+- Lennart Schürmann
+- Eva Schischke
+- Julius Ellermann
+- Diana Maldonado
 
 ## Agenda (preliminary)
 
