@@ -42,7 +42,7 @@ To keep the entry barrier low, we have no conference fees. Note that this also m
 
 ## Topics collection for the parallel sessions on Thursday
 
-- More topics can/will be added during the meeting, please add a topic here, if you like to see one specifically
+More topics can/will be added during the meeting, please add a topic here, if you like to see one specifically
 
 - Tutorials and teaching material for oemof
 - Documentation
