@@ -67,7 +67,7 @@ More topics can/will be added during the meeting, please add a topic here, if yo
 * 15:15 poster session (with coffee)
 * 16:00 user presentations
 * 17:30 organisation of parallel sessions for Thursday morning
-* 18:00 leaving for dinner (self-paid). We have reserved seats at [Papa Rossi](https://paparossi.de/), about 15 minutes walk from DLR building A.
+* 18:00 leaving for dinner (self-paid). We have reserved tables at [Papa Rossi](https://paparossi.de/), about 15 minutes walk from DLR building A.
 
 ### Thursday, 21st of November
 
