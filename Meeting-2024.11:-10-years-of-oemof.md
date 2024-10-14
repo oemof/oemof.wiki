@@ -33,6 +33,7 @@ To keep the entry barrier low, we have no conference fees. Note that this also m
 - Johannes Kochems: Coupling POMMES and AMIRIS. Combining an oemof.solph-based multi-period investment model with an agent-based power market model.
 - Pierre-Francois Duc: Modelling of components for Water-Energy-Food nexus in OPTIMG project
 - Philipp Rosner: REVOL-E-TION: A Flexible and Scalable oemof Toolbox to Optimally Integrate Bidirectional EV Fleets in Local Energy Systems
+- Sarah Berendes: Using tsam with oemof
 
 ### Co-Authors or topic to be announced
 
