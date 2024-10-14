@@ -32,6 +32,7 @@ To keep the entry barrier low, we have no conference fees. Note that this also m
 - Niels Lindner: Robustness and warm-starting techniques for oemof, and energy transition paths for the Berlin-Brandenburg area
 - Johannes Kochems: Coupling POMMES and AMIRIS. Combining an oemof.solph-based multi-period investment model with an agent-based power market model.
 - Pierre-Francois Duc: Modelling of components for Water-Energy-Food nexus in OPTIMG project
+- Philipp Rosner: REVOL-E-TION: A Flexible and Scalable oemof Toolbox to Optimally Integrate Bidirectional EV Fleets in Local Energy Systems
 
 ### Co-Authors or topic to be announced
 
@@ -39,6 +40,8 @@ To keep the entry barrier low, we have no conference fees. Note that this also m
 - Eva Schischke
 - Julius Ellermann
 - Diana Maldonado
+- Brian Dietermann
+
 
 ## Topics collection for the parallel sessions on Thursday
 
