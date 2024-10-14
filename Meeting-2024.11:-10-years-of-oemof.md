@@ -81,7 +81,7 @@ More topics can/will be added during the meeting, please add a topic here, if yo
 
 ### Friday, 22nd of November
 * 09:00 Scanning of open issues + discussion
-* 10:00 Hackathon: parallel development, joint code review
+* 10:00 Hackathon: parallel development, joined code review
 * 12:00 Wrap Up & Feedback session
 
 (The space will stay open. You can stay and code or discuss until your train departs.)
