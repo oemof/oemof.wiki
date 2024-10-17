@@ -34,6 +34,8 @@ To keep the entry barrier low, we have no conference fees. Note that this also m
 - Pierre-Francois Duc: Modelling of components for Water-Energy-Food nexus in OPTIMG project
 - Philipp Rosner: REVOL-E-TION: A Flexible and Scalable oemof Toolbox to Optimally Integrate Bidirectional EV Fleets in Local Energy Systems
 - Sarah Berendes: Using tsam with oemof
+- Alexandro Steinert: National Research Data Infrastructure for Interdisciplinary Energy System Research
+- Paula Preuß: Critical vs. non-critical demand modelling
 
 ### Co-Authors or topic to be announced
 
@@ -42,6 +44,8 @@ To keep the entry barrier low, we have no conference fees. Note that this also m
 - Julius Ellermann
 - Diana Maldonado
 - Brian Dietermann
+- Jan Sören Schwarz
+- Elif Turhan
 
 
 ## Topics collection for the parallel sessions on Thursday
