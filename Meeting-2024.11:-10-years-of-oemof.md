@@ -76,6 +76,7 @@ More topics can/will be added during the meeting, please add a topic here, if yo
 
 ### Thursday, 21st of November
 
+* 8:15: a nice coffee at the Lambertiwochenmarkt for early birds
 * 9:00: recap of Wednesday
 * 9:30: work in parallel user sessions (e.g. work on common problems or tutorials)
 * 12:30: lunch break (self-paid)
