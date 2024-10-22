@@ -36,6 +36,9 @@ To keep the entry barrier low, we have no conference fees. Note that this also m
 - Sarah Berendes: Using tsam with oemof
 - Alexandro Steinert: National Research Data Infrastructure for Interdisciplinary Energy System Research
 - Paula Preuß: Critical vs. non-critical demand modelling
+- Rohith Bala Krishnan: Developing Synthetic load profiles using Markov Chain
+- Malte Fritz: Accessible optimization web dashboard for district heating systems using oemof.solph and streamlit
+- Jonas Freißmann: Open source web dashboard for the simulation, analysis and evaluation of heat pumps using TESPy and streamlit
 
 ### Co-Authors or topic to be announced
 
@@ -46,6 +49,7 @@ To keep the entry barrier low, we have no conference fees. Note that this also m
 - Brian Dietermann
 - Jan Sören Schwarz
 - Elif Turhan
+- Theresa Reinhardt
 
 
 ## Topics collection for the parallel sessions on Thursday
