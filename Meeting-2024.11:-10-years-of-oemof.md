@@ -87,7 +87,7 @@ More topics can/will be added during the meeting, please add a topic here, if yo
 * 13:30: implications of user problems for the development of oemof
 * 17:00: selection of topics for hands-on on Friday
 * 17:45: closing of the day
-* 19 pm: dinner (self-paid). We might visit [Patio](https://patio-oldenburg.de/).
+* 19 pm: dinner (self-paid).
 
 ### Friday, 22nd of November
 * 09:00 Scanning of open issues + discussion
