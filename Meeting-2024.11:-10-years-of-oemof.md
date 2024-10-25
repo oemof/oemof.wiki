@@ -40,7 +40,8 @@ To keep the entry barrier low, we have no conference fees. Note that this also m
 - Malte Fritz: Accessible optimization web dashboard for district heating systems using oemof.solph and streamlit
 - Jonas Freißmann: Open source web dashboard for the simulation, analysis and evaluation of heat pumps using TESPy and streamlit
 - Andreas Schuldei: Component Optimization with Automatic Differentiation
-
+- Alaa Alsleman: Szenario analysis in sustainable sector coupled urban districts with focus on temporal resolution - how hight must the granularity be?
+- Theresa Reinhardt: Considering Black Swan events in energy system optimisation
 
 ### Co-Authors or topic to be announced
 
@@ -51,7 +52,7 @@ To keep the entry barrier low, we have no conference fees. Note that this also m
 - Brian Dietermann
 - Jan Sören Schwarz
 - Elif Turhan
-- Theresa Reinhardt
+- Max Brahms
 
 
 ## Topics collection for the parallel sessions on Thursday
