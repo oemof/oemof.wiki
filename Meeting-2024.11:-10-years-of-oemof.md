@@ -22,7 +22,7 @@ To keep the entry barrier low, we have no conference fees. Note that this also m
 
 ## Registrations
 
-### Posters and Presentations
+### Posters, Pitches, and Presentations
 
 - Francesco Witte: Modeling decarbonization of process heat using tespy and oemof-solph
 - Patrik Schönfeldt: Linearised formulations of quadratic problems
@@ -42,6 +42,10 @@ To keep the entry barrier low, we have no conference fees. Note that this also m
 - Andreas Schuldei: Component Optimization with Automatic Differentiation
 - Alaa Alsleman: Szenario analysis in sustainable sector coupled urban districts with focus on temporal resolution - how hight must the granularity be?
 - Theresa Reinhardt: Considering Black Swan events in energy system optimisation
+- Gokarna Dhungel: Application of oemof to develop decarbonization strategies for higher educational institutes
+- Moritz Schiel: Introduction to the research project ENETRA 
+- Yovitza Romero Ramos: Optimization by using OEMOF in the manufacturing sector to enhance the energy and sustainability performance
+
 
 ### Co-Authors or topic to be announced
 
