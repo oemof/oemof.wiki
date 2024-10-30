@@ -45,6 +45,7 @@ To keep the entry barrier low, we have no conference fees. Note that this also m
 - Gokarna Dhungel: Application of oemof to develop decarbonization strategies for higher educational institutes
 - Moritz Schiel: Introduction to the research project ENETRA 
 - Yovitza Romero Ramos: Optimization by using OEMOF in the manufacturing sector to enhance the energy and sustainability performance
+- Jan-Henrik Bruhn: Rolling Horizon Framework for District Energy Management Systems
 
 
 ### Co-Authors or topic to be announced
