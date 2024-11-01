@@ -48,6 +48,7 @@ To keep the entry barrier low, we have no conference fees. Note that this also m
 - Jan-Henrik Bruhn: Rolling Horizon Framework for District Energy Management Systems
 - Marco Schmid: Application of the Multi-Period Investment Mode in LAEND (Life Cycle Assessment based Energy Decision Support Tool) for Hydrogen Hub Development
 - Daniel Niederhöfer: Optimizing Energy System Models Using Monte Carlo Simulations
+- Alexander Hill: Controllability Architecture for Energy Devices
 
 
 ### Co-Authors or topic to be announced
