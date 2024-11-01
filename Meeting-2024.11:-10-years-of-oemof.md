@@ -46,6 +46,8 @@ To keep the entry barrier low, we have no conference fees. Note that this also m
 - Moritz Schiel: Introduction to the research project ENETRA 
 - Yovitza Romero Ramos: Optimization by using OEMOF in the manufacturing sector to enhance the energy and sustainability performance
 - Jan-Henrik Bruhn: Rolling Horizon Framework for District Energy Management Systems
+- Marco Schmid: Application of the Multi-Period Investment Mode in LAEND (Life Cycle Assessment based Energy Decision Support Tool) for Hydrogen Hub Development
+- Daniel Niederhöfer: Optimizing Energy System Models Using Monte Carlo Simulations
 
 
 ### Co-Authors or topic to be announced
@@ -58,6 +60,8 @@ To keep the entry barrier low, we have no conference fees. Note that this also m
 - Jan Sören Schwarz
 - Elif Turhan
 - Max Brahms
+- Sunke Schlüters
+- Uwe Krien
 
 
 ## Topics collection for the parallel sessions on Thursday
