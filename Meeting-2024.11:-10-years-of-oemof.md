@@ -86,8 +86,8 @@ More topics can/will be added during the meeting, please add a topic here, if yo
 * 13:30 welcome
 * 14:00 status of oemof, highlights of 10 years
 * 14:30 user presentations: Two-minute-pitches
-    * Daniel Niederhöfer): TH Bingen): Optimizing Energy System Models Using Monte Carlo Simulations
-    * Theresa Reinhardt): Hochschule Nordhausen): Considering Black Swan events in energy system optimisation
+    * Daniel Niederhöfer (TH Bingen): Optimizing Energy System Models Using Monte Carlo Simulations
+    * Theresa Reinhardt (Hochschule Nordhausen): Considering Black Swan events in energy system optimisation
     * Lena Rosin (Fraunhofer UMSICHT): Robust optimisation
     * Marco Schmid (Hochschule Pforzheim): Application of the Multi-Period Investment Mode in LAEND (Life Cycle Assessment based Energy Decision Support Tool) for Hydrogen Hub Development
     * Moritz Schiel (RLI): Introduction to the research project ENETRA
