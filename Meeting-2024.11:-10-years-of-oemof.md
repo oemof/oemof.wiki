@@ -103,7 +103,7 @@ More topics can/will be added during the meeting, please add a topic here, if yo
     * Malte Fritz (FH Flensburg): Accessible optimization web dashboard for district heating systems using oemof.solph and streamlit
     * Philipp Rosner (TU München): REVOL-E-TION: A Flexible and Scalable oemof Toolbox to Optimally Integrate Bidirectional EV Fleets in Local Energy Systems
 * 15:00 poster session (including coffee break)
-* 16:00 user presentations, part 2
+* 16:00 user presentations: 10-minute-presentations
     * Alaa Alsleman (HTW Berlin): Szenario analysis in sustainable sector coupled urban districts with focus on temporal resolution - how hight must the granularity be?
     * Andreas Schuldei (Uni Lübeck): Component Optimization with Automatic Differentiation
     * Gokarna Dhungel (Hochschule Nordhausen): Application of oemof to develop decarbonization strategies for higher educational institutes
