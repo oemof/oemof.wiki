@@ -71,7 +71,7 @@ More topics can/will be added during the meeting, please add a topic here, if yo
 * 12:00 arrival and registration
 * 13:30 welcome
 * 14:00 status of oemof, highlights of 10 years
-* 14:30 user presentations: Two-minute-pitches
+* 14:30 user presentations: Two-minute-pitches (aka "visually supported introductory round")
     * Daniel Niederhöfer (TH Bingen): Optimizing Energy System Models Using Monte Carlo Simulations
     * Theresa Reinhardt (Hochschule Nordhausen): Considering Black Swan events in energy system optimisation
     * Lena Rosin (Fraunhofer UMSICHT): Robust optimisation
@@ -80,7 +80,7 @@ More topics can/will be added during the meeting, please add a topic here, if yo
     * Patrik Schönfeldt (DLR): Linearised formulations of quadratic problems
     * Rohith Bala Krishnan (Hochschule Nordhausen): Developing Synthetic load profiles using Markov Chain
     * Eva Schischke (Fraunhofer UMSICHT): tbd
-* 14:45 user presentations: Two-minute-pitches for posters
+* 14:45 user presentations: Two-minute-pitches for posters (aka "poster teasers")
     * Ajay Upadhaya (DLR): MTRESS
     * Alexander Hill (OFFIS): Controllability Architecture for Energy Devices
     * Alexandro Steinert (OFFIS, Uni Oldenburg): National Research Data Infrastructure for Interdisciplinary Energy System Research
