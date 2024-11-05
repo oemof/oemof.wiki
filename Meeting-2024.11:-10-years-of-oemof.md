@@ -85,10 +85,40 @@ More topics can/will be added during the meeting, please add a topic here, if yo
 * 12:00 arrival and registration
 * 13:30 welcome
 * 14:00 status of oemof, highlights of 10 years
-* 14:30 user presentations, part 1
-* 15:15 poster session (including coffee break)
-* 16:15 user presentations, part 2
-* 17:30 organisation of parallel sessions for Thursday morning
+* 14:30 user presentations: Two-minute-pitches
+    * Daniel Niederhöfer): TH Bingen): Optimizing Energy System Models Using Monte Carlo Simulations
+    * Theresa Reinhardt): Hochschule Nordhausen): Considering Black Swan events in energy system optimisation
+    * Lena Rosin (Fraunhofer UMSICHT): Robust optimisation
+    * Marco Schmid (Hochschule Pforzheim): Application of the Multi-Period Investment Mode in LAEND (Life Cycle Assessment based Energy Decision Support Tool) for Hydrogen Hub Development
+    * Moritz Schiel (RLI): Introduction to the research project ENETRA
+    * Patrik Schönfeldt (DLR): Linearised formulations of quadratic problems
+    * Rohith Bala Krishnan (Hochschule Nordhausen): Developing Synthetic load profiles using Markov Chain
+    * Eva Schischke (Fraunhofer UMSICHT): tbd
+* 14:45 user presentations: Two-minute-pitches for posters
+    * Ajay Upadhaya (DLR): MTRESS
+    * Alexander Hill (OFFIS): Controllability Architecture for Energy Devices
+    * Alexandro Steinert (OFFIS, Uni Oldenburg): National Research Data Infrastructure for Interdisciplinary Energy System Research
+    * Jan-Henrik Bruhn (OFFIS): Rolling Horizon Framework for District Energy Management Systems 
+    * Jonas Freißmann (FH Flensburg): Open source web dashboard for the simulation, analysis and evaluation of heat pumps using TESPy and streamlit
+    * Malte Fritz (FH Flensburg): Accessible optimization web dashboard for district heating systems using oemof.solph and streamlit
+    * Philipp Rosner (TU München): REVOL-E-TION: A Flexible and Scalable oemof Toolbox to Optimally Integrate Bidirectional EV Fleets in Local Energy Systems
+* 15:00 poster session (including coffee break)
+* 16:00 user presentations, part 2
+    * Alaa Alsleman (HTW Berlin): Szenario analysis in sustainable sector coupled urban districts with focus on temporal resolution - how hight must the granularity be?
+    * Andreas Schuldei (Uni Lübeck): Component Optimization with Automatic Differentiation
+    * Gokarna Dhungel (Hochschule Nordhausen): Application of oemof to develop decarbonization strategies for higher educational institutes
+    * Johannes Kochems (DLR): Coupling POMMES and AMIRIS. Combining an oemof.solph-based multi-period investment model with an agent-based power market model.
+    * Marco Obermeier (Ansbach University of Applied Sciences): Home Energy Management using oemof
+    * Niels Lindner (Zuse Institute Berlin): Robustness and warm-starting techniques for oemof, and energy transition paths for the Berlin-Brandenburg area
+    * Paula Preuß (RLI): Critical vs. non-critical demand modelling
+    * Pierre-Francois Duc (RLI): Modelling of components for Water-Energy-Food nexus in OPTIMG project
+    * Yovitza Romero Ramos (Uni Oldenburg): Optimization by using OEMOF in the manufacturing sector to enhance the energy and sustainability performance 
+* 17:30 organisation of parallel sessions for Thursday morning, pitches for prepared sessions
+    * Francesco Witte (DLR): Massflow based process heat models using tespy and oemof-solph
+    * Sarah Berendes (RLI): Using tsam with oemof
+    * On behalf of Antonieta Alcorta de Bronstein (Universität Vechta): Teaching material for oemof
+    * Alexandro Steinert (OFFIS, Uni Oldenburg): Research Data Management for Energy Systems
+    * (More spontaneous ideas.)
 * 18:00 leaving for dinner (self-paid). We have reserved tables at [Papa Rossi](https://paparossi.de/), about 15 minutes walk from DLR building A.
 
 ### Thursday, 21st of November
