@@ -6,20 +6,6 @@
   *   Friday: Mainframe Oldenburg (Bahnhofsplatz 10, next to central station)
 * As this is the anniversary meeting, the style will deviate from the standard developer meetings we typically have. It will be more like a user meeting.
 
-## Registration
-
-To get to know each other, we agreed that everybody should be part of a contribution. This includes a wide range of possibilities:
-
-* Pitch (presentation with one static slide, one minute)
-* Presentation (classical one, five minutes up to 15 minutes)
-* Poster (A3 to A0), please do also give a pitch
-* Co-authorship (be named in a contribution of someone else)
-
-To register, please write an email to [meetings@oemof.org](mailto:meetings@oemof.org). Please tell your name, your institution, what kind of contribution 
-(including title) you plan, and your nationality. (The latter is needed due to DLR regulations.) **The deadline for registrations is the 31st of October 2024.**
-
-To keep the entry barrier low, we have no conference fees. Note that this also means that all meals have to be self-paid.
-
 ## Registrations
 
 ### Posters, Pitches, and Presentations
