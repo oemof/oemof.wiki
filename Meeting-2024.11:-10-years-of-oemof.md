@@ -83,11 +83,11 @@ More topics can/will be added during the meeting, please add a topic here, if yo
 ### Wednesday, 20th of November
 
 * 12:00 arrival and registration
-* 14:00 welcome
-* 14:30 status of oemof, highlights of 10 years
-* 15:00 user presentations: poster teasers
-* 15:15 poster session (with coffee)
-* 16:00 user presentations
+* 13:30 welcome
+* 14:00 status of oemof, highlights of 10 years
+* 14:30 user presentations, part 1
+* 15:15 poster session (including coffee break)
+* 16:15 user presentations, part 2
 * 17:30 organisation of parallel sessions for Thursday morning
 * 18:00 leaving for dinner (self-paid). We have reserved tables at [Papa Rossi](https://paparossi.de/), about 15 minutes walk from DLR building A.
 
