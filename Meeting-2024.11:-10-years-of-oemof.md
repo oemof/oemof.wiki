@@ -69,15 +69,14 @@ More topics can/will be added during the meeting, please add a topic here, if yo
 ### Wednesday, 20th of November
 
 * 12:00 arrival and registration
-* 13:30 welcome
-* 14:00 status of oemof, highlights of 10 years
+* 13:30 welcome, introduction to the customs of the meeting and to the agenda
+* 14:00 status of oemof
 * 14:30 user presentations: Two-minute-pitches (aka "visually supported introductory round")
     * Daniel Niederhöfer (TH Bingen): Optimizing Energy System Models Using Monte Carlo Simulations
     * Theresa Reinhardt (Hochschule Nordhausen): Considering Black Swan events in energy system optimisation
     * Lena Rosin (Fraunhofer UMSICHT): Robust optimisation
     * Marco Schmid (Hochschule Pforzheim): Application of the Multi-Period Investment Mode in LAEND (Life Cycle Assessment based Energy Decision Support Tool) for Hydrogen Hub Development
     * Moritz Schiel (RLI): Introduction to the research project ENETRA
-    * Patrik Schönfeldt (DLR): Linearised formulations of quadratic problems
     * Rohith Bala Krishnan (Hochschule Nordhausen): Developing Synthetic load profiles using Markov Chain
     * Eva Schischke (Fraunhofer UMSICHT): tbd
 * 14:45 user presentations: Two-minute-pitches for posters (aka "poster teasers")
