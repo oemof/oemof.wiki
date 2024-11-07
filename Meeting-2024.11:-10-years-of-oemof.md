@@ -6,63 +6,6 @@
   *   Friday: Mainframe Oldenburg (Bahnhofsplatz 10, next to central station)
 * As this is the anniversary meeting, the style will deviate from the standard developer meetings we typically have. It will be more like a user meeting.
 
-## Registrations
-
-### Posters, Pitches, and Presentations
-
-- Francesco Witte: Modeling decarbonization of process heat using tespy and oemof-solph
-- Patrik Schönfeldt: Linearised formulations of quadratic problems
-- Marco Obermeier: Home Energy Management using oemof
-- Lena Rosin: Robust optimisation
-- Ajay Upadhaya: MTRESS
-- Niels Lindner: Robustness and warm-starting techniques for oemof, and energy transition paths for the Berlin-Brandenburg area
-- Johannes Kochems: Coupling POMMES and AMIRIS. Combining an oemof.solph-based multi-period investment model with an agent-based power market model.
-- Pierre-Francois Duc: Modelling of components for Water-Energy-Food nexus in OPTIMG project
-- Philipp Rosner: REVOL-E-TION: A Flexible and Scalable oemof Toolbox to Optimally Integrate Bidirectional EV Fleets in Local Energy Systems
-- Sarah Berendes: Using tsam with oemof
-- Alexandro Steinert: National Research Data Infrastructure for Interdisciplinary Energy System Research
-- Paula Preuß: Critical vs. non-critical demand modelling
-- Rohith Bala Krishnan: Developing Synthetic load profiles using Markov Chain
-- Malte Fritz: Accessible optimization web dashboard for district heating systems using oemof.solph and streamlit
-- Jonas Freißmann: Open source web dashboard for the simulation, analysis and evaluation of heat pumps using TESPy and streamlit
-- Andreas Schuldei: Component Optimization with Automatic Differentiation
-- Alaa Alsleman: Szenario analysis in sustainable sector coupled urban districts with focus on temporal resolution - how hight must the granularity be?
-- Theresa Reinhardt: Considering Black Swan events in energy system optimisation
-- Gokarna Dhungel: Application of oemof to develop decarbonization strategies for higher educational institutes
-- Moritz Schiel: Introduction to the research project ENETRA 
-- Yovitza Romero Ramos: Optimization by using OEMOF in the manufacturing sector to enhance the energy and sustainability performance
-- Jan-Henrik Bruhn: Rolling Horizon Framework for District Energy Management Systems
-- Marco Schmid: Application of the Multi-Period Investment Mode in LAEND (Life Cycle Assessment based Energy Decision Support Tool) for Hydrogen Hub Development
-- Daniel Niederhöfer: Optimizing Energy System Models Using Monte Carlo Simulations
-- Alexander Hill: Controllability Architecture for Energy Devices
-
-
-### Co-Authors or topic to be announced
-
-- Lennart Schürmann
-- Eva Schischke
-- Julius Ellermann
-- Diana Maldonado
-- Brian Dietermann
-- Jan Sören Schwarz
-- Elif Turhan
-- Max Brahms
-- Sunke Schlüters
-- Uwe Krien
-
-
-## Topics collection for the parallel sessions on Thursday
-
-More topics can/will be added during the meeting, please add a topic here, if you like to see one specifically
-
-- Tutorials and teaching material for oemof
-- Documentation
-  - Modern style and design
-  - Contents and structuring of the examples and tutorials (connected to first topic)
-  - Example projects showcase
-- Strategic development goals for the next 10 years
-- How we harmonized multi-period and upfront invest
-- Creating tespy models for workflow integration
 
 ## Agenda (preliminary)
 
@@ -78,7 +21,7 @@ More topics can/will be added during the meeting, please add a topic here, if yo
     * Marco Schmid (Hochschule Pforzheim): Application of the Multi-Period Investment Mode in LAEND (Life Cycle Assessment based Energy Decision Support Tool) for Hydrogen Hub Development
     * Moritz Schiel (RLI): Introduction to the research project ENETRA
     * Rohith Bala Krishnan (Hochschule Nordhausen): Developing Synthetic load profiles using Markov Chain
-    * Eva Schischke (Fraunhofer UMSICHT): tbd
+    * Eva Schischke (Fraunhofer UMSICHT): MILP models of small districts
 * 14:45 user presentations: Two-minute-pitches for posters (aka "poster teasers")
     * Ajay Upadhaya (DLR): MTRESS
     * Alexander Hill (OFFIS): Controllability Architecture for Energy Devices
@@ -98,7 +41,7 @@ More topics can/will be added during the meeting, please add a topic here, if yo
     * Paula Preuß (RLI): Critical vs. non-critical demand modelling
     * Pierre-Francois Duc (RLI): Modelling of components for Water-Energy-Food nexus in OPTIMG project
     * Yovitza Romero Ramos (Uni Oldenburg): Optimization by using OEMOF in the manufacturing sector to enhance the energy and sustainability performance 
-* 17:30 organisation of parallel sessions for Thursday morning, pitches for prepared sessions
+* 17:30 organisation of parallel sessions for Thursday morning, pitches for possible sessions
     * Francesco Witte (DLR): Massflow based process heat models using tespy and oemof-solph
     * Sarah Berendes (RLI): Using tsam with oemof
     * On behalf of Antonieta Alcorta Rosales: Teaching material for oemof
@@ -126,3 +69,17 @@ More topics can/will be added during the meeting, please add a topic here, if yo
 * 12:00 Wrap Up & Feedback session
 
 (The space will stay open. You can stay and code or discuss until your train departs.)
+
+
+## Topics collection for the parallel sessions on Thursday
+
+More topics can/will be added during the meeting, please add a topic here, if you like to see one specifically
+
+- Tutorials and teaching material for oemof
+- Documentation
+  - Modern style and design
+  - Contents and structuring of the examples and tutorials (connected to first topic)
+  - Example projects showcase
+- Strategic development goals for the next 10 years
+- How we harmonized multi-period and upfront invest
+- Creating tespy models for workflow integration
