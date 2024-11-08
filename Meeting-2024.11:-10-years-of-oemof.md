@@ -22,6 +22,7 @@
     * Moritz Schiel (RLI): Introduction to the research project ENETRA
     * Rohith Bala Krishnan (Hochschule Nordhausen): Developing Synthetic load profiles using Markov Chain
     * Eva Schischke (Fraunhofer UMSICHT): MILP models of small districts
+    * Francesco Witte: Massflow based process heat models using tespy and oemof-solph
 * 14:45 user presentations: Two-minute-pitches for posters (aka "poster teasers")
     * Ajay Upadhaya (DLR): MTRESS
     * Alexander Hill (OFFIS): Controllability Architecture for Energy Devices
@@ -42,7 +43,7 @@
     * Pierre-Francois Duc (RLI): Modelling of components for Water-Energy-Food nexus in OPTIMG project
     * Yovitza Romero Ramos (Uni Oldenburg): Optimization by using OEMOF in the manufacturing sector to enhance the energy and sustainability performance 
 * 17:30 organisation of parallel sessions for Thursday morning, pitches for possible sessions
-    * Francesco Witte (DLR): Massflow based process heat models using tespy and oemof-solph
+    * Francesco Witte (DLR): Refactoring of the oemof-solph readthedocs documentation
     * Sarah Berendes (RLI): Using tsam with oemof
     * On behalf of Antonieta Alcorta Rosales: Teaching material for oemof
     * Alexandro Steinert (OFFIS, Uni Oldenburg): Research Data Management for Energy Systems
@@ -51,17 +52,18 @@
 
 ### Thursday, 21st of November
 
-* 8:15: a nice coffee at the Lambertiwochenmarkt for early birds
-* 9:00: recap of Wednesday
-* 9:30: work in parallel user sessions (e.g. work on common problems or tutorials)
-  * Teaching material
-  * Research Data Management for Energy Systems
-  * (to be continued)
+* 08:15: a nice coffee at the Lambertiwochenmarkt for early birds (Bastwöste)
+* 09:00: recap of Wednesday
+* 09:30: work in parallel user sessions (e.g. pitch follow-up,user exchange, work on common problems, tutorials)
 * 12:30: lunch break (self-paid)
 * 13:30: implications of user problems for the development of oemof
-* 17:00: selection of topics for hands-on on Friday
+* 14:30: Mitgliederversammlung oemof e.V. (general assembly of the oemof association)
+* 15:00: celebration of 10 years oemof
+* 15:30: coffee break
+* 16:00: work in parallel user sessions (e.g. pitch follow-up,user exchange, work on common problems, tutorials)
+* 17:15: selection of topics for hands-on on Friday
 * 17:45: closing of the day
-* 19 pm: dinner (self-paid). We have reserved tables at [OLs Brauhaus](https://ols-brauerei.de/ols-brauhaus/), about 10 minutes walk from DLR building B.
+* 19:00: dinner (self-paid). We have reserved tables at [OLs Brauhaus](https://ols-brauerei.de/ols-brauhaus/), about 10 minutes walk from DLR building B.
 
 ### Friday, 22nd of November
 * 09:00 Scanning of open issues + discussion
@@ -69,7 +71,6 @@
 * 12:00 Wrap Up & Feedback session
 
 (The space will stay open. You can stay and code or discuss until your train departs.)
-
 
 ## Topics collection for the parallel sessions on Thursday
 
