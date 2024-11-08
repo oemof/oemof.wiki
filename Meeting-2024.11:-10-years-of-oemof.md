@@ -27,8 +27,8 @@
     * Alexander Hill (OFFIS): Controllability Architecture for Energy Devices
     * Alexandro Steinert (OFFIS, Uni Oldenburg): National Research Data Infrastructure for Interdisciplinary Energy System Research
     * Jan-Henrik Bruhn (OFFIS): Rolling Horizon Framework for District Energy Management Systems 
-    * Jonas Freißmann (FH Flensburg): Open source web dashboard for the simulation, analysis and evaluation of heat pumps using TESPy and streamlit
-    * Malte Fritz (FH Flensburg): Accessible optimization web dashboard for district heating systems using oemof.solph and streamlit
+    * Jonas Freißmann (HS Flensburg): Open source web dashboard for the simulation, analysis and evaluation of heat pumps using TESPy and streamlit
+    * Malte Fritz (HS Flensburg): Accessible optimization web dashboard for district heating systems using oemof.solph and streamlit
     * Philipp Rosner (TU München): REVOL-E-TION: A Flexible and Scalable oemof Toolbox to Optimally Integrate Bidirectional EV Fleets in Local Energy Systems
 * 15:00 poster session (including coffee break)
 * 16:00 user presentations: 10-minute-presentations
