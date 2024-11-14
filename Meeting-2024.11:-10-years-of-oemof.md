@@ -9,7 +9,7 @@
 
 ## Agenda (preliminary)
 
-### Wednesday, 20th of November
+### Wednesday, 20th of November (DLR Wechloy Building)
 
 * 12:00 arrival and registration
 * 13:30 welcome, introduction to the customs of the meeting and to the agenda
@@ -50,7 +50,7 @@
     * (More spontaneous ideas.)
 * 18:00 leaving for dinner (self-paid). We have reserved tables at [Papa Rossi](https://paparossi.de/), about 15 minutes walk from DLR building A.
 
-### Thursday, 21st of November
+### Thursday, 21st of November (Downtown, Markt 4-5)
 
 * 08:15: a nice coffee at the Lambertiwochenmarkt for early birds (Bastwöste)
 * 09:00: recap of Wednesday
@@ -58,14 +58,14 @@
 * 12:30: lunch break (self-paid)
 * 13:30: implications of user problems for the development of oemof
 * 14:30: Mitgliederversammlung oemof e.V. (general assembly of the oemof association)
-* 15:00: celebration of 10 years oemof
-* 15:30: coffee break
-* 16:00: work in parallel user sessions (e.g. pitch follow-up,user exchange, work on common problems, tutorials)
-* 17:15: selection of topics for hands-on on Friday
-* 17:45: closing of the day
+* 15:00: coffee break
+* 15:30: work in parallel user sessions (e.g. pitch follow-up,user exchange, work on common problems, tutorials)
+* 16:45: selection of topics for hands-on on Friday
+* 17:15: closing of the day + celebration of 10 years oemof
 * 19:00: dinner (self-paid). We have reserved tables at [OLs Brauhaus](https://ols-brauerei.de/ols-brauhaus/), about 10 minutes walk from DLR building B.
 
-### Friday, 22nd of November
+### Friday, 22nd of November (Bahnhofsplatz 10)
+
 * 09:00 Scanning of open issues + discussion
 * 10:00 Hackathon: parallel development, joined code review
 * 12:00 Wrap Up & Feedback session
