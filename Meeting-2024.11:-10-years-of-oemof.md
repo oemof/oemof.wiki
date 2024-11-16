@@ -52,7 +52,7 @@
 
 ### Thursday, 21st of November (Downtown, Markt 4-5)
 
-* 08:15: a nice coffee at the Lambertiwochenmarkt for early birds (Bastwöste)
+* 08:15: a nice coffee at the Lambertiwochenmarkt for early birds (Bastwöste). The venue is located directly at the market place.  
 * 09:00: recap of Wednesday
 * 09:30: work in parallel user sessions (e.g. pitch follow-up,user exchange, work on common problems, tutorials)
 * 12:30: lunch break (self-paid)
