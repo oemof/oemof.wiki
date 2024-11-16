@@ -45,7 +45,7 @@
 * 17:30 organisation of parallel sessions for Thursday morning, pitches for possible sessions
     * Francesco Witte (DLR): Refactoring of the oemof-solph readthedocs documentation
     * Sarah Berendes (RLI): Using tsam with oemof
-    * On behalf of Antonieta Alcorta Rosales: Teaching material for oemof
+    * On behalf of Antonieta Alcorta Rosales (Uni Vechta): Teaching material for oemof
     * Alexandro Steinert (OFFIS, Uni Oldenburg): Research Data Management for Energy Systems
     * (More spontaneous ideas.)
 * 18:00 leaving for dinner (self-paid). We have reserved tables at [Papa Rossi](https://paparossi.de/), about 15 minutes walk from DLR building A.
