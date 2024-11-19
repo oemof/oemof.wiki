@@ -56,7 +56,7 @@
 
 * 08:15: a nice coffee at the Lambertiwochenmarkt for early birds (Bastwöste). The venue is located directly at the market place.  
 * 09:00: recap of Wednesday
-* 09:30: work in parallel user sessions (e.g. pitch follow-up,user exchange, work on common problems, tutorials)
+* 09:15: work in parallel user sessions (e.g. pitch follow-up,user exchange, work on common problems, tutorials)
 * 12:30: lunch break (self-paid)
 * 13:30: implications of user problems for the development of oemof (find possible topics/ issues/ PRs to work at on Friday)
 * 14:30: Mitgliederversammlung oemof e.V. (general assembly of the oemof association)
@@ -86,3 +86,5 @@ More topics can/will be added during the meeting, please add a topic here, if yo
 - Strategic development goals for the next 10 years
 - How we harmonized multi-period and upfront invest
 - Creating tespy models for workflow integration
+
+
