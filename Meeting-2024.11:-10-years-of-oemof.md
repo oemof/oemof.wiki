@@ -76,6 +76,13 @@
 
 ## Topics collection for the parallel sessions on Thursday
 
+| Time          | Forum                              | Oval Office | B 3-03 |
+|---------------|------------------------------------|-------------|--------|
+| 09:15 - 10:00 | Teaching Materials: Target Groups  |             |        |
+| 10:00 - 10:45 | Teaching Materials: Formats        |             |        |
+| 11:00 - 11:45 | Teaching Materials: Content        |             |        |
+| 11:45 - 12:30 | Teaching Materials: Task Planning  |             |        |
+
 More topics can/will be added during the meeting, please add a topic here, if you like to see one specifically
 
 - Tutorials and teaching material for oemof
