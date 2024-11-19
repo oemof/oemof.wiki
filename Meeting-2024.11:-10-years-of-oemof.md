@@ -24,6 +24,7 @@
     * Eva Schischke (Fraunhofer UMSICHT): MILP models of small districts
     * Francesco Witte: Massflow based process heat models using tespy and oemof-solph
     * Lennart Schürmann: Development of a cellularity index and application to residential districts
+    * Antonella Giannitelli (Consolinno Energy GmbH): Run-time optimization with oemof-solph
 * 14:45 user presentations: Two-minute-pitches for posters (aka "poster teasers")
     * Ajay Upadhaya (DLR): MTRESS
     * Alexander Hill (OFFIS): Controllability Architecture for Energy Devices
