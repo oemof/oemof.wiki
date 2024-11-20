@@ -32,6 +32,7 @@ Minutes are documented here: https://cloud.oemof.org/s/pT47XJdAe7peY2R
     * Alexander Hill (OFFIS): Controllability Architecture for Energy Devices
     * Alexandro Steinert (OFFIS, Uni Oldenburg): National Research Data Infrastructure for Interdisciplinary Energy System Research
     * Jan-Henrik Bruhn (OFFIS): Rolling Horizon Framework for District Energy Management Systems
+    * Elif Turhan (DLR): Optimizing EV Charging Scenarios with oemof.solph
     * Philipp Rosner (TU München): REVOL-E-TION: A Flexible and Scalable oemof Toolbox to Optimally Integrate Bidirectional EV Fleets in Local Energy Systems
     * Jonas Freißmann (HS Flensburg): Open source web dashboard for the simulation, analysis and evaluation of heat pumps using TESPy and streamlit
     * Malte Fritz (HS Flensburg): Accessible optimization web dashboard for district heating systems using oemof.solph and streamlit
