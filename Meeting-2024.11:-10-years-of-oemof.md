@@ -9,6 +9,8 @@
 
 ## Agenda (preliminary)
 
+Minutes are documented here: https://cloud.oemof.org/s/pT47XJdAe7peY2R
+
 ### Wednesday, 20th of November (DLR Wechloy Building)
 
 * 12:00 arrival and registration
