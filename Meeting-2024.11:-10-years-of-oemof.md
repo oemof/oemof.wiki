@@ -42,7 +42,6 @@ Minutes are documented here: https://cloud.oemof.org/s/pT47XJdAe7peY2R
     * Andreas Schuldei (Uni Lübeck): Component Optimization with Automatic Differentiation
     * Gokarna Dhungel (Hochschule Nordhausen): Application of oemof to develop decarbonization strategies for higher educational institutes
     * Johannes Kochems (DLR): Coupling POMMES and AMIRIS. Combining an oemof.solph-based multi-period investment model with an agent-based power market model.
-    * Marco Obermeier (Ansbach University of Applied Sciences): Home Energy Management using oemof
     * Niels Lindner (Zuse Institute Berlin): Robustness and warm-starting techniques for oemof, and energy transition paths for the Berlin-Brandenburg area
     * Paula Preuß (RLI): Critical vs. non-critical demand modelling
     * Pierre-Francois Duc (RLI): Modelling of components for Water-Energy-Food nexus in OPTIMG project
