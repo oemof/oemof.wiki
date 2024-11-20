@@ -14,7 +14,7 @@ Minutes are documented here: https://cloud.oemof.org/s/pT47XJdAe7peY2R
 ### Wednesday, 20th of November (DLR Wechloy Building)
 
 * 12:00 arrival and registration
-* 13:30 welcome, introduction to the customs of the meeting and to the agenda
+* 13:50 welcome, introduction to the customs of the meeting and to the agenda
 * 14:00 status of oemof
 * 14:30 user presentations: One-minute-pitches (aka "visually supported introductory round")
     * Daniel Niederhöfer (TH Bingen): Optimizing Energy System Models Using Monte Carlo Simulations
