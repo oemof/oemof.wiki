@@ -95,5 +95,6 @@ More topics can/will be added during the meeting, please add a topic here, if yo
 - Strategic development goals for the next 10 years
 - How we harmonized multi-period and upfront invest
 - Creating tespy models for workflow integration
+- Investigating strategies to avoid energy wasting in converter loops at negative source variable_cost
 
 
