@@ -7,6 +7,32 @@
 
 ### Wednesday, 26th of February
 
+* 12:00 - 14:00: Arrival and registration
+* 14:00 - 14:30: Welcome, presentation of the agenda
+* 14:30 - 15:00: Pitch of topics + Update of tasks from 10 year meeting (what is it about, current state, next steps)
+* 15:00 - 17:00: Implementation sprint
+* 17:00 - 17:15: Sprint wrap up
+* 17:15 - 17:45: Planning of Thursday
+* ~18:30: Dinnner (self paid)
+
 ### Thursday, 27th of February
 
+* 08:30 - 09:00: Coffee
+* 09:00 - 12:00: Implementation sprint in parallel groups
+* 12:00 - 12:30: Sprint wrap up
+* 12:30 - 13:30: Lunch (self paid)
+* 13:30 - 14:30: Strategy discussion
+* 14:30 - 17:30: Implementation sprint in parallel groups
+* 17:30 - 18:00: Sprint wrap up + planning of Friday
+* ~18:30: Dinner (self paid)
+
 ### Friday, 28th of February
+
+* 08:30 - 09:00: Coffee
+* 09:00 - 12:00: Implementation sprint
+* 12:00 - 12:30: Feedback session
+* 12:30 - 13:30: Lunch (self paid)
+
+## Topic collection
+
+* 
