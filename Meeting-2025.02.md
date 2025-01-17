@@ -2,10 +2,13 @@
 
 * Date: **26.-28.02.2025**
 * Location: Flensburg, Germany
+  *   Wednesday: HS Flensburg WETI/Versatel Building, V 4.01 (Nordstraße 2, 24937 Flensburg)
+  *   Thursday: HS Flensburg Building H, H202-H205 (Kanzleistraße 91-93, 24943 Flensburg)
+  *   Friday: HS Flensburg Building H, H202-H205 (Kanzleistraße 91-93, 24943 Flensburg)
 
-## Agenda (tba)
+## Agenda (preliminary)
 
-### Wednesday, 26th of February
+### Wednesday, 26th of February (HS Flensburg WETI)
 
 * 12:00 - 14:00: Arrival and registration
 * 14:00 - 14:30: Welcome, presentation of the agenda
@@ -15,7 +18,7 @@
 * 17:15 - 17:45: Planning of Thursday
 * ~18:30: Dinnner (self paid)
 
-### Thursday, 27th of February
+### Thursday, 27th of February (HS Flensburg Building H on campus)
 
 * 08:30 - 09:00: Coffee
 * 09:00 - 12:00: Implementation sprint in parallel groups
@@ -26,7 +29,7 @@
 * 17:30 - 18:00: Sprint wrap up + planning of Friday
 * ~18:30: Dinner (self paid)
 
-### Friday, 28th of February
+### Friday, 28th of February (HS Flensburg Building H on campus)
 
 * 08:30 - 09:00: Coffee
 * 09:00 - 12:00: Implementation sprint
