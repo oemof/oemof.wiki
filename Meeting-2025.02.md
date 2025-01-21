@@ -39,3 +39,7 @@
 ## Topic collection
 
 * 
+
+## Participants
+
+* Patrik Schönfeldt (DLR, @p-snft)
