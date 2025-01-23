@@ -49,3 +49,4 @@
 * Malte Fritz (HS Flensburg, @maltefritz)
 * Jonas Freißmann (HS Flensburg, @jfreissmann)
 * Pierre-Francois Duc (RLI, @Bachibouzouk)
+* Sarah Berendes (RLI, @srhbrnds)
