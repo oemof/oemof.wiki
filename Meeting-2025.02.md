@@ -48,3 +48,4 @@
 * Patrik Schönfeldt (DLR, @p-snft)
 * Malte Fritz (HS Flensburg, @maltefritz)
 * Jonas Freißmann (HS Flensburg, @jfreissmann)
+* Pierre-Francois Duc (RLI, @Bachibouzouk)
