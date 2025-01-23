@@ -17,6 +17,7 @@
 * 17:00 - 17:15: Sprint wrap up
 * 17:15 - 17:45: Planning of Thursday
 * ~18:30: Dinnner (self paid)
+  * **Peter Pane**, Nordermarkt 1, 24937 Flensburg (https://peterpane.de/speisekarte/)
 
 ### Thursday, 27th of February (HS Flensburg Building H on campus)
 
@@ -28,6 +29,7 @@
 * 14:30 - 17:30: Implementation sprint in parallel groups
 * 17:30 - 18:00: Sprint wrap up + planning of Friday
 * ~18:30: Dinner (self paid)
+  * **Roter Hof**, Rote Str. 14, 24937 Flensburg (https://roterhof.de/wp-content/uploads/2024/01/Speisekarte_2024.pdf)
 
 ### Friday, 28th of February (HS Flensburg Building H on campus)
 
@@ -38,8 +40,10 @@
 
 ## Topic collection
 
-* 
+* Finish teaching material (beginner tutorials)
 
 ## Participants
 
 * Patrik Schönfeldt (DLR, @p-snft)
+* Malte Fritz (HS Flensburg, @maltefritz)
+* Jonas Freißmann (HS Flensburg, @jfreissmann)
