@@ -41,6 +41,7 @@
 ## Topic collection
 
 * Finish teaching material (beginner tutorials)
+*
 
 ## Participants
 
