@@ -50,3 +50,4 @@
 * Jonas Freißmann (HS Flensburg, @jfreissmann)
 * Pierre-Francois Duc (RLI, @Bachibouzouk)
 * Sarah Berendes (RLI, @srhbrnds)
+* Francesco Witte (DLR, @fwitte)
