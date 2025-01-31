@@ -51,3 +51,4 @@
 * Pierre-Francois Duc (RLI, @Bachibouzouk)
 * Sarah Berendes (RLI, @srhbrnds)
 * Francesco Witte (DLR, @fwitte)
+* Lena Rosin (Fraunhofer UMSICHT, @leroum)
