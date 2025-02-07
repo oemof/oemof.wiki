@@ -52,3 +52,4 @@
 * Sarah Berendes (RLI, @srhbrnds)
 * Francesco Witte (DLR, @fwitte)
 * Lena Rosin (Fraunhofer UMSICHT, @leroum)
+* Antonella Giannitelli (Consolinno Energy GmbH @AntonellaGia)
