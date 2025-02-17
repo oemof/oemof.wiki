@@ -41,7 +41,8 @@
 ## Topic collection
 
 * Finish teaching material (beginner tutorials)
-*
+* Indexes an time series aggregation
+* Results processing
 
 ## Participants
 
