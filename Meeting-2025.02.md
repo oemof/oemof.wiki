@@ -55,3 +55,4 @@
 * Lena Rosin (Fraunhofer UMSICHT, @leroum)
 * Antonella Giannitelli (Consolinno Energy GmbH @AntonellaGia)
 * Uwe Krien (Fraunhofer IFAM. [@uvchik](https://github.com/uvchik))
+* Stephan Günther (Uni Bremen, [@gnn](https://github.com/gnn))
