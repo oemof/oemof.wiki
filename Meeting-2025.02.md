@@ -26,7 +26,7 @@
 * 12:00 - 12:30: Sprint wrap up
 * 12:30 - 13:30: Lunch (self paid)
 * 13:30 - 14:30: Strategy discussion, including [general assembly 2025 of the oemof association](https://github.com/oemof/oemof/issues/127)
-* 14:30 - 17:30: Implementation sprint in parallel groups
+* 14:30 - 17:30: Implementation sprint in parallel groups, parallel: [public oemof AMA](https://cloud.oemof.org/call/sop5cahd)
 * 17:30 - 18:00: Sprint wrap up + planning of Friday
 * ~18:30: Dinner (self paid)
   * **Roter Hof**, Rote Str. 14, 24937 Flensburg (https://roterhof.de/wp-content/uploads/2024/01/Speisekarte_2024.pdf)
