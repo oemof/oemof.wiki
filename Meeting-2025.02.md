@@ -56,3 +56,4 @@
 * Antonella Giannitelli (Consolinno Energy GmbH @AntonellaGia)
 * Uwe Krien (Fraunhofer IFAM. [@uvchik](https://github.com/uvchik))
 * Stephan Günther (Uni Bremen, [@gnn](https://github.com/gnn))
+* Daniel Niederhöfer (TH Bingen, [@Danielnied](https://github.com/Danielnied/))
