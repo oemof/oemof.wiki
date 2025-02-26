@@ -45,6 +45,7 @@
 * Indexes an time series aggregation
 * Results processing
 * Solver
+* oemof-tabular
 
 ## Participants
 
