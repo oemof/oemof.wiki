@@ -46,6 +46,8 @@
 * Results processing
 * Solver
 * oemof-tabular
+* Alternative to pyomo
+* New package: exerpy
 
 ## Participants
 
