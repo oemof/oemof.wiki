@@ -67,4 +67,4 @@
 
 ## Meeting notes
 
-https://cloud.oemof.org/s/TGCn54sAjapg9td
+https://cloud.oemof.org/s/KZRQSj8nw2kM3nx
