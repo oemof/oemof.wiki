@@ -49,6 +49,7 @@
 * Alternative to pyomo
 * New package: exerpy
 * oemof-visio
+* High-level components
 
 ## Participants
 
