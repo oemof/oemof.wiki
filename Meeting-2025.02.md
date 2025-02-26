@@ -48,6 +48,7 @@
 * oemof-tabular
 * Alternative to pyomo
 * New package: exerpy
+* oemof-visio
 
 ## Participants
 
