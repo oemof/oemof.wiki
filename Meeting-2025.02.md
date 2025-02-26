@@ -41,6 +41,7 @@
 ## Topic collection
 
 * Finish teaching material (beginner tutorials)
+* Complete the documentation refactoring
 * Indexes an time series aggregation
 * Results processing
 * Solver
