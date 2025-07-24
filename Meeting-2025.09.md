@@ -36,3 +36,4 @@ This meeting is in preparation now to be held from 15-17 September in Berlin by 
 
 * Patrik Schönfeldt (DLR)
 * Pierre-Francois Duc (RLI)
+* Marie-Claire Gering (RLI)
