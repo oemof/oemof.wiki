@@ -35,3 +35,4 @@ This meeting is in preparation now to be held from 15-17 September in Berlin by 
 ## Attendees
 
 * Patrik Schönfeldt (DLR)
+* Pierre-Francois Duc (RLI)
