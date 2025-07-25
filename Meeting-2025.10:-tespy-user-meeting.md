@@ -13,14 +13,12 @@ latest TESPy features, and shape the future of the project.
 ## Date and Venue
 
 - Location: Flensburg University
-- Date: 13.10. to 15.10. or 15.10. to 17.10, in any case: noon to noon, please
-  specify your preference on the dates during registration
+- Date: 13.10. to 15.10. or 15.10. to 17.10 (will be decided based on first registrations preferences)
 
 ## Registration
 
-Please register through this form: https://cloud.oemof.org/apps/forms/s/dniXd9EZ7YoErzp3NfJ3WHG7
-
-Participation is free of charge, breakfast/lunch/dinner are self-paid, coffee and cookies will be available
+- Please register through this form: https://cloud.oemof.org/apps/forms/s/dniXd9EZ7YoErzp3NfJ3WHG7
+- Participation is free of charge, breakfast/lunch/dinner are self-paid, coffee and cookies will be available
 
 ## Draft Agenda
 
@@ -44,7 +42,7 @@ Participation is free of charge, breakfast/lunch/dinner are self-paid, coffee an
 ## Topic collection
 
 This is a list of possible topics for the tutorials and the hackathons. You are
-invited to send your own wishes/ideas with your registration.
+invited to send your own topics, wishes, ideas with your registration.
 
 ### Tutorial topics
 
