@@ -12,7 +12,7 @@ This meeting is in preparation now to be held from 15-17 September in Berlin by 
 * **16:30** User presentations (continued)
 * **18:00** Leaving for dinner (self-paid)
 
-## Tuesday, 16th of November
+## Tuesday, 16th of September
 
 * **09:00** Recap of Wednesday, Group picture
 * **09:30** Status of oemof and its packages
@@ -24,7 +24,7 @@ This meeting is in preparation now to be held from 15-17 September in Berlin by 
 * **17:00** Formation of task forces to work on oemof packages
 * **18:00** Leaving for dinner (self-paid)
 
-## Wednesday, 17th of November
+## Wednesday, 17th of September
 
 * **09:00** Recap of Thursday
 * **09:30** Tutored hackathon pt. 2: Transfer to oemof packages
