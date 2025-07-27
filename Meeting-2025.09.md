@@ -5,8 +5,8 @@ This meeting is in preparation now to be held from 15-17 September in Berlin by 
 ## Monday, 15th of September
 
 * **13:00** Registration and welcome
-* **13:30** User presentations: One-minute poster teasers
-* **13:45** Poster session
+* **13:30** User pitches (limit of two minutes)
+* **13:45** Lobby session (group discussions about pitched topics)
 * **14:45** User presentations: each 10 minutes talk, 5 minutes discussion
 * **16:15** Break
 * **16:30** User presentations (continued)
