@@ -1,5 +1,9 @@
 This meeting is in preparation now to be held from 15-17 September in Berlin by the RLI
 
+## Registration
+
+To register, you can either add your name to list of participants below, or write an email to [meetings@oemof.org](mailto:meetings@oemof.org).
+
 # Agenda (preliminary)
 
 ## Monday, 15th of September
