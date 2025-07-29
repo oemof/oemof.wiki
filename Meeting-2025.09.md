@@ -3,7 +3,7 @@
 ## Date and venue
 
 - September 15. to 17.
-- Berlin (exact location to be announced)
+- Seminarraum WH C 236 am Campus Wilhelminenhof Wilhelminenhofstraße 75A, Oberschöneweide, 12459 Berlin, Germany
 
 ## Registration
 
