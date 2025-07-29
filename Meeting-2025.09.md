@@ -14,29 +14,32 @@ To register, you can either add your name to list of participants below, or writ
 ## Monday, 15th of September
 
 * **13:00** Registration and welcome
-* **13:30** User pitches (limit of two minutes)
-* **13:45** Lobby session (group discussions about pitched topics)
-* **14:45** User presentations: each 10 minutes talk, 5 minutes discussion
+* **13:30** 1st session, concise presentation of development since last meeting and gathering of current topics for hackathons
+* **14:30** Break
+* **14:45** 2nd session
 * **16:15** Break
-* **16:30** User presentations (continued)
+* **16:30** 3rd session if needed or continuation of work from 2nd session
+* **17:30** Sessions wrapup
 * **18:00** Leaving for dinner (self-paid)
 
 ## Tuesday, 16th of September
 
-* **09:00** Recap of Wednesday, Group picture
+* **09:00** Recap of Monday, Group picture
 * **09:30** Status of oemof and its packages
-* **10:00** Tutorial session
+* **10:00** 4th session (suggestion: postprocessing of results topics)
 * **11:30** Discussion of common problems and possible solutions
-* **12:00** Lunch break (self-paid)
+* **12:00** Lunch break (self-paid) at HTW Mensa
 * **13:00** Formation of task forces to work on common problems
-* **13:30** Tutored hackathon pt. 1: Improvement of user models
-* **17:00** Formation of task forces to work on oemof packages
+* **13:30** 5th session
+* **15:00** Break
+* **15:15** 6th session (suggestion: How can one use the new SubNetwork classes)
+* **17:45** Wrapup
 * **18:00** Leaving for dinner (self-paid)
 
 ## Wednesday, 17th of September
 
-* **09:00** Recap of Thursday
-* **09:30** Tutored hackathon pt. 2: Transfer to oemof packages
+* **09:00** Recap of Tuesday
+* **09:30** 7th session (suggestion: make sure the solver alternative to cbc are easily installable for newbees)
 * **11:30** Summary and lessons learned
 
 
