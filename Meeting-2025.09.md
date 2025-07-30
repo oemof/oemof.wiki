@@ -7,7 +7,7 @@
 
 ## Registration
 
-To register, you can either add your name to list of participants below, or write an email to [meetings@oemof.org](mailto:meetings@oemof.org).
+To register, you can either add your name to list of participants below, use [the oemof meeting registration form](https://cloud.oemof.org/apps/forms/s/tLaCbd5MqsZNYTYWpWzKKTkJ), or write an email to [meetings@oemof.org](mailto:meetings@oemof.org).
 
 # Agenda (preliminary)
 
