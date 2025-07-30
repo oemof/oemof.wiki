@@ -14,11 +14,11 @@ To register, you can either add your name to list of participants below, use [th
 ## Monday, 15th of September
 
 * **13:00** Registration and welcome
-* **13:30** 1st session, concise presentation of development since last meeting and gathering of current topics for hackathons
+* **13:30** 1st session: Presentation of development since last meeting and gathering of current topics for hackathons
 * **14:30** Break
-* **14:45** 2nd session
+* **14:45** 2nd session: Drafting next steps for upcoming hackathons
 * **16:15** Break
-* **16:30** 3rd session if needed or continuation of work from 2nd session
+* **16:30** 3rd session: hackathon in sub-groups
 * **17:30** Sessions wrapup
 * **18:00** Leaving for dinner (self-paid)
 
