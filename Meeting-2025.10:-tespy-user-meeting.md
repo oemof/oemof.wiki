@@ -53,6 +53,7 @@ invited to send your own topics, wishes, ideas with your registration.
 - New components and how to use them
   - MovingBoundaryHeatExchanger
   - PolynomialCompressor
+- collaboration through git + GitHub
 
 ### Hackathon topics
 
