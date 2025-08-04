@@ -49,3 +49,4 @@ To register, you can either add your name to list of participants below, use [th
 * Patrik Schönfeldt (DLR)
 * Pierre-Francois Duc (RLI)
 * Marie-Claire Gering (RLI)
+* Eva Schischke (Fraunhofer UMSICHT)
