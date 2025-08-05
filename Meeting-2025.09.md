@@ -51,3 +51,4 @@ To register, you can either add your name to list of participants below, use [th
 * Marie-Claire Gering (RLI)
 * Eva Schischke (Fraunhofer UMSICHT)
 * Lennart Schürmann (Fraunhofer UMSICHT)
+* Sarah Berendes (RLI)
