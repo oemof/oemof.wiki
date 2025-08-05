@@ -50,3 +50,4 @@ To register, you can either add your name to list of participants below, use [th
 * Pierre-Francois Duc (RLI)
 * Marie-Claire Gering (RLI)
 * Eva Schischke (Fraunhofer UMSICHT)
+* Lennart Schürmann (Fraunhofer UMSICHT)
