@@ -21,6 +21,7 @@ To register, you can either add your name to list of participants below, use [th
 * **16:30** 3rd session: hackathon in sub-groups
 * **17:30** Sessions wrapup
 * **18:00** Leaving for dinner (self-paid)
+* **18:30** Dinner at [SORA](https://www.openstreetmap.org/node/2912884797#map=19/52.506251/13.465456) (Vietnamese, vegan)
 
 ## Tuesday, 16th of September
 
@@ -35,6 +36,7 @@ To register, you can either add your name to list of participants below, use [th
 * **15:15** 6th session (suggestion: How can one use the new SubNetwork classes)
 * **17:45** Wrapup
 * **18:00** Leaving for dinner (self-paid)
+* **18:30** Dinner at [Spaccanapoli Nr 12](https://www.openstreetmap.org/node/9251147617#map=19/52.508290/13.463514) (Italian, vegan options)
 
 ## Wednesday, 17th of September
 
