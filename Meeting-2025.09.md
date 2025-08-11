@@ -55,3 +55,4 @@ To register, you can either add your name to list of participants below, use [th
 * Lennart Schürmann (Fraunhofer UMSICHT)
 * Sarah Berendes (RLI)
 * Bachirou DJIBO BOUBE (RLI)
+* Uwe Krien (Fraunhofer IFAM) - Monday/Tuesday
