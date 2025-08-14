@@ -59,3 +59,4 @@ To register, you can either add your name to list of participants below, use [th
 * Alaa Alsleman
 * Max-Jonathan Libberoth (RLI)
 * Rijas Shamsudheen
+* Maximilian Hillen (DLR)
