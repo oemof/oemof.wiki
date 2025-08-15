@@ -30,8 +30,9 @@ latest TESPy features, and shape the future of the project.
 
 ### Day 2
 
-- Tutorials part 1
-- Tutorials part 2
+- User tutorials part 1
+- User tutorials part 2
+- tespy development roadmap
 - Hackathon part 1
 
 ### Day 3
