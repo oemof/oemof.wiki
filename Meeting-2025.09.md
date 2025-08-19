@@ -60,3 +60,4 @@ To register, you can either add your name to list of participants below, use [th
 * Max-Jonathan Libberoth (RLI)
 * Rijas Shamsudheen
 * Maximilian Hillen (DLR)
+* Antonella Giannitelli (Consolinno Energy)
