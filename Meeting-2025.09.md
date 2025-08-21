@@ -61,3 +61,4 @@ To register, you can either add your name to list of participants below, use [th
 * Rijas Shamsudheen
 * Maximilian Hillen (DLR)
 * Antonella Giannitelli (Consolinno Energy)
+* Monika Orlowski (IÖW, only on the 17th)
