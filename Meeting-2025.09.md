@@ -64,3 +64,7 @@ To register, you can either add your name to list of participants below, use [th
 * Monika Orlowski (IÖW, only on the 17th)
 * Malte Fritz (HS Flensburg)
 * Jonas Freißmann (HS Flensburg)
+
+## Topics
+* Subnetworks (cf. https://github.com/oemof/oemof-network/pull/53)
+* Time zone aware time index in demandlib? (cf. https://github.com/oemof/demandlib/issues/80)
