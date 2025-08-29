@@ -12,8 +12,8 @@ latest TESPy features, and shape the future of the project.
 
 ## Date and Venue
 
-- Location: Flensburg University
-- Date: 13.10. to 15.10.
+- Location: Flensburg University of Applied Sciences, Kanzleistraße 91-93, 24943 Flensburg
+- Dates: 13.10. to 15.10.
 
 ## Registration
 
