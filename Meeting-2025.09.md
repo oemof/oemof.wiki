@@ -68,3 +68,4 @@ To register, you can either add your name to list of participants below, use [th
 ## Topics
 * Subnetworks (cf. https://github.com/oemof/oemof-network/pull/53)
 * Time zone aware time index in demandlib? (cf. https://github.com/oemof/demandlib/issues/80)
+* Properly document thoughts for multi-period investments (https://github.com/oemof/oemof-solph/pull/1183, there is at https://github.com/flixOpt/flixopt to learn from our ideas.)
