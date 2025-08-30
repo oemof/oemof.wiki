@@ -30,8 +30,9 @@ latest TESPy features, and shape the future of the project.
 
 ### Day 2
 
+- Debugging your models with tespy v0.9
+- Model compressors according to datasheets: The PolynomialCompressor class
 - User tutorials part 1
-- User tutorials part 2
 - tespy development roadmap
 - Hackathon part 1
 
@@ -48,7 +49,6 @@ invited to send your own topics, wishes, ideas with your registration.
 ### Tutorial topics
 
 - Introductory tutorial
-- Debugging your models with tespy v0.9
 - What you can do with UserDefinedEquations
 - Integrate tespy models in (automated) workflows
 - New components and how to use them
