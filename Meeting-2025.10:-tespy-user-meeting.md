@@ -24,22 +24,33 @@ latest TESPy features, and shape the future of the project.
 
 ### Day 1
 
-- Get together
-- tespy status quo and roadmap
-- project/model pitches from the community
+- 12:00 lunch for early arrives
+- 13:00 welcome coffee and socializing
+- 14:00 agenda update and topic overview
+- 14:15 recent developments in tespy and development roadmap, collection of tutorial and hackathon topics
+- 15:00 break
+- 15:30 project and model pitches from the community
+- 17:15 wrap up and planning of the next day
 
 ### Day 2
 
-- Debugging your models with tespy v0.9
-- Model compressors according to datasheets: The PolynomialCompressor class
-- User tutorials part 1
-- tespy development roadmap
-- Hackathon part 1
+- 09:00 coffee
+- 09:15 tutorial session 1: Debugging your models with tespy v0.9
+- 10:30 break, group picture
+- 11:00 tutorial session 2: Model compressors according to datasheets: The PolynomialCompressor class
+- 12:30 lunch
+- 13:30 tutorial session 3: open for topic suggestion
+- 15:00 break
+- 15:30 hackathon parts 1 + 2: open for topic suggestion
+- 17:30 wrap up and planning of next day
 
 ### Day 3
 
-- Hackathon part 2
-- Closing
+- 09:00 coffee
+- 09:15 hackathon part 3: open for topic suggestion
+- 10:45 break
+- 11:00 wrap up and planning of next meeting
+- 12:00 farewell
 
 ## Topic collection
 
