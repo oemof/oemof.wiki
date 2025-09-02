@@ -31,6 +31,7 @@ latest TESPy features, and shape the future of the project.
 - 15:00 break
 - 15:30 project and model pitches from the community
 - 17:15 wrap up and planning of the next day
+- 18:00 leaving for dinner
 
 ### Day 2
 
@@ -43,6 +44,7 @@ latest TESPy features, and shape the future of the project.
 - 15:00 break
 - 15:30 hackathon parts 1 + 2: open for topic suggestion
 - 17:30 wrap up and planning of next day
+- 18:00 leaving for dinner
 
 ### Day 3
 
@@ -50,7 +52,7 @@ latest TESPy features, and shape the future of the project.
 - 09:15 hackathon part 3: open for topic suggestion
 - 10:45 break
 - 11:00 wrap up and planning of next meeting
-- 12:00 farewell
+- 12:00 farewell, lunch for who likes to stay a bit longer
 
 ## Topic collection
 
@@ -80,7 +82,6 @@ invited to send your own topics, wishes, ideas with your registration.
     - HeatExchanger, Condenser, MovingBoundaryHeatExchanger
     - Compressor, PolynomialCompressor
     - Turbine, SteamTurbine
-- Quantities and units for all parameters of connections and components
 - REFPROP mixtures: dewline and bubble line temperature/pressure
 - Disentangling set_attr methods of components and connections
 - Alternative fluid property back-ends
