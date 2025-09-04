@@ -21,7 +21,7 @@ To register, you can either add your name to list of participants below, use [th
 * **16:30** 3rd session: hackathon in sub-groups
 * **17:30** Sessions wrapup
 * **18:00** Leaving for dinner (self-paid)
-* **18:30** Dinner at [SORA](https://www.openstreetmap.org/node/2912884797#map=19/52.506251/13.465456) (Vietnamese, vegan) (resonsible person @srhbrnds) 
+* **18:30** Dinner at [SORA](https://www.openstreetmap.org/node/2912884797#map=19/52.506251/13.465456) (Vietnamese, vegan) (resonsible person Sarah Berendes) 
 
 ## Tuesday, 16th of September
 
