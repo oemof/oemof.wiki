@@ -29,7 +29,7 @@ latest TESPy features, and shape the future of the project.
 - 14:00 agenda update and topic overview
 - 14:15 recent developments in tespy and development roadmap, collection of tutorial and hackathon topics
 - 15:00 break
-- 15:30 project and model pitches from the community
+- 15:30 project and model pitches from the community, introductory tutorials
 - 17:15 wrap up and planning of the next day
 - 18:00 leaving for dinner
 
