@@ -1,14 +1,14 @@
 # Join the first TESPy Community Meeting!
 
-Connect with fellow users and developers to exchange ideas, learn about the
-latest TESPy features, and shape the future of the project.
+Connect with fellow users and developers to exchange ideas, learn about the latest TESPy features, and shape the future of the project. The meeting **is open to everyone interested in TESPy – whether you’re just starting out or have been using it for years.**
 
 ## What to Expect
 
 - Insights into TESPy’s current status and roadmap
 - Project/model pitches from the community
-- Hands-on tutorials (intro to advanced topics)
-- A collaborative hackathon to develop new features and improve documentation
+- Hands-on tutorials for basic and advanced topics
+- A collaborative hackathon to learn how to and to develop new features, improve documentation etc..
+- You don’t need to be an expert to join - in fact, beginners are especially welcome!
 
 ## Date and Venue
 
@@ -42,14 +42,14 @@ latest TESPy features, and shape the future of the project.
 - 12:30 lunch
 - 13:30 tutorial session 3: open for topic suggestion
 - 15:00 break
-- 15:30 hackathon parts 1 + 2: open for topic suggestion
+- 15:30 tutored hackathon parts 1 + 2: open for topic suggestion
 - 17:30 wrap up and planning of next day
 - 18:00 leaving for dinner
 
 ### Day 3
 
 - 09:00 coffee
-- 09:15 hackathon part 3: open for topic suggestion
+- 09:15 tutored hackathon part 3: open for topic suggestion
 - 10:45 break
 - 11:00 wrap up and planning of next meeting
 - 12:00 farewell, lunch for who likes to stay a bit longer
