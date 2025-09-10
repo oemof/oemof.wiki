@@ -65,6 +65,7 @@ To register, you can either add your name to list of participants below, use [th
 * Malte Fritz (HS Flensburg)
 * Jonas Freißmann (HS Flensburg)
 * Stephan Günther (Uni Bremen)
+* Daniel Niederhöfer (TH Bingen)
 
 ## Topics
 * Subnetworks (cf. https://github.com/oemof/oemof-network/pull/53)
