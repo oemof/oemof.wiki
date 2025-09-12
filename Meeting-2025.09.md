@@ -25,11 +25,11 @@ To register, you can either add your name to list of participants below, use [th
 
 ## Tuesday, 16th of September
 
-* **09:00** Recap of Monday, Group picture
+* **09:00** Recap of Monday
 * **09:30** Status of oemof and its packages
 * **10:00** 4th session (suggestion: postprocessing of results topics)
 * **11:30** Discussion of common problems and possible solutions
-* **12:00** Lunch break (self-paid) at HTW Mensa
+* **12:00** (Group picture) Lunch break (self-paid) at HTW Mensa
 * **13:00** Formation of task forces to work on common problems
 * **13:30** 5th session
 * **15:00** Break
@@ -46,6 +46,20 @@ To register, you can either add your name to list of participants below, use [th
 
 
 # Organisational
+
+## Access the venue
+
+The HTW is still in summer break mode and we probably need to go through the porter (entrance B) in groups
+
+## Internet access
+There is euduroam WIFI access.
+
+## Coffee/tea/snacks 
+We unfortunately can't provide those, everyone has to plan for their needs, bring coffee mugs.
+
+## Electricity access
+There are multiplugs to charge your laptops, we cannot make sure there are no blackout.
+
 ## Attendees
 
 * Patrik Schönfeldt (DLR)
