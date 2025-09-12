@@ -92,3 +92,4 @@ There are multiplugs to charge your laptops, we cannot make sure there are no bl
 * Subnetworks (cf. https://github.com/oemof/oemof-network/pull/53)
 * Time zone aware time index in demandlib? (cf. https://github.com/oemof/demandlib/issues/80)
 * Properly document thoughts for multi-period investments (https://github.com/oemof/oemof-solph/pull/1183, there is at https://github.com/flixOpt/flixopt to learn from our ideas.)
+* Results handling and filtering (cf. https://github.com/oemof/oemof-solph/pull/1195 and https://github.com/oemof/oemof-solph/pull/1209)
