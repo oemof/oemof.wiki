@@ -49,12 +49,12 @@ To register, you can either add your name to list of participants below, use [th
 
 ## Access the venue
 
+You can reach the HTW with sbahn (S9, S8, S45,S46,S47, S85, even some regio trains) until Schöneweide and then tram 60 (direction Friedrichshagen, Altes Wasserwerk) or 67 (direction Freizeit- und Erholungszentrum) until the stop "Rathenaustr./HTW" the HTW is on the right when you keep walking 2min in the same direction the tram came.
+
+
 The HTW is still in summer break mode and we probably need to go through the porter (entrance B where the little oemof symbol and the i are on the map) in groups
 
-<img width="841" height="645" alt="g7624" src="https://github.com/user-attachments/assets/b3c1d2d4-a3de-4190-b7c1-ca8c1467f2aa" />
-
-Reach HTW with sbahn until schöneweide and then tram 60 (Friedrichshagen, Altes Wasserwerk) or 67 (Freizeit- und Erholungszentrum) until the stop "Rathenaustr./HTW" the HTW is on the right when you keep walking 2min in the same direction the tram came.
-
+<img width="841" height="645" alt="access map" src="https://github.com/user-attachments/assets/b3c1d2d4-a3de-4190-b7c1-ca8c1467f2aa" />
 
 ## Internet access
 There is euduroam WIFI access.
