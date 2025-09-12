@@ -49,6 +49,8 @@ To register, you can either add your name to list of participants below, use [th
 
 ## Access the venue
 
+Seminarraum WH C 236 am Campus Wilhelminenhof Wilhelminenhofstraße 75A, Oberschöneweide, 12459 Berlin, Germany
+
 You can reach the HTW with sbahn (S9, S8, S45,S46,S47, S85, even some regio trains) until Schöneweide and then tram 60 (direction Friedrichshagen, Altes Wasserwerk) or 67 (direction Freizeit- und Erholungszentrum) until the stop "Rathenaustr./HTW" the HTW is on the right when you keep walking 2min in the same direction the tram came.
 
 
