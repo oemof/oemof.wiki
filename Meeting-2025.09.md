@@ -74,6 +74,7 @@ There are multiplugs to charge your laptops, we cannot make sure there are no bl
 * Marie-Claire Gering (RLI)
 * Eva Schischke (Fraunhofer UMSICHT)
 * Lennart Schürmann (Fraunhofer UMSICHT)
+* Lena Rosin (Fraunhofer UMSICHT)
 * Sarah Berendes (RLI)
 * Bachirou DJIBO BOUBE (RLI)
 * Uwe Krien (Fraunhofer IFAM)
