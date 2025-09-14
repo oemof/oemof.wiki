@@ -88,6 +88,7 @@ There are multiplugs to charge your laptops, we cannot make sure there are no bl
 * Jonas Freißmann (HS Flensburg)
 * Stephan Günther (Uni Bremen)
 * Daniel Niederhöfer (TH Bingen)
+* Manuel Wahl (RLI)
 
 ## Topics
 * Subnetworks (cf. https://github.com/oemof/oemof-network/pull/53)
