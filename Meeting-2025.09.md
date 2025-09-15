@@ -23,7 +23,7 @@ To register, you can either add your name to list of participants below, use [th
 * **14:45** Break
 * **15:05** 2nd session: Drafting next steps for upcoming hackathons
 * **15:45:** 3rd session: (mini-oemof workshops, how to improve the marketing of oemof)
-* **17:30** Sessions wrapup
+* **16:45** Sessions wrapup
 * **18:00** Leaving for dinner (self-paid)
 * **18:30** Dinner at [SORA](https://www.openstreetmap.org/node/2912884797#map=19/52.506251/13.465456) (Vietnamese, vegan) (resonsible person Sarah Berendes) 
 
