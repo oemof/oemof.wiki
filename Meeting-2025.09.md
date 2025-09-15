@@ -5,6 +5,11 @@
 - September 15. to 17.
 - Seminarraum WH C 236 am Campus Wilhelminenhof Wilhelminenhofstraße 75A, Oberschöneweide, 12459 Berlin, Germany
 
+## During the meeting communication
+
+We can use the oemof matrix group : 
+https://matrix.to/#/!GNOlVZppimeAMwslHn:matrix.org?via=matrix.org&via=datensch.eu
+
 ## Registration
 
 To register, you can either add your name to list of participants below, use [the oemof meeting registration form](https://cloud.oemof.org/apps/forms/s/tLaCbd5MqsZNYTYWpWzKKTkJ), or write an email to [meetings@oemof.org](mailto:meetings@oemof.org).
