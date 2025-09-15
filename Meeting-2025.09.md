@@ -82,6 +82,7 @@ Please feel free to upload your notes from a session to [this nextcloud director
 * Bachirou DJIBO BOUBE (RLI)
 * Uwe Krien (Fraunhofer IFAM)
 * Alaa Alsleman
+* Max Brahms
 * Max-Jonathan Libberoth (RLI)
 * Rijas Shamsudheen
 * Maximilian Hillen (DLR)
