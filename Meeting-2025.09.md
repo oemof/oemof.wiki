@@ -24,20 +24,20 @@ To register, you can either add your name to list of participants below, use [th
 * **15:05** 2nd session: Drafting next steps for upcoming hackathons
 * **15:45:** 3rd session: (mini-oemof workshops, how to improve the marketing of oemof)
 * **16:45** Sessions wrapup
-* **17:00** Discussion
+* **17:00** Discussion about awarness concept
 * **17:45** Presentation of SubNetworks 
 * **18:30** Leaving for dinner (self-paid)
 * **19:15** Dinner at [SORA](https://www.openstreetmap.org/node/2912884797#map=19/52.506251/13.465456) (Vietnamese, vegan) (resonsible person Sarah Berendes) 
 
 ## Tuesday, 16th of September
 
-* **09:00** Recap of Monday
-* **09:30** Status of oemof and its packages
-* **10:00** 4th session (suggestion: postprocessing of results topics)
-* **11:30** Discussion of common problems and possible solutions
+* **09:15** Recap of Monday
+* **09:30** Hackathon to continue the work on mini-workshop, oemof marketing strategy and awarness concept
+* **10:15** Break
+* **10:30** 4th session: timeindex and rolph/naming of Facade
+* **11:45** Wrap up
 * **12:00** (Group picture) Lunch break (self-paid) at HTW Mensa
-* **13:00** Formation of task forces to work on common problems
-* **13:30** 5th session
+* **13:00** 5th session (suggestion: postprocessing of results topics)
 * **15:00** Break
 * **15:15** 6th session (suggestion: How can one use the new SubNetwork classes)
 * **17:45** Wrapup
