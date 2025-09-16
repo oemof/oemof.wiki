@@ -31,8 +31,8 @@ To register, you can either add your name to list of participants below, use [th
 
 ## Tuesday, 16th of September
 
-* **09:15** Recap of Monday
-* **09:30** Hackathon to continue the work on mini-workshop, oemof marketing strategy and awarness concept
+* **09:30** Recap of Monday
+* **09:45** Hackathon to continue the work on mini-workshop, oemof marketing strategy and awarness concept
 * **10:15** Break
 * **10:30** 4th session: timeindex and rolph/naming of Facade
 * **11:45** Wrap up
