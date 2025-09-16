@@ -33,9 +33,9 @@ To register, you can either add your name to list of participants below, use [th
 
 * **09:30** Recap of Monday
 * **09:45** Update status of oemof association of packages
-* **10:15** Break
-* **10:30** 4th session: timeindex and rolph/naming of Facade
-* **11:45** Wrap up
+* **11:00** Break
+* **11:10** ??? 4th session: timeindex and rolph/naming of Facade
+* **11:45** ??? Wrap up
 * **12:00** (Group picture) Lunch break (self-paid) at HTW Mensa
 * **13:00** 5th session (suggestion: postprocessing of results topics)
 * **15:00** Break
