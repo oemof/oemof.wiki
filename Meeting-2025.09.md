@@ -37,8 +37,8 @@ To register, you can either add your name to list of participants below, use [th
 * **11:15** Group picture
 * **11:30** 4th session: timeindex/rolph/naming of Facade
 * **12:30** Lunch break (self-paid) at HTW Mensa
-* **13:40** Wrapup of 4th session
-* **14:00** 5th session (suggestion: postprocessing of results topics)
+* **13:40** Wrapup of 4th session + vote for the renaming of Facade (Facade and Wrapper are leading candidate)
+* **14:30** 5th session (suggestion: postprocessing of results topics)
 * **15:15** Break
 * **15:30** 6th session "facades" from oemof-tabular to oemof-solph
 * **17:45** Wrapup
