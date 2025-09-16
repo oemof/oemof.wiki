@@ -37,10 +37,10 @@ To register, you can either add your name to list of participants below, use [th
 * **11:15** Group picture
 * **11:30** 4th session: timeindex/rolph/naming of Facade
 * **12:30** Lunch break (self-paid) at HTW Mensa
-* **13:15** Wrapup of 4th session
-* **13:15** 5th session (suggestion: postprocessing of results topics)
-* **15:00** Break
-* **15:15** 6th session "facades" from oemof-tabular to oemof-solph
+* **13:40** Wrapup of 4th session
+* **14:00** 5th session (suggestion: postprocessing of results topics)
+* **15:15** Break
+* **15:30** 6th session "facades" from oemof-tabular to oemof-solph
 * **17:45** Wrapup
 * **18:00** Leaving for dinner (self-paid)
 * **18:30** Dinner at [Spaccanapoli Nr 12](https://www.openstreetmap.org/node/9251147617#map=19/52.508290/13.463514) (Italian, vegan options)
