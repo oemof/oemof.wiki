@@ -75,7 +75,7 @@ We unfortunately can't provide those, everyone has to plan for their needs, brin
 There are multiplugs to charge your laptops, we cannot make sure there are no blackout.
 
 ## Notes
-Please feel free to upload your notes from a session to [this nextcloud directory](https://wolke.rl-institut.de/s/cCS3Q7pgTL6D6Mm). Thank you!
+Notes from the sessions are available in the [public oemof nextcloud directory](https://cloud.oemof.org/s/kERHtwAs4LqXWbP).
 
 ## Attendees
 
