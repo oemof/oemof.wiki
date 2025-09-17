@@ -79,11 +79,12 @@ invited to send your own topics, wishes, ideas with your registration.
   - Examination of differences between specific components, with the goal
     of showing, that there are multiple components available and teaching,
     when to use what component?
-    - HeatExchanger, Condenser, MovingBoundaryHeatExchanger
+    - SimpleHeatExchanger, HeatExchanger, Desuperheater, Condenser, MovingBoundaryHeatExchanger, DiscretizedHeatExchanger (to be implemented)
     - Compressor, PolynomialCompressor
     - Turbine, SteamTurbine
-- REFPROP mixtures: dewline and bubble line temperature/pressure
+    - CombustionChamber, DiabaticCombustionChamber
+- REFPROP mixture utilization
 - Disentangling set_attr methods of components and connections
-- Alternative fluid property back-ends
+- Alternative fluid property back-ends, and allow to pass args/kwargs to the Wrapper classes
 - Port/implement features developed by ipu (energy mapping of industrial
   processes)
