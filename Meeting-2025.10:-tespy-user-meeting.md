@@ -20,7 +20,7 @@ Connect with fellow users and developers to exchange ideas, learn about the late
 - Please register through this form: https://cloud.oemof.org/apps/forms/s/dniXd9EZ7YoErzp3NfJ3WHG7
 - Participation is free of charge, breakfast/lunch/dinner are self-paid, coffee and cookies will be available
 
-## Draft Agenda
+## Agenda
 
 ### Day 1
 
