@@ -12,8 +12,11 @@ Connect with fellow users and developers to exchange ideas, learn about the late
 
 ## Date and Venue
 
-- Location: Flensburg University of Applied Sciences, Kanzleistraße 91-93, 24943 Flensburg
 - Dates: 13.10. to 15.10.
+- Location: Flensburg University of Applied Sciences, Kanzleistraße 91-93, 24943 Flensburg
+  - Bus 5A or 8A from city center or main station to "Campus Hochschule"
+  - 15 minute walk from main station, 30 minute walk from city center
+  - You will find signs at the main entrance of building "H": https://www.openstreetmap.org/relation/2271863#map=19/54.774772/9.449912
 
 ## Registration
 
@@ -32,6 +35,7 @@ Connect with fellow users and developers to exchange ideas, learn about the late
 - 15:30 project and model pitches from the community, introductory tutorials
 - 17:15 wrap up and planning of the next day
 - 18:00 leaving for dinner
+- 18:30 joint dinner at city center (tba)
 
 ### Day 2
 
@@ -45,6 +49,7 @@ Connect with fellow users and developers to exchange ideas, learn about the late
 - 15:30 tutored hackathon parts 1 + 2: open for topic suggestion
 - 17:30 wrap up and planning of next day
 - 18:00 leaving for dinner
+- 18:30 joint dinner at city center (tba)
 
 ### Day 3
 
