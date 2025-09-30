@@ -38,7 +38,7 @@ Connect with fellow users and developers to exchange ideas, learn about the late
 - 15:30 project and model pitches from the community, introductory tutorials
 - 17:15 wrap up and planning of the next day
 - 18:00 leaving for dinner
-- 18:30 joint dinner at city center (tba)
+- 18:30 joint dinner at city center: Alex Kitchen Flensburg - Südermarkt 13/14, 24937 Flensburg - https://alex-kitchen.de/standorte/flensburg
 
 ### Day 2
 
@@ -52,7 +52,7 @@ Connect with fellow users and developers to exchange ideas, learn about the late
 - 15:30 tutored hackathon parts 1 + 2: open for topic suggestion
 - 17:30 wrap up and planning of next day
 - 18:00 leaving for dinner
-- 18:30 joint dinner at city center: Restaurant "Roter Hof": https://roterhof.de/
+- 18:30 joint dinner at city center: Restaurant "Roter Hof" - Rote Str. 14, 24937 Flensburg - https://roterhof.de/
 
 ### Day 3
 
