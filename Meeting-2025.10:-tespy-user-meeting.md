@@ -25,7 +25,7 @@ Connect with fellow users and developers to exchange ideas, learn about the late
 
 ## Agenda
 
-### Day 1
+### Day 1 Building "Vilnius": https://www.openstreetmap.org/way/641704014
 
 - 12:00 lunch for early arrives
 - 13:00 welcome coffee and socializing
@@ -37,7 +37,7 @@ Connect with fellow users and developers to exchange ideas, learn about the late
 - 18:00 leaving for dinner
 - 18:30 joint dinner at city center: Alex Kitchen Flensburg - Südermarkt 13/14, 24937 Flensburg - https://alex-kitchen.de/standorte/flensburg
 
-### Day 2
+### Day 2 Building "Gebäude H": https://www.openstreetmap.org/relation/2271863
 
 - 09:00 coffee
 - 09:15 tutorial session 1: Debugging your models with tespy v0.9
@@ -51,7 +51,7 @@ Connect with fellow users and developers to exchange ideas, learn about the late
 - 18:00 leaving for dinner
 - 18:30 joint dinner at city center: Restaurant "Roter Hof" - Rote Str. 14, 24937 Flensburg - https://roterhof.de/
 
-### Day 3
+### Day 3 Aktivitetshuset: https://www.openstreetmap.org/node/2200024991
 
 - 09:00 coffee
 - 09:15 tutored hackathon part 3: open for topic suggestion
