@@ -95,3 +95,10 @@ invited to send your own topics, wishes, ideas with your registration.
 - Alternative fluid property back-ends, and allow to pass args/kwargs to the Wrapper classes
 - Port/implement features developed by ipu (energy mapping of industrial
   processes)
+  - New components: Special splitters and separators, mixers, ...
+  - New fluids: Glass, Protein, Fat, Paper, ...
+  - Fluid property functions for incompressible mixtures with water evaporation
+- Align tespy and fluprodia
+  - Unit specifications in fluprodia
+  - plotly Figures with fluprodia
+  - Variable names (specific volume in fluprodia: "vol", in tespy: "v")
