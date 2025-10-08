@@ -89,6 +89,7 @@ invited to send your own topics, wishes, ideas with your registration.
     - Compressor, PolynomialCompressor
     - Turbine, SteamTurbine
     - CombustionChamber, DiabaticCombustionChamber
+- Access methods for components/connections in Network and Subsystems
 - REFPROP mixture utilization
 - Disentangling set_attr methods of components and connections
 - Alternative fluid property back-ends, and allow to pass args/kwargs to the Wrapper classes
