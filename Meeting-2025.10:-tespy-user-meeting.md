@@ -25,6 +25,8 @@ Connect with fellow users and developers to exchange ideas, learn about the late
 
 ## Agenda
 
+Notekeeping: https://cloud.oemof.org/s/d7isjc7LdNGP6oN
+
 ### Day 1 Building "Vilnius": https://www.openstreetmap.org/way/641704014
 
 - 12:00 lunch for early arrives
