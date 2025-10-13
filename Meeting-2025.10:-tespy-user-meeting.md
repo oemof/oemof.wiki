@@ -36,6 +36,7 @@ Notekeeping: https://cloud.oemof.org/s/d7isjc7LdNGP6oN
 - 15:00 break
 - 15:30 project and model pitches from the community, introductory tutorials
 - 17:15 wrap up and planning of the next day
+- 17:45 group foto
 - 18:00 leaving for dinner
 - 18:30 joint dinner at city center: Alex Kitchen Flensburg - Südermarkt 13/14, 24937 Flensburg - https://alex-kitchen.de/standorte/flensburg
 
