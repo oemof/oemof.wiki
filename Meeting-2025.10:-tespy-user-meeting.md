@@ -43,7 +43,7 @@ Notekeeping: https://cloud.oemof.org/s/d7isjc7LdNGP6oN
 ### Day 2 Building "Gebäude H": https://www.openstreetmap.org/relation/2271863, Room H103
 
 - 09:00 coffee
-- 09:15 tutorial session 1: Debugging your models with tespy v0.9
+- 09:15 PolynomialCompressor
 - 10:30 break, group picture
 - 11:00 tutorial session 2: Model compressors according to datasheets: The PolynomialCompressor class
 - 12:30 lunch
