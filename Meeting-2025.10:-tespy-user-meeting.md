@@ -40,7 +40,7 @@ Notekeeping: https://cloud.oemof.org/s/d7isjc7LdNGP6oN
 - 18:00 leaving for dinner
 - 18:30 joint dinner at city center: Alex Kitchen Flensburg - Südermarkt 13/14, 24937 Flensburg - https://alex-kitchen.de/standorte/flensburg
 
-### Day 2 Building "Gebäude H": https://www.openstreetmap.org/relation/2271863
+### Day 2 Building "Gebäude H": https://www.openstreetmap.org/relation/2271863, Room H103
 
 - 09:00 coffee
 - 09:15 tutorial session 1: Debugging your models with tespy v0.9
