@@ -42,13 +42,13 @@ Notekeeping: https://cloud.oemof.org/s/d7isjc7LdNGP6oN
 ### Day 2 Building "Gebäude H": https://www.openstreetmap.org/relation/2271863, Room H103
 
 - 09:00 coffee
-- 09:15 PolynomialCompressor
+- 09:15 PolynomialCompressor, overview on topics where tespy can be applied
 - 10:30 break, group picture
-- 11:00 tutorial session 2: Model compressors according to datasheets: The PolynomialCompressor class
+- 11:00 PolynomialCompressor RPM interpolation, modeling tutorial
 - 12:30 lunch
-- 13:30 tutorial session 3: open for topic suggestion
+- 13:30 HeatExchanger classes and their application
 - 15:00 break
-- 15:30 tutored hackathon parts 1 + 2: open for topic suggestion
+- 15:30 HeatExchanger classes and their application
 - 17:30 wrap up and planning of next day
 - 18:00 leaving for dinner
 - 18:30 joint dinner at city center: Restaurant "Roter Hof" - Rote Str. 14, 24937 Flensburg - https://roterhof.de/
