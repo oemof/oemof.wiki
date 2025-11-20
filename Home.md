@@ -7,10 +7,11 @@ The documentation of the oemof-oemof meta package contains many important inform
 
 ### Planned Meetings 
 
-* [[Meeting 2025.10: tespy user meeting]]
+* [[Meeting 2026.02]]
 
 ### Past Meetings
 
+* [[Meeting 2025.10: tespy user meeting]]
 * [[Meeting 2025.09]]
 * [[Meeting 2025.02]]
 * [[Meeting 2024.11: 10 years of oemof]]
