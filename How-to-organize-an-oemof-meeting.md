@@ -6,7 +6,7 @@ This is a first draft of this *how-to-organize an oemof meeting*. Feel free to i
 **Previous meeting (half a year in advance)**
 - [ ] Decide on location
 - [ ] Decide on date
-- [ ] Announce date and location in new Issue, that addresses the organisation of the next meeting
+- [ ] Announce date and location (esp. in new Wiki Page that addresses the organisation of the next meeting)
 
 **3-6 Months before**
 - [ ] Look for sufficient rooms in your Institutue / University / City / Elsewhere
