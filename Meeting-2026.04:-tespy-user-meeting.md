@@ -17,7 +17,7 @@
 - 13:00-14:00: arrival/registration
 - 14:00-14:30: welcome
 - 14:30-15:00: recent updates of the software
-- 15:00-15:30: pitch of development and user topics
+- 15:00-15:30: 1 minute pitches of user topics
 - 15:30-17:15: tutored hackathon/tutorials
 - 17:15-17:30: recap and planning for day 2
 - 18:30: dinner
