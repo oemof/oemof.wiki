@@ -7,7 +7,7 @@
 
 ## Registration
 
-- Please register through this form: tba
+- Please register through this form: https://cloud.oemof.org/apps/forms/s/KGPbPMQQJdeCRkmsEsi86Ezq
 - Participation is free of charge, breakfast/lunch/dinner are self-paid, coffee and cookies will be available
 
 ## Agenda
