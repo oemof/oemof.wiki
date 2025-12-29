@@ -12,7 +12,37 @@
 
 ## Agenda
 
-tba
+### Day 1
+
+- 13:00-14:00: arrival/registration
+- 14:00-14:30: welcome
+- 14:30-15:00: recent updates of the software
+- 15:00-15:30: pitch of development and user topics
+- 15:30-17:15: tutored hackathon/tutorials
+- 17:15-17:30: recap and planning for day 2
+- 18:30: dinner
+
+### Day 2
+
+- 09:00-09:15: coffee
+- 09:15-09:30: topic pitch, break out group forming
+- 09:30-10:45: tutored hackathon/tutorials
+- 10:45-11:15: break, group foto
+- 11:15-12:45: tutored hackathon/tutorials
+- 12:45-13:45: lunch
+- 13:45-15:00: consolidation of morning topics, planning of last session
+- 15:00-15:30: coffee
+- 15:30-17:15: tutored hackathon/tutorials
+- 17:15-17:30: recap and planning for day 3
+- 18:30: dinner
+
+### Day 3
+
+- 09:00-09:15: coffee
+- 09:15-09:30: topic pitch, break out group forming
+- 09:30-11:15: tutored hackathon/tutorials
+- 11:15-11:45: consolidation, feedback round
+- 12:00: farewell
 
 ## Development Topic collection
 
