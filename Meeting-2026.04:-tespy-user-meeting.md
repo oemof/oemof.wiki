@@ -48,7 +48,7 @@
 
 This is a list of possible topics. You are invited to send your own topics, wishes, ideas with your registration.
 
-- Working towards tespy version 1.0: Changes/cleaning of code base, changes in API, additions of features
+- Develop roadmap towards tespy version 1.0: Changes/cleaning of code base, changes in API, additions of features
 - Bring your model to collaboratively work on issues, features, ...
 - Implement an ejector model
 - ModelTemplate class for integration of models in workflows, optimization, model coupling, ...
