@@ -44,7 +44,7 @@
 - 11:15-11:45: consolidation, feedback round
 - 12:00: farewell
 
-## Development Topic collection
+## Topic collection
 
 This is a list of possible topics. You are invited to send your own topics, wishes, ideas with your registration.
 
