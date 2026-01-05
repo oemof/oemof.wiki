@@ -34,8 +34,12 @@ We recommend the following hotels. Many meeting/conference participants also sta
 Let us know in your registration if you'd like to connect with others from your region to organize joint train travel
 #### Safety & Accessibility
 * Organizers can arrange group walks upon request so that no one has to walk alone
-* Contact [awareness@oemof.org](mailto:awareness@oemof.org) for confidential support or accessibility needs
+* Shuttle service availablefrom/to the train station and to evening events upon request
 * Please inform us of dietary restrictions or mobility requirements when registering
+#### Awarness Concept
+We have implemented a comprehensive awarness concept to ensure everyone feels welcome and safe. You can review our full [Awareness guidelines](https://cloud.oemof.org/s/kiPgxiizejGB7o5?dir=/&editing=false&openfile=true)
+#### Need Support?
+For confidential support, accessibility arrangements, or any concerns before or during the event, please contact: [awareness@oemof.org](mailto:awareness@oemof.org)
 
 # Agenda
 Some aspects of this agenda are already announced at the agenda of the RET.Con. These will remain unchanged. The rest is still tentative.
