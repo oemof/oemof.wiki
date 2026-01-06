@@ -21,8 +21,8 @@ To foster collaboration and share knowledge, we have designed two presentation f
 #### Building info: 
 * Seminar Room 31 - Building 34, first floor
 * Lecture Hall 4 - Building 34, first floor
-* Forum I - Building 18, first floor
-* Forum II - Building 18, first floor  
+* Forum I - Building 28, first floor
+* Forum II - Building 28, first floor  
 
 ## Travel & Support 
 #### Hotel Recommendations
