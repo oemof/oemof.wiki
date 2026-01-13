@@ -1,7 +1,7 @@
 # Overview
 
 ## Registration and Presentation Possibilities
-To register, you can write an email to [usermeeting@oemof.org](mailto:usermeeting@oemof.org). 
+To register, you can write an email to [usermeeting@oemof.org](mailto:usermeeting@oemof.org) or fill out the [online form](https://cloud.oemof.org/apps/forms/s/WBbG4dDnpoge29FSHRwcKG59). 
 #### In your registration email, please include:
 * Your name
 * Your institution (if applicable)
@@ -37,7 +37,7 @@ Let us know in your registration if you'd like to connect with others from your 
 * Shuttle service availablefrom/to the train station and to evening events upon request
 * Please inform us of dietary restrictions or mobility requirements when registering
 #### Awarness Concept
-We have implemented a comprehensive awarness concept to ensure everyone feels welcome and safe. You can review our full [Awareness guidelines](https://cloud.oemof.org/s/kiPgxiizejGB7o5?dir=/&editing=false&openfile=true)
+We have implemented a comprehensive awarness concept to ensure everyone feels welcome and safe. You can review our full [Awareness guidelines](https://cloud.oemof.org/s/sd5KebAMs7SP2Z5)
 #### Need Support?
 For confidential support, accessibility arrangements, or any concerns before or during the event, please contact: [awareness@oemof.org](mailto:awareness@oemof.org)
 
