@@ -57,6 +57,7 @@ Some aspects of this agenda are already announced at the agenda of the RET.Con. 
 * **18:30 Departure to the restaurant**
 * **19:00 Dinner at [Cafe Central](https://www.facebook.com/p/Caf%C3%A9-Central-100063522550735/)** 
 
+
 ## Thursday, 12th of February
 
 |Start | Lecture Hall 4 | Seminar room 31|
@@ -89,3 +90,12 @@ Some aspects of this agenda are already announced at the agenda of the RET.Con. 
 * Theresa Reinhardt, HS Nordhausen
 
 
+## Agenda of the general assembly of the oemof association
+
+ 1. Begrüßung und Beschluss der Tagesordnung / Welcome and agreement on the agenda
+ 2. Tätigkeitsbericht / Annual report
+ 3. Finanzbericht / Financial report
+ 4. Entlastung des Vorstands / Approval of the actions of the board
+ 5. Wahl des Vorstands / Election of the board
+ 6. Wahl der Finanzprüfer*innen / Election of the auditors
+ 7. Sonstiges / Miscellaneous
