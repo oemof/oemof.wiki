@@ -88,6 +88,7 @@ Some aspects of this agenda are already announced at the agenda of the RET.Con. 
 * Patrik Schönfeldt, DLR, [@p-snft](https://github.com/p-snft)
 * Rohith B. Krishnan, HS Nordhausen, [@rkrish1405](https://github.com/rkrish1405)
 * Theresa Reinhardt, HS Nordhausen
+* Lennart Schürmann, [@lensum](https://github.com/lensum)
 
 
 ## Agenda of the general assembly of the oemof association
