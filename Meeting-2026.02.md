@@ -92,7 +92,7 @@ Some aspects of this agenda are already announced at the agenda of the RET.Con. 
 * Tim Völpel
 * William Nibbs
 * Yash Umare
-* Uwe Krien
+* Uwe Krien, Fraunhofer IFAM, [@uvchik](https://github.com/uvchik)
 * Lennart Schürmann, [@lensum](https://github.com/lensum)
 * Patrik Schönfeldt, DLR, [@p-snft](https://github.com/p-snft)
 * Theresa Reinhardt, HS Nordhausen
