@@ -97,6 +97,7 @@ Some aspects of this agenda are already announced at the agenda of the RET.Con. 
 * Patrik Schönfeldt, DLR, [@p-snft](https://github.com/p-snft)
 * Theresa Reinhardt, HS Nordhausen
 * Manuel Wahl, RLI
+* Daniel Niederhöfer, TH Bingen
 
 
 ## Agenda of the general assembly of the oemof association
