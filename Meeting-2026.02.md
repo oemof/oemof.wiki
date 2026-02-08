@@ -98,6 +98,19 @@ Some aspects of this agenda are already announced at the agenda of the RET.Con. 
 * Theresa Reinhardt, HS Nordhausen
 * Manuel Wahl, RLI
 * Daniel Niederhöfer, TH Bingen
+* Sarah Berendes, RLI
+* Jaffar Ali, HS Nordhausen
+* Prajeeth  Prabhudev, HS Nordhausen
+* Heena Khotekar
+* Rohan Matthew, HS Nordhausen
+* Areeb Ansari, HS Nordhausen
+* Joel Antony, HS Nordhausen
+* Henry Esomonye
+* Dhruvin Goti, HS Nordhausen
+* Linesh Ravichandran, HS Nordhausen
+* Muideen Ajiboye, HS Nordhausen
+* Sai Rahul Reddy Maddula, HS Nordhausen
+* Sarthak Dholey, HS Nordhausen
 
 
 ## Agenda of the general assembly of the oemof association
