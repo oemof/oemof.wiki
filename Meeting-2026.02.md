@@ -111,6 +111,8 @@ Some aspects of this agenda are already announced at the agenda of the RET.Con. 
 * Muideen Ajiboye, HS Nordhausen
 * Sai Rahul Reddy Maddula, HS Nordhausen
 * Sarthak Dholey, HS Nordhausen
+* Rushabh Sutariya, HS Nordhausen
+
 
 
 ## Agenda of the general assembly of the oemof association
