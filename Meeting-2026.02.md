@@ -113,6 +113,8 @@ Some aspects of this agenda are already announced at the agenda of the RET.Con. 
 * Sarthak Dholey, HS Nordhausen
 * Rushabh Sutariya, HS Nordhausen
 * Stephan Günther, Uni Bremen
+* Hossein Ganjyar, HS Nordhausen
+* Andreas Lubojanski, HS Nordhausen
 
 
 
