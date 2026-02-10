@@ -112,6 +112,7 @@ Some aspects of this agenda are already announced at the agenda of the RET.Con. 
 * Sai Rahul Reddy Maddula, HS Nordhausen
 * Sarthak Dholey, HS Nordhausen
 * Rushabh Sutariya, HS Nordhausen
+* Stephan Günther, Uni Bremen
 
 
 
