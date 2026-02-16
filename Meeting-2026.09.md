@@ -1,0 +1,1 @@
+The next dev meeting will be held at the University of Applied Sciences Bingen and is scheduled from the **16th to the 18th of September**. Further information to follow, but save the date!
