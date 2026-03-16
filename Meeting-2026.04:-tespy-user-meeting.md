@@ -17,7 +17,7 @@
 - 13:00-14:00: arrival/registration
 - 14:00-14:30: welcome
 - 14:30-15:00: recent updates of tespy
-- 15:00-15:30: 1 minute pitches of user topics
+- 15:00-15:30: short pitches of user topics
 - 15:30-17:15: tutorials
 - 17:15-17:30: recap and planning for day 2
 - 18:30: dinner
@@ -28,11 +28,11 @@
 - 09:15-09:30: topic pitch, break out group forming
 - 09:30-10:45: tutorials
 - 10:45-11:15: break, group foto
-- 11:15-12:45: hackathon
+- 11:15-12:45: tutored hackathon
 - 12:45-13:45: lunch
 - 13:45-15:00: consolidation of morning topics, planning of last session
 - 15:00-15:30: coffee
-- 15:30-17:15: hackathon
+- 15:30-17:15: tutored hackathon
 - 17:15-17:30: recap and planning for day 3
 - 18:30: dinner
 
@@ -40,7 +40,7 @@
 
 - 09:00-09:15: coffee
 - 09:15-09:30: topic pitch, break out group forming
-- 09:30-11:15: hackathon
+- 09:30-11:15: tutored hackathon
 - 11:15-11:45: consolidation, feedback round
 - 12:00: farewell
 
