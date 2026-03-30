@@ -28,11 +28,11 @@
 - 09:15-09:30: topic pitch, break out group forming
 - 09:30-10:45: tutored hackathon: new ejector class
 - 10:45-11:15: break, group foto
-- 11:15-12:45: tutored hackathon: ModelTemplate class
+- 11:15-12:45: tutored hackathon: ModelTemplate and Subsystem classes
 - 12:45-13:45: lunch
-- 13:45-15:00: tutored hackathon: ModelTemplate class
+- 13:45-15:00: tutored hackathon: ModelTemplate and Subsystem classes
 - 15:00-15:30: coffee
-- 15:30-17:15: tutored hackathon: Pinch analysis integration
+- 15:30-17:15: tutored hackathon: Pinch analysis
 - 17:15-17:30: recap and planning for day 3
 - 18:30: dinner at Troja (https://troja-braunschweig.eatbu.com/?lang=de)
 
