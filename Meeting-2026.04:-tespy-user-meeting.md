@@ -48,17 +48,11 @@
 
 This is a list of possible topics. You are invited to send your own topics, wishes, ideas with your registration.
 
-- Develop roadmap towards tespy version 1.0: Changes/cleaning of code base, changes in API, additions of features
-- Bring your model to collaboratively work on issues, features, ...
-- Pinch analysis integration
 - Implement an ejector model
-- ModelTemplate class for integration of models in workflows, optimization, model coupling, ...
-- Disentangling set_attr methods of components and connections
-- Alternative fluid property back-ends, and allow to pass args/kwargs to the Wrapper classes
-- Align tespy and fluprodia
-  - Unit specifications in fluprodia
-  - plotly Figures with fluprodia
-  - Variable names (specific volume in fluprodia: "vol", in tespy: "v")
+- ModelTemplate class for integration of models in workflows, optimization, model coupling
+- Best practices for starting value generation in automated model executions
+- Pinch analysis integration
+- TESPy graphical user interface
 - Documentation
   - Example for coupling heat storage model with heat pump model
   - Examination of differences between specific components, with the goal
@@ -67,3 +61,11 @@ This is a list of possible topics. You are invited to send your own topics, wish
     - Compressor, PolynomialCompressor
     - Turbine, SteamTurbine
     - CombustionChamber, DiabaticCombustionChamber
+- Develop roadmap towards tespy version 1.0: Changes/cleaning of code base, changes in API, additions of features
+- Bring your model to collaboratively work on issues, features, ...
+- Disentangling set_attr methods of components and connections
+- Alternative fluid property back-ends, and allow to pass args/kwargs to the Wrapper classes
+- Align tespy and fluprodia
+  - Unit specifications in fluprodia
+  - plotly Figures with fluprodia
+  - Variable names (specific volume in fluprodia: "vol", in tespy: "v")
