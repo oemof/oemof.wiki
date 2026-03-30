@@ -20,7 +20,7 @@
 - 15:00-15:30: short pitches of user topics
 - 15:30-17:15: tutorials
 - 17:15-17:30: recap and planning for day 2
-- 18:30: dinner
+- 18:30: dinner at Eat & Grill (https://eatgrillbar.de/)
 
 ### Day 2
 
@@ -34,7 +34,7 @@
 - 15:00-15:30: coffee
 - 15:30-17:15: tutored hackathon
 - 17:15-17:30: recap and planning for day 3
-- 18:30: dinner
+- 18:30: dinner at Troja (https://troja-braunschweig.eatbu.com/?lang=de)
 
 ### Day 3
 
