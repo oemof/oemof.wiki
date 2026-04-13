@@ -12,6 +12,8 @@
 
 ## Agenda
 
+### Bookkeeping: https://cloud.oemof.org/s/2KYMxe73GRB8D5T
+
 ### Day 1
 
 - 13:00-14:00: arrival/registration
