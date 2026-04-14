@@ -12,7 +12,7 @@
 
 ## Agenda
 
-### Bookkeeping: https://cloud.oemof.org/s/2KYMxe73GRB8D5T
+### Bookkeeping: https://cloud.oemof.org/s/CZ6YJoFFRnN3DLH
 
 ### Day 1
 
