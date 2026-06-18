@@ -13,3 +13,8 @@ The next dev meeting will be held at the University of Applied Sciences Bingen a
 Since Bingen marks the starting point of the Upper Middle Rhine Valley, it is highly recommended to consider early hotel reservations due to pretty intense tourism. I suggest the [NH Bingen](https://www.nh-hotels.com/de/hotel/nh-bingen) as it offers a great view of the Rhine, gives the opportunity to take a quick morning or evening walk and is still close to bus stations leaving for campus. Of course you can choose between other accommodations nearby, and I never heard of any major complaints personally.
 
 If you plan to stay over the weekend you should definitely take a fairy to visit Rüdesheim on the other side of the Rhine or go for a boat ride along the river to the famous Loreley! 
+
+# Attendees
+
+* Daniel Niederhöfer
+* Patrik Schönfeldt
