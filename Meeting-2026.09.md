@@ -8,11 +8,60 @@ The next dev meeting will be held at the University of Applied Sciences Bingen a
 - Hermann-Hoepke-Technikum, Rochusallee 4, 55411 Bingen (23.09.)
 - University of Applied Sciences Bingen, Berlinstraße 109, 55411 Bingen (Main Campus, 24. + 25.09.)
 
+## Agenda (preliminary)
+
+### Wednesday, 23rd of September
+
+* **13:00** Registration and welcome
+* **13:30** Status of the packages
+* **14:00** Concepts in derived packages (e.g. OpenPlan, MTRESS)
+* **14:45** Break
+* **15:05** Splitting up for Hackathons
+* **15:15** Hackathon
+* **18:30** Leaving for dinner (self-paid)
+
+### Thursday, 24th of September
+
+* **09:30** Recap of Tuesday, regrouping
+* **09:45** Hackathon pt. 2
+* **11:00** Break
+* **11:15** Group picture
+* **11:30** Discussion of design decisions
+* **12:30** Lunch break (self-paid)
+* **13:40** Making design decisions
+* **14:30** Hackathon pt. 3
+* **17:45** Wrapup
+* **18:00** Leaving for dinner (self-paid)
+
+### Friday, 25th of September
+
+* **09:00** Recap of Tuesday
+* **09:30** Hackathon pt. 4: Finish what can be finished.
+* **11:00** Delegation of remaining tasks
+* **11:30** Summary and lessons learned
+
+## Topics
+
+* DataPackage
+  * Basic saving and storing (replacing pickl)
+  * Archiving for reproducibility and transparency
+  * Possible JSON interface
+* Results
+  * Post-processing hooks
+  * Meta results in Results object
+  * Aggregated time series in Results object
+  * Phase out of processing
+* Pathway planning (https://github.com/oemof/oemof-solph/pull/1272)
+* Organisational
+  * Formalising travel grants
+  * Jour fixe and AUA
+
+
 ## Travel Recommendations
 
 Since Bingen marks the starting point of the Upper Middle Rhine Valley, it is highly recommended to consider early hotel reservations due to pretty intense tourism. I suggest the [NH Bingen](https://www.nh-hotels.com/de/hotel/nh-bingen) as it offers a great view of the Rhine, gives the opportunity to take a quick morning or evening walk and is still close to bus stations leaving for campus. Of course you can choose between other accommodations nearby, and I never heard of any major complaints personally.
 
-If you plan to stay over the weekend you should definitely take a fairy to visit Rüdesheim on the other side of the Rhine or go for a boat ride along the river to the famous Loreley! 
+If you plan to stay over the weekend you should definitely take a fairy to visit Rüdesheim on the other side of the Rhine or go for a boat ride along the river to the famous Loreley!
 
 # Attendees
 
