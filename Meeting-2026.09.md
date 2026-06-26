@@ -55,6 +55,7 @@ The next dev meeting will be held at the University of Applied Sciences Bingen a
 * Organisational
   * Formalising travel grants
   * Jour fixe and AUA
+  * Dependence on GitHub
 
 
 ## Travel Recommendations
