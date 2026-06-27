@@ -52,6 +52,7 @@ The next dev meeting will be held at the University of Applied Sciences Bingen a
   * Aggregated time series in Results object
   * Phase out of processing
 * Pathway planning (https://github.com/oemof/oemof-solph/pull/1272)
+* ConvexHullConverter
 * Organisational
   * Formalising travel grants
   * Jour fixe and AUA
