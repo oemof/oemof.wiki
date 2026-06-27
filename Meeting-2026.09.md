@@ -40,7 +40,9 @@ The next dev meeting will be held at the University of Applied Sciences Bingen a
 * **11:00** Delegation of remaining tasks
 * **11:30** Summary and lessons learned
 
-## Topics
+## Suggestion for Topics
+
+Note that these are suggestions. Topics to be discussed will be decided by participants.
 
 * DataPackage
   * Basic saving and storing (replacing pickl)
