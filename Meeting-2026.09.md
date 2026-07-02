@@ -73,3 +73,4 @@ If you plan to stay over the weekend you should definitely take a fairy to visit
 * Patrik Schönfeldt
 * Uwe Krien 
 * Stephan Günther
+* Lennart Schürmann
