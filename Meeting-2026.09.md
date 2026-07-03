@@ -74,3 +74,4 @@ If you plan to stay over the weekend you should definitely take a fairy to visit
 * Uwe Krien 
 * Stephan Günther
 * Lennart Schürmann
+* Lena Rosin
