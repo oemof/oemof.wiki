@@ -23,7 +23,7 @@ The next dev meeting will be held at the University of Applied Sciences Bingen a
 ### Thursday, 24th of September
 
 * **09:30** Recap of Tuesday, regrouping
-* **09:45** Hackathon pt. 2
+* **09:45** Hackathon pt. 2 | parallel online AUA
 * **11:00** Break
 * **11:15** Group picture
 * **11:30** Discussion of design decisions
