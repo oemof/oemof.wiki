@@ -81,3 +81,6 @@ If you plan to stay over the weekend you should definitely take a fairy to visit
 * Janina Zittel
 * Jonas Freißmann
 * Malte Fritz
+* Sarah Berendes
+* Stefanie Nguyen
+* Vishal Pandey
