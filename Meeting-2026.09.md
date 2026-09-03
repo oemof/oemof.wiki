@@ -79,6 +79,7 @@ If you plan to stay over the weekend you should definitely take a fairy to visit
 * Soomrit Chattopadhyay (eventually hybrid)
 * Frederic Hirschmüller
 * Janina Zittel
+* Julius Ellermann
 * Jonas Freißmann
 * Malte Fritz
 * Sarah Berendes
