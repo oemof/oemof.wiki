@@ -45,7 +45,7 @@ The next dev meeting will be held at the University of Applied Sciences Bingen a
 Note that these are suggestions. Topics to be discussed will be decided by participants.
 
 * DataPackage
-  * Basic saving and storing (replacing pickl)
+  * Basic saving and storing (replacing pickl) - ResultPackage
   * Archiving for reproducibility and transparency
   * Possible JSON interface
 * Results
@@ -53,8 +53,19 @@ Note that these are suggestions. Topics to be discussed will be decided by parti
   * Meta results in Results object
   * Aggregated time series in Results object
   * Phase out of processing
+  * dual variables and reduced costs
+  * to_package() -> see DataPackage
+* Solver
+  * Missing solvers?
+  * Install solvers via pip
+  * Which solvers are actively used in the community?
+* Subnodes and additional Constraints
+* Robust Modelling (MGA, rolph, B3)
 * Pathway planning (https://github.com/oemof/oemof-solph/pull/1272)
-* ConvexHullConverter
+* New Components
+  * ConvexHullConverter
+  * VariableSplitConverter
+
 * Organisational
   * Formalising travel grants
   * Jour fixe and AUA
