@@ -18,6 +18,7 @@ The next dev meeting will be held at the University of Applied Sciences Bingen a
 * **14:45** Break
 * **15:05** Splitting up for Hackathons
 * **15:15** Hackathon
+* **18:00** Brief summary
 * **18:30** Leaving for dinner (self-paid)
 
 ### Thursday, 24th of September
