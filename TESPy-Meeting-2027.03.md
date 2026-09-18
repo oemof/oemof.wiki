@@ -3,21 +3,25 @@
 ## Venue and dates
 
 - Technical University of Berlin, Chair for [Energy Engineering and Climate Protection](https://www.tu.berlin/en/energietechnik)
-- Dates to be announced
+- March 15, 14:00 to March 17, 12:00
 
 ## Agenda
 
-### Day 1
+### March 15
 
 - To be announced
 
-### Day 2
+### March 16
 
 - To be announced
 
-### Day 3
+### March 17
 
 - To be announced
 
 ## Topic collection
+
+Loose topic collections up for discussion
+
+- Towards TESPy version 1.0
 
