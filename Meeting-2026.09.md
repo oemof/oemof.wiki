@@ -97,3 +97,4 @@ If you plan to stay over the weekend you should definitely take a fairy to visit
 * Sarah Berendes
 * Stefanie Nguyen
 * Vishal Pandey
+* Matea Miskovic
