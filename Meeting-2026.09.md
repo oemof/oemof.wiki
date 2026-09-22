@@ -24,7 +24,7 @@ The meeting takes place in the cafeteria which is all the way up the stairs to t
 * **15:15** Hackathon
 * **18:00** Brief summary
 * **18:30** Leaving for dinner (self-paid)
-* **19:00** Dinner at [Ristorante Pizzeria Calimero](https://www.ristorante-calimero.de/speisekarte/?lang=en)(Italian, vegan options on request, no gluten-free options)
+* **19:00** Dinner at [Ristorante Pizzeria Calimero](https://www.ristorante-calimero.de/speisekarte/?lang=en) (Italian, vegan options on request, no gluten-free options)
 
 ### Thursday, 24th of September
 
@@ -38,6 +38,7 @@ The meeting takes place in the cafeteria which is all the way up the stairs to t
 * **14:30** Hackathon pt. 3
 * **17:45** Wrapup
 * **18:00** Leaving for dinner (self-paid)
+* **19:15** Dinner at [Buddha's Bar](https://www.openstreetmap.org/node/8816838724) (Vietnamese, vegan options)
 
 ### Friday, 25th of September
 
