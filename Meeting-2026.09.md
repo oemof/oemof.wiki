@@ -10,7 +10,7 @@ The next dev meeting will be held at the University of Applied Sciences Bingen a
 
 ### Wednesday, 23rd of September
 
-The meeting takes place in the cafeteria which is all the way up the stairs to the top of the building. In case you don't dare or simply can't take a walk, there's a (small and slowly, but working) elevator. You reach it by passing through the first corridor to the right hand side after entering from the main entrance (that means from the door that is headed towards the street Rochusallee). Special thanks to our professor Martin Pudlik who will give a short keynote welcome presentation at 13:30 (around 15 minutes) and granted us catering for Wednesday and Thursday!
+The meeting takes place in the cafeteria which is all the way up the stairs to the top of the building. In case you don't dare or simply can't take a walk, there's a (small and slowly, but working) elevator. You reach it by passing through the first corridor to the right hand side after entering from the main entrance (that means from the door that is headed towards the street Rochusallee). Special thanks to our professor Martin Pudlik who will give a short keynote welcome presentation at 13:30 (around 15 minutes) and granted us snacks and beverages for Wednesday and Thursday!
 
 ## Agenda (preliminary)
 
@@ -24,6 +24,7 @@ The meeting takes place in the cafeteria which is all the way up the stairs to t
 * **15:15** Hackathon
 * **18:00** Brief summary
 * **18:30** Leaving for dinner (self-paid)
+* **19:00** Dinner at [Ristorante Pizzeria Calimero](https://www.ristorante-calimero.de/speisekarte/?lang=en)(Italian, vegan options on request, no gluten-free options)
 
 ### Thursday, 24th of September
 
