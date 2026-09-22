@@ -8,6 +8,10 @@ The next dev meeting will be held at the University of Applied Sciences Bingen a
 - Hermann-Hoepke-Technikum, Rochusallee 4, 55411 Bingen (23.09.)
 - University of Applied Sciences Bingen, Berlinstraße 109, 55411 Bingen (Main Campus, 24. + 25.09.)
 
+### Wednesday, 23rd of September
+
+The meeting takes place in the cafeteria which is all the way up the stairs to the top of the building. In case you don't dare or simply can't take a walk, there's a (small and slowly, but working) elevator. You reach it by passing through the first corridor to the right hand side after entering from the main entrance (that means from the door that is headed towards the street Rochusallee). Special thanks to our professor Martin Pudlik who will give a short keynote welcome presentation at 13:30 (around 15 minutes) and granted us catering for Wednesday and Thursday!
+
 ## Agenda (preliminary)
 
 ### Wednesday, 23rd of September
