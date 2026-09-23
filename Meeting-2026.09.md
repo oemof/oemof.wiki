@@ -79,6 +79,7 @@ Note that these are suggestions. Topics to be discussed will be decided by parti
   * Formalising travel grants
   * Jour fixe and AUA
   * Dependence on GitHub
+  * State / Development of the website
 
 ## Notes
 
