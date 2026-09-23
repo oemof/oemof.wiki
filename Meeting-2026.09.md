@@ -80,7 +80,10 @@ Note that these are suggestions. Topics to be discussed will be decided by parti
 
 ## Notes
 
-All notes can be taken / found in this notepad: https://yopad.eu/p/oemof_dev_meeting_09_2026-365days
+All notes can be taken / found in this notepad:
+
+https://cloud.oemof.org/s/Bc6BMWHLwNCKABt
+
 
 ## Travel Recommendations
 
