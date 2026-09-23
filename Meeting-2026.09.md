@@ -78,6 +78,9 @@ Note that these are suggestions. Topics to be discussed will be decided by parti
   * Jour fixe and AUA
   * Dependence on GitHub
 
+## Notes
+
+All notes can be taken / found in this notepad: https://yopad.eu/p/oemof_dev_meeting_09_2026-365days
 
 ## Travel Recommendations
 
