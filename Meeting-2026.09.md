@@ -66,8 +66,10 @@ Note that these are suggestions. Topics to be discussed will be decided by parti
   * Missing solvers?
   * Install solvers via pip
   * Which solvers are actively used in the community?
+  * Are solver commandline-options supported by HiGHS?
 * Subnodes and additional Constraints
 * Robust Modelling (MGA, rolph, B3)
+  * Splitting modelling, network and the math further?
 * Pathway planning (https://github.com/oemof/oemof-solph/pull/1272)
 * New Components
   * ConvexHullConverter
