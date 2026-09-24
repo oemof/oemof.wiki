@@ -12,6 +12,10 @@ The next dev meeting will be held at the University of Applied Sciences Bingen a
 
 The meeting takes place in the cafeteria which is all the way up the stairs to the top of the building. In case you don't dare or simply can't take a walk, there's a (small and slowly, but working) elevator. You reach it by passing through the first corridor to the right hand side after entering from the main entrance (that means from the door that is headed towards the street Rochusallee). Special thanks to our professor Martin Pudlik who will give a short keynote welcome presentation at 13:30 (around 15 minutes) and granted us snacks and beverages for Wednesday and Thursday!
 
+### Thursday and Friday, 24th and 25th of September
+
+Leaving behind the nice view of the Rhine, we continue the rest of our meeting at the Campus in Büdesheim. I recommend to use bus line 604 (towards Gaulsheim), starting from station Bingen Rhein Stadt at 9:02. Enter here if you stayed over in Rüdesheim (not to be confused with Büdesheim!) or you are somewhere nearby. In case you stayed at the NH Hotel, you can also wait at bus stop Fruchtmarkt, scheduled time 9:04. Either way, exit at Büdesheim TH Campus (9:16). See you there!
+
 ## Agenda (preliminary)
 
 ### Wednesday, 23rd of September
