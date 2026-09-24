@@ -14,7 +14,9 @@ The meeting takes place in the cafeteria which is all the way up the stairs to t
 
 ### Thursday and Friday, 24th and 25th of September
 
-Leaving behind the nice view of the Rhine, we continue the rest of our meeting at the Campus in Büdesheim. I recommend to use bus line 604 (towards Gaulsheim), starting from station Bingen Rhein Stadt at 9:02. Enter here if you stayed over in Rüdesheim (not to be confused with Büdesheim!) or you are somewhere nearby. In case you stayed at the NH Hotel, you can also wait at bus stop Fruchtmarkt, scheduled time 9:04. Either way, exit at Büdesheim TH Campus (9:16). See you there!
+Leaving behind the nice view of the Rhine, we continue the rest of our meeting at the Campus in Büdesheim. I recommend to use bus line 604 (towards Gaulsheim), starting from station Bingen Rhein Stadt at 9:02. Enter here if you stayed over in Rüdesheim (not to be confused with Büdesheim!) or you are somewhere nearby. In case you stayed at the NH Hotel, you can also wait at bus stop Fruchtmarkt, scheduled time 9:04. Either way, exit at Büdesheim TH Campus (9:16). We meet at room 1-145, which is located in building 1 at ground level. Just come in through its main entrance and walk straight ahead, you will find it at the right hand side. See you there!
+
+<img width="1280" height="720" alt="How to get to the meeting at Campus" src="https://github.com/user-attachments/assets/74a8ee8c-630f-49ac-8489-28b6d5900bd4" />
 
 ## Agenda (preliminary)
 
