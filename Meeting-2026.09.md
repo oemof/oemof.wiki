@@ -48,10 +48,10 @@ Leaving behind the nice view of the Rhine, we continue the rest of our meeting a
 
 ### Friday, 25th of September
 
-* **09:00** Recap of Tuesday
-* **09:30** Hackathon pt. 4: Finish what can be finished.
-* **11:00** Delegation of remaining tasks
-* **11:30** Summary and lessons learned
+* **09:30** Recap of Tuesday
+* **10:00** Hackathon pt. 4: Finish what can be finished.
+* **11:15** Delegation of remaining tasks
+* **11:45** Summary and lessons learned
 
 ## Suggestion for Topics
 
