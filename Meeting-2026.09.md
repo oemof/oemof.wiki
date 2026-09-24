@@ -24,7 +24,7 @@ Leaving behind the nice view of the Rhine, we continue the rest of our meeting a
 
 * **13:00** Registration and welcome
 * **13:30** Status of the packages
-* **14:00** Concepts in derived packages (e.g. OpenPlan, MTRESS)
+* **14:00** Concepts in derived packages (e.g. OpenPlan, MTRESS, owp-tool, heatpumps)
 * **14:45** Break
 * **15:05** Splitting up for Hackathons
 * **15:15** Hackathon
