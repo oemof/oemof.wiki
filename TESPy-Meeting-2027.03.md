@@ -1,5 +1,7 @@
 # TESPy meeting March 2027
 
+Please register here: https://cloud.oemof.org/apps/forms/s/gGcGniEfMpfwnJN5KqEsKezQ
+
 ## Venue and dates
 
 - Technical University of Berlin, Chair for [Energy Engineering and Climate Protection](https://www.tu.berlin/en/energietechnik)
