@@ -23,8 +23,6 @@ Please register here: https://cloud.oemof.org/apps/forms/s/gGcGniEfMpfwnJN5KqEsK
 
 ## Topic collection
 
-Loose topic collections up for discussion
-
 - Towards TESPy version 1.0
 - Interfaces between storage simulations and TESPy models
-
+- Dulmage-Mendelsohn Decomposition for problems with fluid composition as variable
