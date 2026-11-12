@@ -7,12 +7,12 @@
 
 ## Agenda (preliminary)
 
-# 24.02.2026  Developer Day 1
+### 24.02.2026  Developer Day 1
 - 12:00 – 13:00 Lunch at HTW Mensa (optional)
 - 13:00 -  18:00 Developer Block and General Assembly of the oemof association 
 - 18:00 	Leaving for Dinner (self-paid)
 
-# 25.02.2026  User Day 
+### 25.02.2026  User Day 
 - 09:00 – 09:30 Registration and Welcome
 - 09:30 – 10:15 Oemof Introduction – Dev Highlights & Association 
 - 10:15 – 12:00 Block: User Presentations 
@@ -24,7 +24,7 @@
 - 18:00 Leaving for Dinner
 - 18:30/19:00 Dinner at tba (close to  S Schöneweide or S Ostkreuz) 
 
-# 26.02.2026  Developer Day 2
+### 26.02.2026  Developer Day 2
 - 09:00 – 12:00 Developer Block 
 - 12:00 – 13 Uhr Lunch at HTW Mensa (optional)
 
