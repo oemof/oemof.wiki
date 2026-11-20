@@ -5,6 +5,7 @@ Please register here: https://cloud.oemof.org/apps/forms/s/gGcGniEfMpfwnJN5KqEsK
 ## Venue and dates
 
 - Technical University of Berlin, Chair for [Energy Engineering and Climate Protection](https://www.tu.berlin/en/energietechnik)
+- Marchstraße 18, 10587 Berlin
 - March 15, 14:00 to March 17, 12:00
 
 ## Agenda
