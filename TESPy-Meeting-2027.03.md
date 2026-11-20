@@ -24,5 +24,18 @@ Please register here: https://cloud.oemof.org/apps/forms/s/gGcGniEfMpfwnJN5KqEsK
 ## Topic collection
 
 - Towards TESPy version 1.0
+  - Connection API
+  - Schemata and metadata for tools/models/... building on top of TESPy
+  - Graphical user interface
+  - CoolPlot instead of fluprodia
+  - Diagrams/Visuals for the structure of the framework
+- Tutorials/best practices
+  - Agentic model building
+  - Integrate custom equations/performance maps and build custom components
+  - Integrate other fluid property engines or defining own mixing rules
 - Interfaces between storage simulations and TESPy models
-- Dulmage-Mendelsohn Decomposition for problems with fluid composition as variable
+  - Create best practice examples
+  - Draft and implement a dedicated storage adapter component
+- Computational performance
+  - Repeated solving of the same equation setup but with different parameter values (e.g. in sensitivity or optimization)
+  - DM decomposition allows to partially resolve on parameter updates (i.e. identify the variables and equations that are affected by the changed parameter)
