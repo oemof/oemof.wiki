@@ -28,6 +28,6 @@
 - 09:00 – 12:00 Developer Block 
 - 12:00 – 13 Uhr Lunch at HTW Mensa (optional)
 
-## Attendees
+## Registration
 
 Please register using the [oemof user meeting registration form](https://cloud.oemof.org/apps/forms/s/cAWGPToBwfWx24NtHsa53SPq).
