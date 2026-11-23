@@ -5,6 +5,10 @@
 - Dates: February, 25th 2027 (Thursday)
 - Venue: HTW Berlin, Wilhelmnenhofstraße 75 A, 12459 Berlin, Room: WH H001
 
+<img width="500" height="406" alt="map 3" src="https://github.com/user-attachments/assets/d2f08db4-0c0f-42c7-9511-3edc174a4425" />
+
+[Fußweg Rathenaustr./HTW Berlin -> HTW Berlin WH H001](https://www.openstreetmap.org/directions?engine=fossgis_osrm_foot&route=52.4587587%2C13.5260607%3B52.455089%2C13.525355#map=18/52.456943/13.526377)
+
 ## Registration
 
 Please register using the [oemof user meeting registration form](https://cloud.oemof.org/apps/forms/s/cAWGPToBwfWx24NtHsa53SPq).
