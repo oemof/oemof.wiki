@@ -3,7 +3,7 @@
 ## Date and Venue
 
 - Dates: February, 25th 2027 (Thursday)
-- Venue: Berlin (TBA)
+- Venue: HTW Berlin, Wilhelmnenhofstraße 75 A, 12459 Berlin, Room: WH H001
 
 ## Agenda (preliminary)
 
