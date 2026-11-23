@@ -5,6 +5,26 @@
 - Dates: February, 25th 2027 (Thursday)
 - Venue: HTW Berlin, Wilhelmnenhofstraße 75 A, 12459 Berlin, Room: WH H001
 
+## Registration
+
+Please register using the [oemof user meeting registration form](https://cloud.oemof.org/apps/forms/s/cAWGPToBwfWx24NtHsa53SPq).
+
+## Travel & Support 
+#### Hotel Recommendations
+We recommend the following hotels. Many meeting/conference participants also stay at these hotels, which can make evening networking and shared morning commutes easier.
+* tba
+#### Shared Travel
+Let us know in your registration if you'd like to connect with others from your region to organize joint train travel
+#### Safety & Accessibility
+* Organizers can arrange group walks upon request so that no one has to walk alone
+* Shuttle service availablefrom/to the train station and to evening events upon request
+* Please inform us of dietary restrictions or mobility requirements when registering
+#### Awarness Concept
+We have implemented a comprehensive awarness concept to ensure everyone feels welcome and safe. You can find our full [Awareness guidelines here](https://cloud.oemof.org/s/sd5KebAMs7SP2Z5)
+#### Need Support?
+For confidential support, accessibility arrangements, or any concerns before or during the event, please contact: [awareness@oemof.org](mailto:awareness@oemof.org)
+
+
 ## Agenda (preliminary)
 
 ### 24.02.2026  Developer Day 1
@@ -28,6 +48,6 @@
 - 09:00 – 12:00 Developer Block 
 - 12:00 – 13 Uhr Lunch at HTW Mensa (optional)
 
-## Registration
+## Contact
 
-Please register using the [oemof user meeting registration form](https://cloud.oemof.org/apps/forms/s/cAWGPToBwfWx24NtHsa53SPq).
+Any questions? Send a mail to [usermeeting@oemof.org](mailto:usermeeting@oemof.org)
