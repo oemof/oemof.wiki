@@ -34,6 +34,7 @@ Please register here: https://cloud.oemof.org/apps/forms/s/gGcGniEfMpfwnJN5KqEsK
   - Agentic model building
   - Integrate custom equations/performance maps and build custom components
   - Integrate other fluid property engines or defining own mixing rules
+  - Solver architecture insights
 - Interfaces between storage simulations and TESPy models
   - Create best practice examples
   - Draft and implement a dedicated storage adapter component
