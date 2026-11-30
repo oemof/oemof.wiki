@@ -31,6 +31,7 @@ Please register here: https://cloud.oemof.org/apps/forms/s/gGcGniEfMpfwnJN5KqEsK
   - CoolPlot instead of fluprodia
   - Diagrams/Visuals for the structure of the framework
 - Tutorials/best practices
+  - Exergy analysis integration with ExerPy
   - Agentic model building
   - Integrate custom equations/performance maps and build custom components
   - Integrate other fluid property engines or defining own mixing rules
