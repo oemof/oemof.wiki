@@ -1,4 +1,4 @@
-# TESPy meeting March 2027
+# TESPy User Meeting March 2027
 
 Please register here: https://cloud.oemof.org/apps/forms/s/gGcGniEfMpfwnJN5KqEsKezQ
 
